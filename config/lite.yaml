@@ -1,0 +1,66 @@
+# 精简模式配置
+server:
+  host: 0.0.0.0
+  port: 8000
+  workers: 1
+  timeout: 60
+  cors_origins: ["*"]
+  debug: false
+
+embedding:
+  model: BAAI/bge-large-zh-v1.5
+  device: cpu
+  batch_size: 16
+  max_length: 512
+  cache_enabled: true
+  normalize: true
+
+retrieval:
+  dense_weight: 0.7
+  sparse_weight: 0.3
+  top_k: 50
+  rerank_top_n: 10
+  query_cache_size: 500
+  result_cache_ttl: 3600
+  bm25:
+    k1: 1.5
+    b: 0.75
+  iterative:
+    enabled: true
+    max_iterations: 2
+    min_relevance_threshold: 0.4
+    min_docs_threshold: 5
+    rewrite_strategies: [synonym, feedback]
+    early_stop:
+      high_relevance_count: 5
+      avg_relevance: 0.7
+      no_new_docs: true
+    performance:
+      timeout_per_iteration: 5
+      max_total_time: 10
+      parallel_rewrite: false
+
+reranker:
+  model: BAAI/bge-reranker-v2-m3
+  device: cpu
+  batch_size: 8
+  top_n: 10
+
+graph:
+  max_retries: 2
+  relevance_threshold: 0.7
+  hallucination_threshold: 0.8
+  enable_ipc_routing: true
+  enable_rerank: true
+  enable_relevance_check: true
+  enable_hallucination_check: false  # 精简模式关闭
+  enable_iterative_retrieval: true
+  timeout: 20
+  hallucination:
+    enabled: false
+
+vector_store:
+  type: faiss  # 使用FAISS而非Milvus
+  index_path: data/indices/patent_index.faiss
+  metadata_path: data/indices/patent_metadata.json
+  dimension: 1024

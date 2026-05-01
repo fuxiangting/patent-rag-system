@@ -1,0 +1,263 @@
+# ================================
+# 服务配置
+# ================================
+server:
+  host: 0.0.0.0
+  port: 8000
+  workers: 4
+  timeout: 60
+  cors_origins: ["*"]
+  debug: false
+
+# ================================
+# 嵌入模型配置
+# ================================
+embedding:
+  model: BAAI/bge-large-zh-v1.5
+  device: cuda  # cuda 或 cpu
+  batch_size: 32
+  max_length: 512
+  cache_enabled: true
+  cache_size: 10000
+  normalize: true
+  
+# ================================
+# 检索配置
+# ================================
+retrieval:
+  # 混合检索权重
+  dense_weight: 0.7
+  sparse_weight: 0.3
+  
+  # 检索参数
+  top_k: 50
+  rerank_top_n: 10
+  
+  # 缓存
+  query_cache_size: 1000
+  result_cache_ttl: 3600
+  
+  # BM25参数
+  bm25:
+    k1: 1.5
+    b: 0.75
+  
+  # ========== 迭代检索配置 ==========
+  iterative:
+    enabled: true                    # 是否启用迭代检索
+    max_iterations: 3                # 最大迭代次数
+    min_relevance_threshold: 0.3     # 最小相关性阈值
+    min_docs_threshold: 10           # 最小文档数量阈值
+    
+    # 改写策略配置
+    rewrite_strategies:
+      - synonym                      # 同义词扩展
+      - hypernym                     # 上位概念扩展
+      - feedback                     # 反馈改写
+      - llm_aided                    # LLM辅助改写
+    
+    # 早期停止配置
+    early_stop:
+      high_relevance_count: 10       # 高相关文档达到此数量时停止
+      avg_relevance: 0.7             # 平均相关度达到此值时停止
+      no_new_docs: true              # 无新文档时停止
+    
+    # 性能配置
+    performance:
+      timeout_per_iteration: 5       # 单次迭代超时(秒)
+      max_total_time: 15             # 总超时(秒)
+      parallel_rewrite: false        # 是否并行执行改写查询
+
+# ================================
+# 重排序配置
+# ================================
+reranker:
+  model: BAAI/bge-reranker-v2-m3
+  device: cuda
+  batch_size: 16
+  top_n: 10
+
+# ================================
+# LangGraph工作流配置
+# ================================
+graph:
+  max_retries: 3
+  relevance_threshold: 0.7
+  hallucination_threshold: 0.8
+  
+  # 节点开关
+  enable_ipc_routing: true
+  enable_rerank: true
+  enable_relevance_check: true
+  enable_hallucination_check: true
+  
+  # 超时设置
+  timeout: 30
+
+# ================================
+# 向量库配置（使用Milvus）
+# ================================
+vector_store:
+  type: milvus  # milvus（推荐生产环境）
+  
+  # Milvus配置
+  milvus:
+    host: localhost
+    port: 19530
+    collection_name: patents
+    alias: default
+    
+    # 索引配置
+    index_params:
+      metric_type: IP          # 内积距离（适合归一化向量）
+      index_type: IVF_FLAT     # IVF_FLAT平衡性能和精度
+      params:
+        nlist: 4096            # 聚类中心数量
+        
+    # 搜索配置
+    search_params:
+      metric_type: IP
+      params:
+        nprobe: 64             # 搜索的聚类数量
+        
+    # 分片配置（大规模数据）
+    shards_num: 2              # 分片数量
+    
+    # 自动加载
+    auto_id: false             # 手动管理ID
+    consistency_level: Strong  # 一致性级别
+    
+  # FAISS配置（开发环境备用）
+  faiss:
+    index_type: IVF
+    nlist: 4096
+    nprobe: 64
+    use_gpu: false
+
+# ================================
+# LLM配置
+# ================================
+llm:
+  provider: openai  # openai 或 dashscope 或 local
+  model: gpt-3.5-turbo
+  temperature: 0.7
+  max_tokens: 2000
+  
+  # API配置
+  api_key: ${OPENAI_API_KEY}
+  base_url: null
+  
+  # 本地模型配置
+  local:
+    model_path: ./models/qwen-7b
+    device: cuda
+    max_memory: 8GB
+
+# ================================
+# 大规模数据处理配置
+# ================================
+scaling:
+  batch_size: 1000
+  parallel_workers: 8
+  shard_count: 50
+  
+  # 断点续传
+  checkpoint_enabled: true
+  checkpoint_dir: ./data/checkpoints
+  progress_file: ./data/progress.json
+
+# ================================
+# 日志配置
+# ================================
+logging:
+  level: INFO
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: ./logs/app.log
+  max_size: 100MB
+  backup_count: 5
+  console: true
+
+# ================================
+# 监控配置
+# ================================
+monitoring:
+  enabled: true
+  prometheus_port: 9090
+  metrics_prefix: patent_rag
+
+# ================================
+# 多级缓存配置
+# ================================
+cache:
+  # 开关
+  enabled: true
+  
+  # L1内存LRU缓存（热点查询）
+  l1_enabled: true
+  l1_max_size: 1000           # 最大条目数
+  l1_ttl: 300                  # TTL(秒)，5分钟
+  
+  # L2 Redis分布式缓存
+  l2_enabled: true
+  l2_host: localhost
+  l2_port: 6379
+  l2_db: 0
+  l2_password: ${REDIS_PASSWORD}  # 从环境变量读取
+  l2_ttl: 3600                # TTL(秒)，1小时
+  l2_timeout: 5               # 连接超时(秒)
+  
+  # L3磁盘持久化缓存
+  l3_enabled: true
+  l3_cache_dir: ./data/cache  # 缓存目录
+  l3_max_size_mb: 500         # 最大磁盘使用(MB)
+  l3_ttl: 86400               # TTL(秒)，24小时
+  
+  # 语义缓存（可选，基于向量相似度）
+  semantic_cache_enabled: false
+  semantic_similarity_threshold: 0.95
+  
+  # 统计开关
+  stats_enabled: true
+
+# ================================
+# 领域配置
+# ================================
+domains:
+  - name: new_energy
+    enabled: true
+    config: config/domains/new_energy.yaml
+    
+  - name: new_material
+    enabled: true
+    config: config/domains/new_material.yaml
+    
+  - name: biomed
+    enabled: true
+    config: config/domains/biomed.yaml
+
+# ================================
+# 记忆存储配置（可选功能）
+# ================================
+# 注意：记忆功能默认关闭，需要用户主动开启
+# 启用后可以记住用户的查询历史，实现跨会话的智能推荐
+memory:
+  enabled: false                    # 是否启用记忆功能
+  
+  # 存储后端：bailian（百炼记忆库）/ local（本地SQLite）/ none（禁用）
+  backend: "bailian"
+  
+  # 百炼记忆库配置
+  bailian:
+    api_key: ${BAILIAN_API_KEY}     # 从环境变量读取
+    endpoint: "https://bailian.aliyuncs.com"
+    namespace: "patent-rag"         # 记忆库命名空间
+  
+  # 本地存储配置（百炼不可用时的降级方案）
+  local:
+    db_path: "./data/memory.db"     # SQLite数据库路径
+  
+  # 记忆保留天数（过期后自动清理）
+  ttl_days: 30
+  
+  # 相似度阈值（超过此阈值时直接返回缓存结果）
+  similarity_threshold: 0.9

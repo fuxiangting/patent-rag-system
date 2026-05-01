@@ -1,0 +1,122 @@
+# ================================
+# 生产环境配置
+# ================================
+
+# 服务配置
+server:
+  host: 0.0.0.0
+  port: 8000
+  workers: 8
+  timeout: 120
+  cors_origins: ["https://yourdomain.com"]
+  debug: false
+
+# 嵌入模型配置
+embedding:
+  model: BAAI/bge-large-zh-v1.5
+  device: cuda
+  batch_size: 64
+  max_length: 512
+  cache_enabled: true
+  cache_size: 50000
+  normalize: true
+  use_fp16: true
+
+# 检索配置
+retrieval:
+  dense_weight: 0.7
+  sparse_weight: 0.3
+  top_k: 100
+  rerank_top_n: 20
+  query_cache_size: 10000
+  result_cache_ttl: 7200
+  
+  bm25:
+    k1: 1.5
+    b: 0.75
+
+# 重排序配置
+reranker:
+  model: BAAI/bge-reranker-v2-m3
+  device: cuda
+  batch_size: 32
+  top_n: 20
+
+# 工作流配置
+graph:
+  max_retries: 3
+  relevance_threshold: 0.75
+  hallucination_threshold: 0.85
+  enable_ipc_routing: true
+  enable_rerank: true
+  enable_relevance_check: true
+  enable_hallucination_check: true
+  timeout: 60
+
+# 向量库配置
+vector_store:
+  type: milvus
+  index_path: ./data/indexes
+  
+  milvus:
+    host: ${MILVUS_HOST:localhost}
+    port: 19530
+    collection_name: patents_prod
+    index_params:
+      metric_type: IP
+      index_type: IVF_FLAT
+      params:
+        nlist: 8192
+    search_params:
+      metric_type: IP
+      params:
+        nprobe: 128
+
+# LLM配置
+llm:
+  provider: openai
+  model: gpt-4
+  temperature: 0.5
+  max_tokens: 3000
+  api_key: ${OPENAI_API_KEY}
+
+# 缓存配置
+cache:
+  type: redis
+  host: ${REDIS_HOST:localhost}
+  port: 6379
+  db: 0
+  password: ${REDIS_PASSWORD:}
+  ttl: 7200
+
+# 大规模配置
+scaling:
+  batch_size: 2000
+  parallel_workers: 16
+  shard_count: 100
+  checkpoint_enabled: true
+  checkpoint_dir: ./data/checkpoints
+  progress_file: ./data/progress.json
+
+# 日志配置
+logging:
+  level: WARNING
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: ./logs/app.log
+  max_size: 500MB
+  backup_count: 10
+  console: false
+
+# 监控配置
+monitoring:
+  enabled: true
+  prometheus_port: 9090
+  metrics_prefix: patent_rag_prod
+
+# 安全配置
+security:
+  api_key_required: true
+  rate_limit:
+    enabled: true
+    requests_per_minute: 100
+    burst: 20
