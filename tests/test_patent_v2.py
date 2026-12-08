@@ -58,6 +58,26 @@ def test_knowledge_graph_link_and_expand() -> None:
     assert expansion.patent_boosts  # linked patents get a ranking boost
 
 
+def test_patent_layer_links_patent_numbers_and_classification() -> None:
+    graph = PatentKnowledgeGraph(str(ROOT / "data" / "patent_graph.json"))
+    linked = graph.link("CN115648723A")
+    assert linked and linked[0].node_id == "CN115648723A"
+    assert linked[0].node_type == "patent"
+
+    expansion = graph.expand("CN115648723A", linked)
+    assert expansion.patent_boosts["CN115648723A"] == 1.0
+    # A same-IPC-group sibling (both LiFePO4 patents) should receive a boost.
+    assert expansion.patent_boosts.get("CN202310000001A", 0) > 0
+    assert any(term.relation == "mentions" for term in expansion.terms)
+
+    data = graph.to_dict()
+    assert data["layers"]["patents"] == 20
+    assert data["layers"]["terms"] == 28
+    patent_node = next(node for node in data["nodes"] if node["id"] == "CN115648723A")
+    assert patent_node["type"] == "patent"
+    assert patent_node["metadata"]["title"]
+
+
 def test_groundedness_detects_unsupported_claims() -> None:
     checker = GroundednessChecker()
     citations = [

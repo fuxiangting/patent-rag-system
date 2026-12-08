@@ -1,282 +1,2378 @@
 {
-  "version": "1.0",
-  "description": "检索导向的专利知识图谱：实体类型/中英别名/IPC/1-hop 关系/关联专利。图由领域专家维护，本文件是演示子集。",
+  "version": 2,
+  "description": "Three-layer patent graph: patent nodes + patent-patent classification edges + patent-term mentions + bilingual term edges.",
+  "layers": {
+    "patents": 20,
+    "terms": 28,
+    "patent_edges": 56,
+    "patent_term_edges": 56,
+    "term_edges": 22
+  },
   "nodes": [
     {
       "id": "lithium_carbonate",
-      "names": {"zh": ["碳酸锂"], "en": ["lithium carbonate", "Li2CO3"]},
-      "aliases": ["碳酸锂", "Li2CO3", "lithium carbonate", "lithium carbonate battery grade"],
+      "names": {
+        "zh": [
+          "碳酸锂"
+        ],
+        "en": [
+          "lithium carbonate",
+          "Li2CO3"
+        ]
+      },
+      "aliases": [
+        "碳酸锂",
+        "Li2CO3",
+        "lithium carbonate",
+        "lithium carbonate battery grade"
+      ],
       "type": "material",
-      "ipc": ["H01M"],
+      "ipc": [
+        "H01M"
+      ],
       "frequency": 120,
-      "patents": ["CN115648723A", "CN202310000001A"]
+      "patents": [
+        "CN115648723A",
+        "CN202310000001A"
+      ]
     },
     {
       "id": "lithium_salt",
-      "names": {"zh": ["锂盐"], "en": ["lithium salt"]},
-      "aliases": ["锂盐", "lithium salt", "lithium salts"],
+      "names": {
+        "zh": [
+          "锂盐"
+        ],
+        "en": [
+          "lithium salt"
+        ]
+      },
+      "aliases": [
+        "锂盐",
+        "lithium salt",
+        "lithium salts"
+      ],
       "type": "material",
-      "ipc": ["H01M"],
+      "ipc": [
+        "H01M"
+      ],
       "frequency": 90,
-      "patents": ["CN118345678A", "CN202310000007A"]
+      "patents": [
+        "CN118345678A",
+        "CN202310000007A"
+      ]
     },
     {
       "id": "lfp",
-      "names": {"zh": ["磷酸铁锂"], "en": ["lithium iron phosphate", "LFP", "LiFePO4"]},
-      "aliases": ["磷酸铁锂", "LiFePO4", "LFP", "lithium iron phosphate", "磷酸铁锂正极材料"],
+      "names": {
+        "zh": [
+          "磷酸铁锂"
+        ],
+        "en": [
+          "lithium iron phosphate",
+          "LFP",
+          "LiFePO4"
+        ]
+      },
+      "aliases": [
+        "磷酸铁锂",
+        "LiFePO4",
+        "LFP",
+        "lithium iron phosphate",
+        "磷酸铁锂正极材料"
+      ],
       "type": "material",
-      "ipc": ["H01M4/58"],
+      "ipc": [
+        "H01M4/58"
+      ],
       "frequency": 150,
-      "patents": ["CN115648723A", "CN202310000001A"]
+      "patents": [
+        "CN115648723A",
+        "CN202310000001A"
+      ]
     },
     {
       "id": "ternary",
-      "names": {"zh": ["三元材料", "镍钴锰酸锂"], "en": ["NCM", "ternary cathode", "LiNiCoMnO2"]},
-      "aliases": ["三元材料", "三元正极", "NCM", "NCA", "LiNi0.8Co0.1Mn0.1O2", "ternary cathode"],
+      "names": {
+        "zh": [
+          "三元材料",
+          "镍钴锰酸锂"
+        ],
+        "en": [
+          "NCM",
+          "ternary cathode",
+          "LiNiCoMnO2"
+        ]
+      },
+      "aliases": [
+        "三元材料",
+        "三元正极",
+        "NCM",
+        "NCA",
+        "LiNi0.8Co0.1Mn0.1O2",
+        "ternary cathode"
+      ],
       "type": "material",
-      "ipc": ["H01M4/505", "H01M4/525"],
+      "ipc": [
+        "H01M4/505",
+        "H01M4/525"
+      ],
       "frequency": 110,
-      "patents": ["CN116342156A", "CN202310000002A"]
+      "patents": [
+        "CN116342156A",
+        "CN202310000002A"
+      ]
     },
     {
       "id": "cathode",
-      "names": {"zh": ["正极材料"], "en": ["cathode material"]},
-      "aliases": ["正极材料", "正极", "cathode", "cathode material", "positive electrode"],
+      "names": {
+        "zh": [
+          "正极材料"
+        ],
+        "en": [
+          "cathode material"
+        ]
+      },
+      "aliases": [
+        "正极材料",
+        "正极",
+        "cathode",
+        "cathode material",
+        "positive electrode"
+      ],
       "type": "component",
-      "ipc": ["H01M4"],
+      "ipc": [
+        "H01M4"
+      ],
       "frequency": 180,
-      "patents": ["CN115648723A", "CN116342156A", "CN202310000001A", "CN202310000002A"]
+      "patents": [
+        "CN115648723A",
+        "CN116342156A",
+        "CN202310000001A",
+        "CN202310000002A"
+      ]
     },
     {
       "id": "carbon_coating",
-      "names": {"zh": ["碳包覆"], "en": ["carbon coating"]},
-      "aliases": ["碳包覆", "碳涂层", "carbon coating", "carbon coated"],
+      "names": {
+        "zh": [
+          "碳包覆"
+        ],
+        "en": [
+          "carbon coating"
+        ]
+      },
+      "aliases": [
+        "碳包覆",
+        "碳涂层",
+        "carbon coating",
+        "carbon coated"
+      ],
       "type": "process",
-      "ipc": ["H01M4/62"],
+      "ipc": [
+        "H01M4/62"
+      ],
       "frequency": 80,
-      "patents": ["CN115648723A", "CN202310000001A"]
+      "patents": [
+        "CN115648723A",
+        "CN202310000001A"
+      ]
     },
     {
       "id": "lithium_battery",
-      "names": {"zh": ["锂电池", "锂离子电池"], "en": ["lithium battery", "lithium-ion battery"]},
-      "aliases": ["锂电池", "锂离子电池", "lithium battery", "lithium-ion battery", "Li-ion"],
+      "names": {
+        "zh": [
+          "锂电池",
+          "锂离子电池"
+        ],
+        "en": [
+          "lithium battery",
+          "lithium-ion battery"
+        ]
+      },
+      "aliases": [
+        "锂电池",
+        "锂离子电池",
+        "lithium battery",
+        "lithium-ion battery",
+        "Li-ion"
+      ],
       "type": "application",
-      "ipc": ["H01M10"],
+      "ipc": [
+        "H01M10"
+      ],
       "frequency": 220,
-      "patents": ["CN115648723A", "CN116342156A", "CN118345678A", "CN202310000001A", "CN202310000002A", "CN202310000006A", "CN202310000007A", "CN202310000009A"]
+      "patents": [
+        "CN115648723A",
+        "CN116342156A",
+        "CN118345678A",
+        "CN202310000001A",
+        "CN202310000002A",
+        "CN202310000006A",
+        "CN202310000007A",
+        "CN202310000009A"
+      ]
     },
     {
       "id": "solar_cell",
-      "names": {"zh": ["太阳能电池", "光伏"], "en": ["solar cell", "photovoltaic"]},
-      "aliases": ["太阳能电池", "光伏", "solar cell", "photovoltaic", "PV"],
+      "names": {
+        "zh": [
+          "太阳能电池",
+          "光伏"
+        ],
+        "en": [
+          "solar cell",
+          "photovoltaic"
+        ]
+      },
+      "aliases": [
+        "太阳能电池",
+        "光伏",
+        "solar cell",
+        "photovoltaic",
+        "PV"
+      ],
       "type": "application",
-      "ipc": ["H01L31", "H02S10"],
+      "ipc": [
+        "H01L31",
+        "H02S10"
+      ],
       "frequency": 85,
-      "patents": ["CN117231456A", "CN202310000003A"]
+      "patents": [
+        "CN117231456A",
+        "CN202310000003A"
+      ]
     },
     {
       "id": "display",
-      "names": {"zh": ["显示器件", "显示"], "en": ["display", "display device"]},
-      "aliases": ["显示器件", "显示", "display", "display device", "QLED"],
+      "names": {
+        "zh": [
+          "显示器件",
+          "显示"
+        ],
+        "en": [
+          "display",
+          "display device"
+        ]
+      },
+      "aliases": [
+        "显示器件",
+        "显示",
+        "display",
+        "display device",
+        "QLED"
+      ],
       "type": "application",
-      "ipc": ["H01L33", "G09F"],
+      "ipc": [
+        "H01L33",
+        "G09F"
+      ],
       "frequency": 60,
-      "patents": ["CN118456789A"]
+      "patents": [
+        "CN118456789A"
+      ]
     },
     {
       "id": "gene_editing",
-      "names": {"zh": ["基因编辑"], "en": ["gene editing"]},
-      "aliases": ["基因编辑", "gene editing", "genome editing"],
+      "names": {
+        "zh": [
+          "基因编辑"
+        ],
+        "en": [
+          "gene editing"
+        ]
+      },
+      "aliases": [
+        "基因编辑",
+        "gene editing",
+        "genome editing"
+      ],
       "type": "technology",
-      "ipc": ["C12N15"],
+      "ipc": [
+        "C12N15"
+      ],
       "frequency": 75,
-      "patents": ["CN118234567A", "CN202310000005A"]
+      "patents": [
+        "CN118234567A",
+        "CN202310000005A"
+      ]
     },
     {
       "id": "perovskite",
-      "names": {"zh": ["钙钛矿"], "en": ["perovskite", "CH3NH3PbI3"]},
-      "aliases": ["钙钛矿", "CH3NH3PbI3", "perovskite", "perovskite solar cell", "钙钛矿太阳能电池"],
+      "names": {
+        "zh": [
+          "钙钛矿"
+        ],
+        "en": [
+          "perovskite",
+          "CH3NH3PbI3"
+        ]
+      },
+      "aliases": [
+        "钙钛矿",
+        "CH3NH3PbI3",
+        "perovskite",
+        "perovskite solar cell",
+        "钙钛矿太阳能电池"
+      ],
       "type": "material",
-      "ipc": ["H01L31/18", "H02S10/10"],
+      "ipc": [
+        "H01L31/18",
+        "H02S10/10"
+      ],
       "frequency": 95,
-      "patents": ["CN117231456A", "CN202310000003A"]
+      "patents": [
+        "CN117231456A",
+        "CN202310000003A"
+      ]
     },
     {
       "id": "graphene",
-      "names": {"zh": ["石墨烯"], "en": ["graphene"]},
-      "aliases": ["石墨烯", "graphene", "石墨烯片"],
+      "names": {
+        "zh": [
+          "石墨烯"
+        ],
+        "en": [
+          "graphene"
+        ]
+      },
+      "aliases": [
+        "石墨烯",
+        "graphene",
+        "石墨烯片"
+      ],
       "type": "material",
-      "ipc": ["C01B32/182", "H01M4/38"],
+      "ipc": [
+        "C01B32/182",
+        "H01M4/38"
+      ],
       "frequency": 130,
-      "patents": ["CN118123789A", "CN202310000004A"]
+      "patents": [
+        "CN118123789A",
+        "CN202310000004A"
+      ]
     },
     {
       "id": "carbon_nanotube",
-      "names": {"zh": ["碳纳米管"], "en": ["carbon nanotube", "CNT"]},
-      "aliases": ["碳纳米管", "carbon nanotube", "CNT", "CNTs"],
+      "names": {
+        "zh": [
+          "碳纳米管"
+        ],
+        "en": [
+          "carbon nanotube",
+          "CNT"
+        ]
+      },
+      "aliases": [
+        "碳纳米管",
+        "carbon nanotube",
+        "CNT",
+        "CNTs"
+      ],
       "type": "material",
-      "ipc": ["C01B32/158", "H01M4/62"],
+      "ipc": [
+        "C01B32/158",
+        "H01M4/62"
+      ],
       "frequency": 100,
-      "patents": ["CN118123789A", "CN202310000006A"]
+      "patents": [
+        "CN118123789A",
+        "CN202310000006A"
+      ]
     },
     {
       "id": "solid_state_electrolyte",
-      "names": {"zh": ["固态电解质", "固态电池"], "en": ["solid-state electrolyte", "solid-state battery"]},
-      "aliases": ["固态电解质", "固态电池", "solid-state electrolyte", "solid state battery", "solid electrolyte"],
+      "names": {
+        "zh": [
+          "固态电解质",
+          "固态电池"
+        ],
+        "en": [
+          "solid-state electrolyte",
+          "solid-state battery"
+        ]
+      },
+      "aliases": [
+        "固态电解质",
+        "固态电池",
+        "solid-state electrolyte",
+        "solid state battery",
+        "solid electrolyte"
+      ],
       "type": "material",
-      "ipc": ["H01M10/0562"],
+      "ipc": [
+        "H01M10/0562"
+      ],
       "frequency": 85,
-      "patents": ["CN118345678A", "CN202310000007A"]
+      "patents": [
+        "CN118345678A",
+        "CN202310000007A"
+      ]
     },
     {
       "id": "quantum_dot",
-      "names": {"zh": ["量子点"], "en": ["quantum dot", "QD"]},
-      "aliases": ["量子点", "quantum dot", "quantum dots", "QD"],
+      "names": {
+        "zh": [
+          "量子点"
+        ],
+        "en": [
+          "quantum dot",
+          "QD"
+        ]
+      },
+      "aliases": [
+        "量子点",
+        "quantum dot",
+        "quantum dots",
+        "QD"
+      ],
       "type": "material",
-      "ipc": ["C09K11/02"],
+      "ipc": [
+        "C09K11/02"
+      ],
       "frequency": 70,
-      "patents": ["CN118456789A"]
+      "patents": [
+        "CN118456789A"
+      ]
     },
     {
       "id": "crispr",
-      "names": {"zh": ["CRISPR", "基因编辑"], "en": ["CRISPR", "gene editing", "CRISPR-Cas9"]},
-      "aliases": ["CRISPR", "CRISPR-Cas9", "基因编辑", "gene editing", "Cas9"],
+      "names": {
+        "zh": [
+          "CRISPR",
+          "基因编辑"
+        ],
+        "en": [
+          "CRISPR",
+          "gene editing",
+          "CRISPR-Cas9"
+        ]
+      },
+      "aliases": [
+        "CRISPR",
+        "CRISPR-Cas9",
+        "基因编辑",
+        "gene editing",
+        "Cas9"
+      ],
       "type": "technology",
-      "ipc": ["C12N15/11", "C12N9/22"],
+      "ipc": [
+        "C12N15/11",
+        "C12N9/22"
+      ],
       "frequency": 105,
-      "patents": ["CN118234567A", "CN202310000005A"]
+      "patents": [
+        "CN118234567A",
+        "CN202310000005A"
+      ]
     },
     {
       "id": "pd1",
-      "names": {"zh": ["PD-1", "PD-L1", "免疫检查点"], "en": ["PD-1", "PD-L1", "immune checkpoint"]},
-      "aliases": ["PD-1", "PD-L1", "免疫检查点", "immune checkpoint", "programmed death"],
+      "names": {
+        "zh": [
+          "PD-1",
+          "PD-L1",
+          "免疫检查点"
+        ],
+        "en": [
+          "PD-1",
+          "PD-L1",
+          "immune checkpoint"
+        ]
+      },
+      "aliases": [
+        "PD-1",
+        "PD-L1",
+        "免疫检查点",
+        "immune checkpoint",
+        "programmed death"
+      ],
       "type": "target",
-      "ipc": ["C07K16/28", "A61K39/395"],
+      "ipc": [
+        "C07K16/28",
+        "A61K39/395"
+      ],
       "frequency": 115,
-      "patents": ["CN118567890A", "CN202310000008A", "CN116390940A"]
+      "patents": [
+        "CN118567890A",
+        "CN202310000008A",
+        "CN116390940A"
+      ]
     },
     {
       "id": "mrna",
-      "names": {"zh": ["mRNA", "信使RNA"], "en": ["mRNA", "messenger RNA"]},
-      "aliases": ["mRNA", "信使RNA", "messenger RNA", "mRNA vaccine", "mRNA疫苗"],
+      "names": {
+        "zh": [
+          "mRNA",
+          "信使RNA"
+        ],
+        "en": [
+          "mRNA",
+          "messenger RNA"
+        ]
+      },
+      "aliases": [
+        "mRNA",
+        "信使RNA",
+        "messenger RNA",
+        "mRNA vaccine",
+        "mRNA疫苗"
+      ],
       "type": "technology",
-      "ipc": ["A61K39/00", "C12N15/67"],
+      "ipc": [
+        "A61K39/00",
+        "C12N15/67"
+      ],
       "frequency": 75,
-      "patents": ["CN202310000010A"]
+      "patents": [
+        "CN202310000010A"
+      ]
     },
     {
       "id": "tgfb2_ecd",
-      "names": {"zh": ["TGFBR2-ECD", "TGFBR2胞外域"], "en": ["TGFBR2-ECD", "TGFBR2 extracellular domain", "TGF-beta trap"]},
-      "aliases": ["TGFBR2-ECD", "TGFBR2ECD", "TGFBR2 胞外域", "TGFBR2胞外域", "TGFBR2 extracellular domain", "TGF-β trap", "TGF-beta trap"],
+      "names": {
+        "zh": [
+          "TGFBR2-ECD",
+          "TGFBR2胞外域"
+        ],
+        "en": [
+          "TGFBR2-ECD",
+          "TGFBR2 extracellular domain",
+          "TGF-beta trap"
+        ]
+      },
+      "aliases": [
+        "TGFBR2-ECD",
+        "TGFBR2ECD",
+        "TGFBR2 胞外域",
+        "TGFBR2胞外域",
+        "TGFBR2 extracellular domain",
+        "TGF-β trap",
+        "TGF-beta trap"
+      ],
       "type": "protein",
-      "ipc": ["C07K14/705", "A61K38/17"],
+      "ipc": [
+        "C07K14/705",
+        "A61K38/17"
+      ],
       "frequency": 140,
-      "patents": ["CN116390940A"]
+      "patents": [
+        "CN116390940A"
+      ]
     },
     {
       "id": "tgf_beta",
-      "names": {"zh": ["TGF-β", "转化生长因子β"], "en": ["TGF-beta", "transforming growth factor beta"]},
-      "aliases": ["TGF-β", "TGF-beta", "TGFβ", "转化生长因子β", "transforming growth factor beta"],
+      "names": {
+        "zh": [
+          "TGF-β",
+          "转化生长因子β"
+        ],
+        "en": [
+          "TGF-beta",
+          "transforming growth factor beta"
+        ]
+      },
+      "aliases": [
+        "TGF-β",
+        "TGF-beta",
+        "TGFβ",
+        "转化生长因子β",
+        "transforming growth factor beta"
+      ],
       "type": "protein",
-      "ipc": ["C07K14/495"],
+      "ipc": [
+        "C07K14/495"
+      ],
       "frequency": 125,
-      "patents": ["CN116390940A"]
+      "patents": [
+        "CN116390940A"
+      ]
     },
     {
       "id": "fusion_protein",
-      "names": {"zh": ["融合蛋白"], "en": ["fusion protein"]},
-      "aliases": ["融合蛋白", "双功能分子", "fusion protein", "bifunctional molecule"],
+      "names": {
+        "zh": [
+          "融合蛋白"
+        ],
+        "en": [
+          "fusion protein"
+        ]
+      },
+      "aliases": [
+        "融合蛋白",
+        "双功能分子",
+        "fusion protein",
+        "bifunctional molecule"
+      ],
       "type": "protein",
-      "ipc": ["C07K19/00"],
+      "ipc": [
+        "C07K19/00"
+      ],
       "frequency": 135,
-      "patents": ["CN116390940A"]
+      "patents": [
+        "CN116390940A"
+      ]
     },
     {
       "id": "mutant",
-      "names": {"zh": ["突变体", "突变"], "en": ["mutant", "mutation"]},
-      "aliases": ["突变体", "突变", "mutant", "mutation", "variant"],
+      "names": {
+        "zh": [
+          "突变体",
+          "突变"
+        ],
+        "en": [
+          "mutant",
+          "mutation"
+        ]
+      },
+      "aliases": [
+        "突变体",
+        "突变",
+        "mutant",
+        "mutation",
+        "variant"
+      ],
       "type": "concept",
-      "ipc": ["C07K14/705"],
+      "ipc": [
+        "C07K14/705"
+      ],
       "frequency": 145,
-      "patents": ["CN116390940A"]
+      "patents": [
+        "CN116390940A"
+      ]
     },
     {
       "id": "degradation",
-      "names": {"zh": ["降解", "断裂"], "en": ["degradation", "cleavage"]},
-      "aliases": ["降解", "断裂", "降解产物", "degradation", "cleavage", "fragmentation"],
+      "names": {
+        "zh": [
+          "降解",
+          "断裂"
+        ],
+        "en": [
+          "degradation",
+          "cleavage"
+        ]
+      },
+      "aliases": [
+        "降解",
+        "断裂",
+        "降解产物",
+        "degradation",
+        "cleavage",
+        "fragmentation"
+      ],
       "type": "property",
-      "ipc": ["C07K"],
+      "ipc": [
+        "C07K"
+      ],
       "frequency": 90,
-      "patents": ["CN116390940A"]
+      "patents": [
+        "CN116390940A"
+      ]
     },
     {
       "id": "antibody",
-      "names": {"zh": ["抗体"], "en": ["antibody"]},
-      "aliases": ["抗体", "单克隆抗体", "antibody", "mAb", "immunoglobulin"],
+      "names": {
+        "zh": [
+          "抗体"
+        ],
+        "en": [
+          "antibody"
+        ]
+      },
+      "aliases": [
+        "抗体",
+        "单克隆抗体",
+        "antibody",
+        "mAb",
+        "immunoglobulin"
+      ],
       "type": "protein",
-      "ipc": ["C07K16"],
+      "ipc": [
+        "C07K16"
+      ],
       "frequency": 160,
-      "patents": ["CN118567890A", "CN202310000008A", "CN116390940A"]
+      "patents": [
+        "CN118567890A",
+        "CN202310000008A",
+        "CN116390940A"
+      ]
     },
     {
       "id": "cancer",
-      "names": {"zh": ["肿瘤", "癌症"], "en": ["cancer", "tumor"]},
-      "aliases": ["肿瘤", "癌症", "cancer", "tumor", "tumour", "oncology"],
+      "names": {
+        "zh": [
+          "肿瘤",
+          "癌症"
+        ],
+        "en": [
+          "cancer",
+          "tumor"
+        ]
+      },
+      "aliases": [
+        "肿瘤",
+        "癌症",
+        "cancer",
+        "tumor",
+        "tumour",
+        "oncology"
+      ],
       "type": "application",
-      "ipc": ["A61P35"],
+      "ipc": [
+        "A61P35"
+      ],
       "frequency": 200,
-      "patents": ["CN118567890A", "CN202310000008A", "CN116390940A"]
+      "patents": [
+        "CN118567890A",
+        "CN202310000008A",
+        "CN116390940A"
+      ]
     },
     {
       "id": "pagerank",
-      "names": {"zh": ["PageRank", "页面排名", "节点排名"], "en": ["PageRank", "node ranking", "page ranking"]},
-      "aliases": ["PageRank", "PAGERANK", "页面排名", "节点排名", "node ranking", "page ranking", "link ranking"],
+      "names": {
+        "zh": [
+          "PageRank",
+          "页面排名",
+          "节点排名"
+        ],
+        "en": [
+          "PageRank",
+          "node ranking",
+          "page ranking"
+        ]
+      },
+      "aliases": [
+        "PageRank",
+        "PAGERANK",
+        "页面排名",
+        "节点排名",
+        "node ranking",
+        "page ranking",
+        "link ranking"
+      ],
       "type": "algorithm",
-      "ipc": ["G06F17/30"],
+      "ipc": [
+        "G06F17/30"
+      ],
       "frequency": 120,
-      "patents": ["US6285999B1"]
+      "patents": [
+        "US6285999B1"
+      ]
     },
     {
       "id": "linked_db",
-      "names": {"zh": ["链接数据库", "超链接数据库"], "en": ["linked database", "hyperlink database"]},
-      "aliases": ["链接数据库", "超链接数据库", "linked database", "hyperlink database", "linked documents"],
+      "names": {
+        "zh": [
+          "链接数据库",
+          "超链接数据库"
+        ],
+        "en": [
+          "linked database",
+          "hyperlink database"
+        ]
+      },
+      "aliases": [
+        "链接数据库",
+        "超链接数据库",
+        "linked database",
+        "hyperlink database",
+        "linked documents"
+      ],
       "type": "concept",
-      "ipc": ["G06F17/30"],
+      "ipc": [
+        "G06F17/30"
+      ],
       "frequency": 80,
-      "patents": ["US6285999B1"]
+      "patents": [
+        "US6285999B1"
+      ]
     },
     {
       "id": "search_engine",
-      "names": {"zh": ["搜索引擎"], "en": ["search engine"]},
-      "aliases": ["搜索引擎", "search engine", "web search", "information retrieval"],
+      "names": {
+        "zh": [
+          "搜索引擎"
+        ],
+        "en": [
+          "search engine"
+        ]
+      },
+      "aliases": [
+        "搜索引擎",
+        "search engine",
+        "web search",
+        "information retrieval"
+      ],
       "type": "application",
-      "ipc": ["G06F17/30"],
+      "ipc": [
+        "G06F17/30"
+      ],
       "frequency": 100,
-      "patents": ["US6285999B1"]
+      "patents": [
+        "US6285999B1"
+      ]
     }
   ],
   "edges": [
-    {"source": "lithium_carbonate", "target": "lithium_salt", "type": "hypernym", "weight": 0.8},
-    {"source": "lithium_carbonate", "target": "lfp", "type": "prepared_by", "weight": 0.7},
-    {"source": "lfp", "target": "cathode", "type": "hypernym", "weight": 0.8},
-    {"source": "ternary", "target": "cathode", "type": "hypernym", "weight": 0.8},
-    {"source": "cathode", "target": "lithium_battery", "type": "composed_of", "weight": 0.7},
-    {"source": "lfp", "target": "carbon_coating", "type": "composed_of", "weight": 0.7},
-    {"source": "carbon_nanotube", "target": "lithium_battery", "type": "composed_of", "weight": 0.6},
-    {"source": "graphene", "target": "lithium_battery", "type": "composed_of", "weight": 0.6},
-    {"source": "solid_state_electrolyte", "target": "lithium_battery", "type": "composed_of", "weight": 0.7},
-    {"source": "perovskite", "target": "solar_cell", "type": "hypernym", "weight": 0.8},
-    {"source": "quantum_dot", "target": "display", "type": "used_by", "weight": 0.6},
-    {"source": "crispr", "target": "gene_editing", "type": "alias", "weight": 1.0},
-    {"source": "mutant", "target": "tgfb2_ecd", "type": "variant_of", "weight": 0.7},
-    {"source": "fusion_protein", "target": "tgfb2_ecd", "type": "composed_of", "weight": 0.7},
-    {"source": "fusion_protein", "target": "antibody", "type": "composed_of", "weight": 0.7},
-    {"source": "fusion_protein", "target": "pd1", "type": "target", "weight": 0.6},
-    {"source": "tgfb2_ecd", "target": "tgf_beta", "type": "binds", "weight": 0.7},
-    {"source": "fusion_protein", "target": "degradation", "type": "property_of", "weight": 0.5},
-    {"source": "cancer", "target": "fusion_protein", "type": "treated_by", "weight": 0.6},
-    {"source": "pagerank", "target": "linked_db", "type": "used_for", "weight": 0.7},
-    {"source": "pagerank", "target": "search_engine", "type": "used_by", "weight": 0.7},
-    {"source": "search_engine", "target": "linked_db", "type": "used_for", "weight": 0.6}
+    {
+      "source": "lithium_carbonate",
+      "target": "lithium_salt",
+      "type": "hypernym",
+      "weight": 0.8
+    },
+    {
+      "source": "lithium_carbonate",
+      "target": "lfp",
+      "type": "prepared_by",
+      "weight": 0.7
+    },
+    {
+      "source": "lfp",
+      "target": "cathode",
+      "type": "hypernym",
+      "weight": 0.8
+    },
+    {
+      "source": "ternary",
+      "target": "cathode",
+      "type": "hypernym",
+      "weight": 0.8
+    },
+    {
+      "source": "cathode",
+      "target": "lithium_battery",
+      "type": "composed_of",
+      "weight": 0.7
+    },
+    {
+      "source": "lfp",
+      "target": "carbon_coating",
+      "type": "composed_of",
+      "weight": 0.7
+    },
+    {
+      "source": "carbon_nanotube",
+      "target": "lithium_battery",
+      "type": "composed_of",
+      "weight": 0.6
+    },
+    {
+      "source": "graphene",
+      "target": "lithium_battery",
+      "type": "composed_of",
+      "weight": 0.6
+    },
+    {
+      "source": "solid_state_electrolyte",
+      "target": "lithium_battery",
+      "type": "composed_of",
+      "weight": 0.7
+    },
+    {
+      "source": "perovskite",
+      "target": "solar_cell",
+      "type": "hypernym",
+      "weight": 0.8
+    },
+    {
+      "source": "quantum_dot",
+      "target": "display",
+      "type": "used_by",
+      "weight": 0.6
+    },
+    {
+      "source": "crispr",
+      "target": "gene_editing",
+      "type": "alias",
+      "weight": 1.0
+    },
+    {
+      "source": "mutant",
+      "target": "tgfb2_ecd",
+      "type": "variant_of",
+      "weight": 0.7
+    },
+    {
+      "source": "fusion_protein",
+      "target": "tgfb2_ecd",
+      "type": "composed_of",
+      "weight": 0.7
+    },
+    {
+      "source": "fusion_protein",
+      "target": "antibody",
+      "type": "composed_of",
+      "weight": 0.7
+    },
+    {
+      "source": "fusion_protein",
+      "target": "pd1",
+      "type": "target",
+      "weight": 0.6
+    },
+    {
+      "source": "tgfb2_ecd",
+      "target": "tgf_beta",
+      "type": "binds",
+      "weight": 0.7
+    },
+    {
+      "source": "fusion_protein",
+      "target": "degradation",
+      "type": "property_of",
+      "weight": 0.5
+    },
+    {
+      "source": "cancer",
+      "target": "fusion_protein",
+      "type": "treated_by",
+      "weight": 0.6
+    },
+    {
+      "source": "pagerank",
+      "target": "linked_db",
+      "type": "used_for",
+      "weight": 0.7
+    },
+    {
+      "source": "pagerank",
+      "target": "search_engine",
+      "type": "used_by",
+      "weight": 0.7
+    },
+    {
+      "source": "search_engine",
+      "target": "linked_db",
+      "type": "used_for",
+      "weight": 0.6
+    }
+  ],
+  "patents": [
+    {
+      "id": "CN115648723A",
+      "type": "patent",
+      "names": {
+        "zh": [
+          "一种磷酸铁锂正极材料及其制备方法和应用"
+        ],
+        "en": [
+          "一种磷酸铁锂正极材料及其制备方法和应用"
+        ]
+      },
+      "aliases": [
+        "CN115648723A"
+      ],
+      "ipc": [
+        "H01M4/58"
+      ],
+      "frequency": 5,
+      "patents": [],
+      "metadata": {
+        "title": "一种磷酸铁锂正极材料及其制备方法和应用",
+        "domain": "new_energy",
+        "language": "zh",
+        "applicant": "宁德时代新能源科技股份有限公司",
+        "publication_date": "2023-01-20",
+        "source": "sample"
+      }
+    },
+    {
+      "id": "CN116342156A",
+      "type": "patent",
+      "names": {
+        "zh": [
+          "一种三元锂正极材料前驱体及其制备方法"
+        ],
+        "en": [
+          "一种三元锂正极材料前驱体及其制备方法"
+        ]
+      },
+      "aliases": [
+        "CN116342156A"
+      ],
+      "ipc": [
+        "H01M4/525"
+      ],
+      "frequency": 5,
+      "patents": [],
+      "metadata": {
+        "title": "一种三元锂正极材料前驱体及其制备方法",
+        "domain": "new_energy",
+        "language": "zh",
+        "applicant": "比亚迪股份有限公司",
+        "publication_date": "2023-06-30",
+        "source": "sample"
+      }
+    },
+    {
+      "id": "CN116390940A",
+      "type": "patent",
+      "names": {
+        "zh": [
+          "TGFBR2-ECD突变体及包含其的融合蛋白与应用"
+        ],
+        "en": [
+          "TGFBR2-ECD突变体及包含其的融合蛋白与应用"
+        ]
+      },
+      "aliases": [
+        "CN116390940A"
+      ],
+      "ipc": [
+        "C07K14/705",
+        "A61K38/17"
+      ],
+      "frequency": 46,
+      "patents": [],
+      "metadata": {
+        "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+        "domain": "biomed",
+        "language": "zh",
+        "applicant": "PCT/CN2021/119565",
+        "publication_date": "2023-07-04",
+        "source": "ocr"
+      }
+    },
+    {
+      "id": "CN117231456A",
+      "type": "patent",
+      "names": {
+        "zh": [
+          "一种钙钛矿太阳能电池及其制备方法"
+        ],
+        "en": [
+          "一种钙钛矿太阳能电池及其制备方法"
+        ]
+      },
+      "aliases": [
+        "CN117231456A"
+      ],
+      "ipc": [
+        "H02S10/10"
+      ],
+      "frequency": 5,
+      "patents": [],
+      "metadata": {
+        "title": "一种钙钛矿太阳能电池及其制备方法",
+        "domain": "new_energy",
+        "language": "zh",
+        "applicant": "隆基绿能科技股份有限公司",
+        "publication_date": "2023-10-15",
+        "source": "sample"
+      }
+    },
+    {
+      "id": "CN118123789A",
+      "type": "patent",
+      "names": {
+        "zh": [
+          "一种石墨烯-碳纳米管复合导热材料及其制备方法"
+        ],
+        "en": [
+          "一种石墨烯-碳纳米管复合导热材料及其制备方法"
+        ]
+      },
+      "aliases": [
+        "CN118123789A"
+      ],
+      "ipc": [
+        "C01B32/194"
+      ],
+      "frequency": 5,
+      "patents": [],
+      "metadata": {
+        "title": "一种石墨烯-碳纳米管复合导热材料及其制备方法",
+        "domain": "new_material",
+        "language": "zh",
+        "applicant": "清华大学",
+        "publication_date": "2023-11-20",
+        "source": "sample"
+      }
+    },
+    {
+      "id": "CN118234567A",
+      "type": "patent",
+      "names": {
+        "zh": [
+          "一种CRISPR-Cas9基因编辑系统及其在疾病治疗中的应用"
+        ],
+        "en": [
+          "一种CRISPR-Cas9基因编辑系统及其在疾病治疗中的应用"
+        ]
+      },
+      "aliases": [
+        "CN118234567A"
+      ],
+      "ipc": [
+        "C12N15/113"
+      ],
+      "frequency": 5,
+      "patents": [],
+      "metadata": {
+        "title": "一种CRISPR-Cas9基因编辑系统及其在疾病治疗中的应用",
+        "domain": "biomed",
+        "language": "zh",
+        "applicant": "北京大学",
+        "publication_date": "2024-01-10",
+        "source": "sample"
+      }
+    },
+    {
+      "id": "CN118345678A",
+      "type": "patent",
+      "names": {
+        "zh": [
+          "一种固态锂电池电解质材料及其制备方法"
+        ],
+        "en": [
+          "一种固态锂电池电解质材料及其制备方法"
+        ]
+      },
+      "aliases": [
+        "CN118345678A"
+      ],
+      "ipc": [
+        "H01M10/056"
+      ],
+      "frequency": 5,
+      "patents": [],
+      "metadata": {
+        "title": "一种固态锂电池电解质材料及其制备方法",
+        "domain": "new_energy",
+        "language": "zh",
+        "applicant": "国轩高股份有限公司",
+        "publication_date": "2024-02-15",
+        "source": "sample"
+      }
+    },
+    {
+      "id": "CN118456789A",
+      "type": "patent",
+      "names": {
+        "zh": [
+          "一种量子点发光材料及其在显示器件中的应用"
+        ],
+        "en": [
+          "一种量子点发光材料及其在显示器件中的应用"
+        ]
+      },
+      "aliases": [
+        "CN118456789A"
+      ],
+      "ipc": [
+        "C09K11/02"
+      ],
+      "frequency": 5,
+      "patents": [],
+      "metadata": {
+        "title": "一种量子点发光材料及其在显示器件中的应用",
+        "domain": "new_material",
+        "language": "zh",
+        "applicant": "京东方科技集团股份有限公司",
+        "publication_date": "2024-03-20",
+        "source": "sample"
+      }
+    },
+    {
+      "id": "CN118567890A",
+      "type": "patent",
+      "names": {
+        "zh": [
+          "一种PD-1抗体及其在肿瘤免疫治疗中的应用"
+        ],
+        "en": [
+          "一种PD-1抗体及其在肿瘤免疫治疗中的应用"
+        ]
+      },
+      "aliases": [
+        "CN118567890A"
+      ],
+      "ipc": [
+        "C07K16/28"
+      ],
+      "frequency": 5,
+      "patents": [],
+      "metadata": {
+        "title": "一种PD-1抗体及其在肿瘤免疫治疗中的应用",
+        "domain": "biomed",
+        "language": "zh",
+        "applicant": "信达生物制药（苏州）有限公司",
+        "publication_date": "2024-04-10",
+        "source": "sample"
+      }
+    },
+    {
+      "id": "CN202310000001A",
+      "type": "patent",
+      "names": {
+        "zh": [
+          "一种高容量磷酸铁锂正极材料及其制备方法"
+        ],
+        "en": [
+          "一种高容量磷酸铁锂正极材料及其制备方法"
+        ]
+      },
+      "aliases": [
+        "CN202310000001A"
+      ],
+      "ipc": [
+        "H01M4/58"
+      ],
+      "frequency": 2,
+      "patents": [],
+      "metadata": {
+        "title": "一种高容量磷酸铁锂正极材料及其制备方法",
+        "domain": "new_energy",
+        "language": "zh",
+        "applicant": "宁德时代新能源科技股份有限公司",
+        "publication_date": "2024-01-15",
+        "source": "sample"
+      }
+    },
+    {
+      "id": "CN202310000002A",
+      "type": "patent",
+      "names": {
+        "zh": [
+          "三元锂离子电池正极材料及其制备工艺"
+        ],
+        "en": [
+          "三元锂离子电池正极材料及其制备工艺"
+        ]
+      },
+      "aliases": [
+        "CN202310000002A"
+      ],
+      "ipc": [
+        "H01M4/505"
+      ],
+      "frequency": 2,
+      "patents": [],
+      "metadata": {
+        "title": "三元锂离子电池正极材料及其制备工艺",
+        "domain": "new_energy",
+        "language": "zh",
+        "applicant": "比亚迪股份有限公司",
+        "publication_date": "2024-02-20",
+        "source": "sample"
+      }
+    },
+    {
+      "id": "CN202310000003A",
+      "type": "patent",
+      "names": {
+        "zh": [
+          "钙钛矿太阳能电池及其制备方法"
+        ],
+        "en": [
+          "钙钛矿太阳能电池及其制备方法"
+        ]
+      },
+      "aliases": [
+        "CN202310000003A"
+      ],
+      "ipc": [
+        "H02S10/10"
+      ],
+      "frequency": 2,
+      "patents": [],
+      "metadata": {
+        "title": "钙钛矿太阳能电池及其制备方法",
+        "domain": "new_energy",
+        "language": "zh",
+        "applicant": "协鑫科技有限公司",
+        "publication_date": "2024-03-10",
+        "source": "sample"
+      }
+    },
+    {
+      "id": "CN202310000004A",
+      "type": "patent",
+      "names": {
+        "zh": [
+          "石墨烯复合材料及其在锂离子电池负极中的应用"
+        ],
+        "en": [
+          "石墨烯复合材料及其在锂离子电池负极中的应用"
+        ]
+      },
+      "aliases": [
+        "CN202310000004A"
+      ],
+      "ipc": [
+        "H01M4/38"
+      ],
+      "frequency": 2,
+      "patents": [],
+      "metadata": {
+        "title": "石墨烯复合材料及其在锂离子电池负极中的应用",
+        "domain": "new_energy",
+        "language": "zh",
+        "applicant": "清华大学",
+        "publication_date": "2024-01-20",
+        "source": "sample"
+      }
+    },
+    {
+      "id": "CN202310000005A",
+      "type": "patent",
+      "names": {
+        "zh": [
+          "一种CRISPR-Cas9基因编辑系统及其应用"
+        ],
+        "en": [
+          "一种CRISPR-Cas9基因编辑系统及其应用"
+        ]
+      },
+      "aliases": [
+        "CN202310000005A"
+      ],
+      "ipc": [
+        "C12N15/113"
+      ],
+      "frequency": 2,
+      "patents": [],
+      "metadata": {
+        "title": "一种CRISPR-Cas9基因编辑系统及其应用",
+        "domain": "biomed",
+        "language": "zh",
+        "applicant": "北京大学生命科学学院",
+        "publication_date": "2024-02-28",
+        "source": "sample"
+      }
+    },
+    {
+      "id": "CN202310000006A",
+      "type": "patent",
+      "names": {
+        "zh": [
+          "碳纳米管导电剂的制备方法及其在锂电池中的应用"
+        ],
+        "en": [
+          "碳纳米管导电剂的制备方法及其在锂电池中的应用"
+        ]
+      },
+      "aliases": [
+        "CN202310000006A"
+      ],
+      "ipc": [
+        "C01B32/16"
+      ],
+      "frequency": 2,
+      "patents": [],
+      "metadata": {
+        "title": "碳纳米管导电剂的制备方法及其在锂电池中的应用",
+        "domain": "new_energy",
+        "language": "zh",
+        "applicant": "中科院山西煤化所",
+        "publication_date": "2024-03-05",
+        "source": "sample"
+      }
+    },
+    {
+      "id": "CN202310000007A",
+      "type": "patent",
+      "names": {
+        "zh": [
+          "一种固态电池电解质材料"
+        ],
+        "en": [
+          "一种固态电池电解质材料"
+        ]
+      },
+      "aliases": [
+        "CN202310000007A"
+      ],
+      "ipc": [
+        "H01M10/052"
+      ],
+      "frequency": 2,
+      "patents": [],
+      "metadata": {
+        "title": "一种固态电池电解质材料",
+        "domain": "new_energy",
+        "language": "zh",
+        "applicant": "中国科学院物理研究所",
+        "publication_date": "2024-02-15",
+        "source": "sample"
+      }
+    },
+    {
+      "id": "CN202310000008A",
+      "type": "patent",
+      "names": {
+        "zh": [
+          "单克隆抗体药物及其制备方法"
+        ],
+        "en": [
+          "单克隆抗体药物及其制备方法"
+        ]
+      },
+      "aliases": [
+        "CN202310000008A"
+      ],
+      "ipc": [
+        "C12N15/13"
+      ],
+      "frequency": 2,
+      "patents": [],
+      "metadata": {
+        "title": "单克隆抗体药物及其制备方法",
+        "domain": "biomed",
+        "language": "zh",
+        "applicant": "信达生物制药",
+        "publication_date": "2024-01-30",
+        "source": "sample"
+      }
+    },
+    {
+      "id": "CN202310000009A",
+      "type": "patent",
+      "names": {
+        "zh": [
+          "钠离子电池正极材料及其制备方法"
+        ],
+        "en": [
+          "钠离子电池正极材料及其制备方法"
+        ]
+      },
+      "aliases": [
+        "CN202310000009A"
+      ],
+      "ipc": [
+        "H01M4/58"
+      ],
+      "frequency": 2,
+      "patents": [],
+      "metadata": {
+        "title": "钠离子电池正极材料及其制备方法",
+        "domain": "new_energy",
+        "language": "zh",
+        "applicant": "中科海钠科技有限公司",
+        "publication_date": "2024-03-12",
+        "source": "sample"
+      }
+    },
+    {
+      "id": "CN202310000010A",
+      "type": "patent",
+      "names": {
+        "zh": [
+          "mRNA疫苗及其制备方法"
+        ],
+        "en": [
+          "mRNA疫苗及其制备方法"
+        ]
+      },
+      "aliases": [
+        "CN202310000010A"
+      ],
+      "ipc": [
+        "A61K39/00"
+      ],
+      "frequency": 2,
+      "patents": [],
+      "metadata": {
+        "title": "mRNA疫苗及其制备方法",
+        "domain": "biomed",
+        "language": "zh",
+        "applicant": "艾博生物科技有限公司",
+        "publication_date": "2024-02-10",
+        "source": "sample"
+      }
+    },
+    {
+      "id": "US6285999B1",
+      "type": "patent",
+      "names": {
+        "zh": [
+          "Method for node ranking in a linked database"
+        ],
+        "en": [
+          "Method for node ranking in a linked database"
+        ]
+      },
+      "aliases": [
+        "US6285999B1"
+      ],
+      "ipc": [
+        "G06F17/30"
+      ],
+      "frequency": 108,
+      "patents": [],
+      "metadata": {
+        "title": "Method for node ranking in a linked database",
+        "domain": "computer",
+        "language": "en",
+        "applicant": "The Board of Trustees of the Leland Stanford Junior University",
+        "publication_date": "2001-09-04",
+        "source": "ocr"
+      }
+    }
+  ],
+  "patent_edges": [
+    {
+      "source": "CN115648723A",
+      "target": "CN116342156A",
+      "type": "same_ipc_subclass",
+      "weight": 0.75,
+      "reasons": [
+        "same_ipc_subclass",
+        "shared_terms"
+      ]
+    },
+    {
+      "source": "CN115648723A",
+      "target": "CN117231456A",
+      "type": "same_domain",
+      "weight": 0.3,
+      "reasons": [
+        "same_domain"
+      ]
+    },
+    {
+      "source": "CN115648723A",
+      "target": "CN118345678A",
+      "type": "same_ipc_subclass",
+      "weight": 0.75,
+      "reasons": [
+        "same_ipc_subclass"
+      ]
+    },
+    {
+      "source": "CN115648723A",
+      "target": "CN202310000001A",
+      "type": "same_ipc_group",
+      "weight": 1.0,
+      "reasons": [
+        "same_ipc_group",
+        "shared_terms"
+      ]
+    },
+    {
+      "source": "CN115648723A",
+      "target": "CN202310000002A",
+      "type": "same_ipc_subclass",
+      "weight": 0.75,
+      "reasons": [
+        "same_ipc_subclass",
+        "shared_terms"
+      ]
+    },
+    {
+      "source": "CN115648723A",
+      "target": "CN202310000003A",
+      "type": "same_domain",
+      "weight": 0.3,
+      "reasons": [
+        "same_domain"
+      ]
+    },
+    {
+      "source": "CN115648723A",
+      "target": "CN202310000004A",
+      "type": "same_ipc_subclass",
+      "weight": 0.75,
+      "reasons": [
+        "same_ipc_subclass"
+      ]
+    },
+    {
+      "source": "CN115648723A",
+      "target": "CN202310000007A",
+      "type": "same_ipc_subclass",
+      "weight": 0.75,
+      "reasons": [
+        "same_ipc_subclass"
+      ]
+    },
+    {
+      "source": "CN115648723A",
+      "target": "CN202310000009A",
+      "type": "same_ipc_group",
+      "weight": 1.0,
+      "reasons": [
+        "same_ipc_group",
+        "shared_terms"
+      ]
+    },
+    {
+      "source": "CN116342156A",
+      "target": "CN117231456A",
+      "type": "same_domain",
+      "weight": 0.3,
+      "reasons": [
+        "same_domain"
+      ]
+    },
+    {
+      "source": "CN116342156A",
+      "target": "CN118345678A",
+      "type": "same_ipc_subclass",
+      "weight": 0.75,
+      "reasons": [
+        "same_ipc_subclass",
+        "shared_terms"
+      ]
+    },
+    {
+      "source": "CN116342156A",
+      "target": "CN202310000001A",
+      "type": "same_ipc_subclass",
+      "weight": 0.75,
+      "reasons": [
+        "same_ipc_subclass",
+        "shared_terms"
+      ]
+    },
+    {
+      "source": "CN116342156A",
+      "target": "CN202310000002A",
+      "type": "shared_terms",
+      "weight": 1.0,
+      "reasons": [
+        "same_ipc_subclass",
+        "shared_terms"
+      ]
+    },
+    {
+      "source": "CN116342156A",
+      "target": "CN202310000003A",
+      "type": "same_domain",
+      "weight": 0.3,
+      "reasons": [
+        "same_domain"
+      ]
+    },
+    {
+      "source": "CN116342156A",
+      "target": "CN202310000004A",
+      "type": "same_ipc_subclass",
+      "weight": 0.75,
+      "reasons": [
+        "same_ipc_subclass"
+      ]
+    },
+    {
+      "source": "CN116342156A",
+      "target": "CN202310000006A",
+      "type": "shared_terms",
+      "weight": 0.625,
+      "reasons": [
+        "shared_terms"
+      ]
+    },
+    {
+      "source": "CN116342156A",
+      "target": "CN202310000007A",
+      "type": "same_ipc_subclass",
+      "weight": 0.75,
+      "reasons": [
+        "same_ipc_subclass",
+        "shared_terms"
+      ]
+    },
+    {
+      "source": "CN116342156A",
+      "target": "CN202310000009A",
+      "type": "same_ipc_subclass",
+      "weight": 0.75,
+      "reasons": [
+        "same_ipc_subclass",
+        "shared_terms"
+      ]
+    },
+    {
+      "source": "CN116390940A",
+      "target": "CN118234567A",
+      "type": "same_domain",
+      "weight": 0.3,
+      "reasons": [
+        "same_domain"
+      ]
+    },
+    {
+      "source": "CN116390940A",
+      "target": "CN118567890A",
+      "type": "same_ipc_subclass",
+      "weight": 0.75,
+      "reasons": [
+        "same_ipc_subclass",
+        "shared_terms"
+      ]
+    },
+    {
+      "source": "CN116390940A",
+      "target": "CN202310000005A",
+      "type": "same_domain",
+      "weight": 0.3,
+      "reasons": [
+        "same_domain"
+      ]
+    },
+    {
+      "source": "CN116390940A",
+      "target": "CN202310000008A",
+      "type": "shared_terms",
+      "weight": 0.688,
+      "reasons": [
+        "shared_terms"
+      ]
+    },
+    {
+      "source": "CN116390940A",
+      "target": "CN202310000010A",
+      "type": "same_ipc_subclass",
+      "weight": 0.75,
+      "reasons": [
+        "same_ipc_subclass"
+      ]
+    },
+    {
+      "source": "CN117231456A",
+      "target": "CN118345678A",
+      "type": "same_domain",
+      "weight": 0.3,
+      "reasons": [
+        "same_domain"
+      ]
+    },
+    {
+      "source": "CN117231456A",
+      "target": "CN202310000001A",
+      "type": "same_domain",
+      "weight": 0.3,
+      "reasons": [
+        "same_domain"
+      ]
+    },
+    {
+      "source": "CN117231456A",
+      "target": "CN202310000003A",
+      "type": "same_ipc_group",
+      "weight": 1.0,
+      "reasons": [
+        "same_ipc_group",
+        "shared_terms"
+      ]
+    },
+    {
+      "source": "CN118123789A",
+      "target": "CN118456789A",
+      "type": "same_domain",
+      "weight": 0.3,
+      "reasons": [
+        "same_domain"
+      ]
+    },
+    {
+      "source": "CN118123789A",
+      "target": "CN202310000004A",
+      "type": "shared_terms",
+      "weight": 0.75,
+      "reasons": [
+        "shared_terms"
+      ]
+    },
+    {
+      "source": "CN118123789A",
+      "target": "CN202310000006A",
+      "type": "same_ipc_subclass",
+      "weight": 0.75,
+      "reasons": [
+        "same_ipc_subclass",
+        "shared_terms"
+      ]
+    },
+    {
+      "source": "CN118234567A",
+      "target": "CN118567890A",
+      "type": "same_domain",
+      "weight": 0.3,
+      "reasons": [
+        "same_domain"
+      ]
+    },
+    {
+      "source": "CN118234567A",
+      "target": "CN202310000005A",
+      "type": "same_ipc_group",
+      "weight": 1.0,
+      "reasons": [
+        "same_ipc_group",
+        "shared_terms"
+      ]
+    },
+    {
+      "source": "CN118234567A",
+      "target": "CN202310000008A",
+      "type": "same_ipc_subclass",
+      "weight": 0.75,
+      "reasons": [
+        "same_ipc_subclass"
+      ]
+    },
+    {
+      "source": "CN118234567A",
+      "target": "CN202310000010A",
+      "type": "same_domain",
+      "weight": 0.3,
+      "reasons": [
+        "same_domain"
+      ]
+    },
+    {
+      "source": "CN118345678A",
+      "target": "CN202310000001A",
+      "type": "same_ipc_subclass",
+      "weight": 0.75,
+      "reasons": [
+        "same_ipc_subclass"
+      ]
+    },
+    {
+      "source": "CN118345678A",
+      "target": "CN202310000002A",
+      "type": "same_ipc_subclass",
+      "weight": 0.75,
+      "reasons": [
+        "same_ipc_subclass",
+        "shared_terms"
+      ]
+    },
+    {
+      "source": "CN118345678A",
+      "target": "CN202310000003A",
+      "type": "same_domain",
+      "weight": 0.3,
+      "reasons": [
+        "same_domain"
+      ]
+    },
+    {
+      "source": "CN118345678A",
+      "target": "CN202310000004A",
+      "type": "same_ipc_subclass",
+      "weight": 0.75,
+      "reasons": [
+        "same_ipc_subclass"
+      ]
+    },
+    {
+      "source": "CN118345678A",
+      "target": "CN202310000006A",
+      "type": "shared_terms",
+      "weight": 0.625,
+      "reasons": [
+        "shared_terms"
+      ]
+    },
+    {
+      "source": "CN118345678A",
+      "target": "CN202310000007A",
+      "type": "shared_terms",
+      "weight": 1.0,
+      "reasons": [
+        "same_ipc_subclass",
+        "shared_terms"
+      ]
+    },
+    {
+      "source": "CN118345678A",
+      "target": "CN202310000009A",
+      "type": "same_ipc_subclass",
+      "weight": 0.75,
+      "reasons": [
+        "same_ipc_subclass",
+        "shared_terms"
+      ]
+    },
+    {
+      "source": "CN118567890A",
+      "target": "CN202310000005A",
+      "type": "same_domain",
+      "weight": 0.3,
+      "reasons": [
+        "same_domain"
+      ]
+    },
+    {
+      "source": "CN118567890A",
+      "target": "CN202310000008A",
+      "type": "shared_terms",
+      "weight": 1.0,
+      "reasons": [
+        "shared_terms"
+      ]
+    },
+    {
+      "source": "CN118567890A",
+      "target": "CN202310000010A",
+      "type": "same_domain",
+      "weight": 0.3,
+      "reasons": [
+        "same_domain"
+      ]
+    },
+    {
+      "source": "CN202310000001A",
+      "target": "CN202310000002A",
+      "type": "same_ipc_subclass",
+      "weight": 0.75,
+      "reasons": [
+        "same_ipc_subclass",
+        "shared_terms"
+      ]
+    },
+    {
+      "source": "CN202310000001A",
+      "target": "CN202310000003A",
+      "type": "same_domain",
+      "weight": 0.3,
+      "reasons": [
+        "same_domain"
+      ]
+    },
+    {
+      "source": "CN202310000001A",
+      "target": "CN202310000004A",
+      "type": "same_ipc_subclass",
+      "weight": 0.75,
+      "reasons": [
+        "same_ipc_subclass"
+      ]
+    },
+    {
+      "source": "CN202310000001A",
+      "target": "CN202310000007A",
+      "type": "same_ipc_subclass",
+      "weight": 0.75,
+      "reasons": [
+        "same_ipc_subclass"
+      ]
+    },
+    {
+      "source": "CN202310000001A",
+      "target": "CN202310000009A",
+      "type": "same_ipc_group",
+      "weight": 1.0,
+      "reasons": [
+        "same_ipc_group",
+        "shared_terms"
+      ]
+    },
+    {
+      "source": "CN202310000002A",
+      "target": "CN202310000004A",
+      "type": "same_ipc_subclass",
+      "weight": 0.75,
+      "reasons": [
+        "same_ipc_subclass"
+      ]
+    },
+    {
+      "source": "CN202310000002A",
+      "target": "CN202310000006A",
+      "type": "shared_terms",
+      "weight": 0.625,
+      "reasons": [
+        "shared_terms"
+      ]
+    },
+    {
+      "source": "CN202310000002A",
+      "target": "CN202310000007A",
+      "type": "same_ipc_subclass",
+      "weight": 0.75,
+      "reasons": [
+        "same_ipc_subclass",
+        "shared_terms"
+      ]
+    },
+    {
+      "source": "CN202310000002A",
+      "target": "CN202310000009A",
+      "type": "same_ipc_subclass",
+      "weight": 0.75,
+      "reasons": [
+        "same_ipc_subclass",
+        "shared_terms"
+      ]
+    },
+    {
+      "source": "CN202310000005A",
+      "target": "CN202310000008A",
+      "type": "same_ipc_subclass",
+      "weight": 0.75,
+      "reasons": [
+        "same_ipc_subclass"
+      ]
+    },
+    {
+      "source": "CN202310000005A",
+      "target": "CN202310000010A",
+      "type": "same_domain",
+      "weight": 0.3,
+      "reasons": [
+        "same_domain"
+      ]
+    },
+    {
+      "source": "CN202310000006A",
+      "target": "CN202310000009A",
+      "type": "shared_terms",
+      "weight": 0.75,
+      "reasons": [
+        "shared_terms"
+      ]
+    },
+    {
+      "source": "CN202310000008A",
+      "target": "CN202310000010A",
+      "type": "same_domain",
+      "weight": 0.3,
+      "reasons": [
+        "same_domain"
+      ]
+    }
+  ],
+  "patent_term_edges": [
+    {
+      "source": "CN115648723A",
+      "target": "lithium_carbonate",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN202310000001A",
+      "target": "lithium_carbonate",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN118345678A",
+      "target": "lithium_salt",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN202310000007A",
+      "target": "lithium_salt",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN115648723A",
+      "target": "lfp",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN202310000001A",
+      "target": "lfp",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN116342156A",
+      "target": "ternary",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN202310000002A",
+      "target": "ternary",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN115648723A",
+      "target": "cathode",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN116342156A",
+      "target": "cathode",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN202310000001A",
+      "target": "cathode",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN202310000002A",
+      "target": "cathode",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN115648723A",
+      "target": "carbon_coating",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN202310000001A",
+      "target": "carbon_coating",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN115648723A",
+      "target": "lithium_battery",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN116342156A",
+      "target": "lithium_battery",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN118345678A",
+      "target": "lithium_battery",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN202310000001A",
+      "target": "lithium_battery",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN202310000002A",
+      "target": "lithium_battery",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN202310000006A",
+      "target": "lithium_battery",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN202310000007A",
+      "target": "lithium_battery",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN202310000009A",
+      "target": "lithium_battery",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN117231456A",
+      "target": "solar_cell",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN202310000003A",
+      "target": "solar_cell",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN118456789A",
+      "target": "display",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN118234567A",
+      "target": "gene_editing",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN202310000005A",
+      "target": "gene_editing",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN117231456A",
+      "target": "perovskite",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN202310000003A",
+      "target": "perovskite",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN118123789A",
+      "target": "graphene",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN202310000004A",
+      "target": "graphene",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN118123789A",
+      "target": "carbon_nanotube",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN202310000006A",
+      "target": "carbon_nanotube",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN118345678A",
+      "target": "solid_state_electrolyte",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN202310000007A",
+      "target": "solid_state_electrolyte",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN118456789A",
+      "target": "quantum_dot",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN118234567A",
+      "target": "crispr",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN202310000005A",
+      "target": "crispr",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN118567890A",
+      "target": "pd1",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN202310000008A",
+      "target": "pd1",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN116390940A",
+      "target": "pd1",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN202310000010A",
+      "target": "mrna",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN116390940A",
+      "target": "tgfb2_ecd",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN116390940A",
+      "target": "tgf_beta",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN116390940A",
+      "target": "fusion_protein",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN116390940A",
+      "target": "mutant",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN116390940A",
+      "target": "degradation",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN118567890A",
+      "target": "antibody",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN202310000008A",
+      "target": "antibody",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN116390940A",
+      "target": "antibody",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN118567890A",
+      "target": "cancer",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN202310000008A",
+      "target": "cancer",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "CN116390940A",
+      "target": "cancer",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "US6285999B1",
+      "target": "pagerank",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "US6285999B1",
+      "target": "linked_db",
+      "type": "mentions",
+      "weight": 1.0
+    },
+    {
+      "source": "US6285999B1",
+      "target": "search_engine",
+      "type": "mentions",
+      "weight": 1.0
+    }
   ]
 }

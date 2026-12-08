@@ -24,6 +24,7 @@
     concept: "#b9c8df",
     property: "#e879f9",
     algorithm: "#4ade80",
+    patent: "#f59e0b",
   };
   const TYPE_LABELS = {
     material: "材料",
@@ -36,6 +37,7 @@
     concept: "概念",
     property: "性质",
     algorithm: "算法",
+    patent: "专利",
   };
   const MODE_LABELS = {
     bm25: "BM25",
@@ -555,15 +557,22 @@
     svg.innerHTML = "";
     const nodes = data.nodes || [];
     const edges = data.edges || [];
-    $("#graphBadge").textContent = `${nodes.length} 节点 · ${edges.length} 边`;
+    const layers = data.layers || {};
+    $("#graphBadge").textContent = `${layers.patents || 0} 专利 · ${layers.terms || 0} 术语 · ${edges.length} 边`;
     const width = 980, height = 620, cx = width / 2, cy = height / 2;
-    const rx = 410, ry = 250;
     const positions = {};
-    nodes.forEach((node, index) => {
-      const angle = (index / Math.max(1, nodes.length)) * Math.PI * 2 - Math.PI / 2;
-      positions[node.id] = { x: cx + rx * Math.cos(angle), y: cy + ry * Math.sin(angle) };
-    });
-    const edgeLayer = svgEl("g", { opacity: "0.55" });
+    const patentNodes = nodes.filter((node) => node.type === "patent");
+    const termNodes = nodes.filter((node) => node.type !== "patent");
+    const placeRing = (list, rx, ry, offset = -Math.PI / 2) => {
+      list.forEach((node, index) => {
+        const angle = (index / Math.max(1, list.length)) * Math.PI * 2 + offset;
+        positions[node.id] = { x: cx + rx * Math.cos(angle), y: cy + ry * Math.sin(angle) };
+      });
+    };
+    // Two explicit layers: patent numbers inner, terminology outer.
+    placeRing(patentNodes, 245, 155);
+    placeRing(termNodes, 425, 265);
+    const edgeLayer = svgEl("g", { opacity: "0.62" });
     const nodeLayer = svgEl("g");
     svg.appendChild(edgeLayer);
     svg.appendChild(nodeLayer);
@@ -571,35 +580,52 @@
     edges.forEach((edge) => {
       const a = positions[edge.source], b = positions[edge.target];
       if (!a || !b) return;
+      const isPatentEdge = edge.type.startsWith("same_") || edge.type === "shared_terms";
+      const isMention = edge.type === "mentions";
+      const stroke = isPatentEdge
+        ? "rgba(245,158,11,0.34)"
+        : isMention
+          ? "rgba(245,158,11,0.18)"
+          : "rgba(126,158,205,0.28)";
       const line = svgEl("line", {
         x1: a.x, y1: a.y, x2: b.x, y2: b.y,
-        stroke: "rgba(126,158,205,0.28)",
-        "stroke-width": "1.3",
+        stroke,
+        "stroke-width": isPatentEdge ? "1.5" : "1.1",
       });
       edgeLayer.appendChild(line);
       const text = svgEl("text", {
         x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 - 3,
         fill: "rgba(148,167,198,0.65)", "font-size": "8", "text-anchor": "middle",
       });
-      text.textContent = edge.type;
+      // Classification/mention edges are numerous; only label term-term edges.
+      text.textContent = isPatentEdge || isMention ? "" : edge.type;
       edgeLayer.appendChild(text);
       edgeEls.push({ edge, line, text });
     });
     nodes.forEach((node) => {
       const p = positions[node.id];
       const color = TYPE_COLORS[node.type] || "#9fb0cc";
-      const radius = 5 + Math.min(8, Math.sqrt(node.frequency || 10) / 2.2);
+      const isPatent = node.type === "patent";
+      const radius = isPatent
+        ? 5 + Math.min(5, Math.sqrt(node.frequency || 10) / 4)
+        : 5 + Math.min(8, Math.sqrt(node.frequency || 10) / 2.2);
       node._baseRadius = radius;
       const group = svgEl("g", { style: "cursor:pointer" });
       const circle = svgEl("circle", {
         cx: p.x, cy: p.y, r: radius,
-        fill: color, "fill-opacity": "0.24", stroke: color, "stroke-width": "1.8",
+        fill: color, "fill-opacity": isPatent ? "0.3" : "0.24", stroke: color,
+        "stroke-width": isPatent ? "1.5" : "1.8",
       });
       const label = svgEl("text", {
-        x: p.x, y: p.y + radius + 12,
-        fill: "#c9d7ee", "font-size": "9.5", "text-anchor": "middle",
+        x: p.x, y: p.y + radius + (isPatent ? 11 : 12),
+        fill: isPatent ? "#ffd89a" : "#c9d7ee",
+        "font-size": isPatent ? "8" : "9.5",
+        "text-anchor": "middle",
       });
-      label.textContent = node.label || node.id;
+      const fullLabel = node.label || node.id;
+      label.textContent = isPatent && fullLabel.length > 10
+        ? `${fullLabel.slice(0, 4)}…${fullLabel.slice(-4)}`
+        : fullLabel;
       group.appendChild(circle);
       group.appendChild(label);
       group.addEventListener("click", () => selectGraphNode(node.id));
@@ -615,7 +641,7 @@
       .join("");
 
     state.graphRender = { nodes, edges, positions, edgeEls, nodeLayer, edgeLayer };
-    if (nodes.length) selectGraphNode(nodes[0].id);
+    if (nodes.length) selectGraphNode((patentNodes[0] || nodes[0]).id);
   }
 
   function selectGraphNode(nodeId) {
@@ -628,7 +654,7 @@
       const active = n.id === nodeId;
       n._el.circle.setAttribute("fill-opacity", active ? "0.85" : "0.18");
       n._el.circle.setAttribute("r", active ? Math.max(11, n._baseRadius) : n._baseRadius);
-      n._el.label.setAttribute("fill", active ? "#ffffff" : "#c9d7ee");
+      n._el.label.setAttribute("fill", active ? "#ffffff" : (n.type === "patent" ? "#ffd89a" : "#c9d7ee"));
       n._el.label.setAttribute("font-weight", active ? "700" : "400");
     });
     render.edgeEls.forEach(({ edge, line, text }) => {
@@ -645,16 +671,27 @@
         return { edge: e, other };
       })
       .filter((x) => x.other);
+    const isPatent = node.type === "patent";
+    const meta = node.metadata || {};
+    const patentNeighbors = neighbors.filter(({ other }) => other.type === "patent");
+    const termNeighbors = neighbors.filter(({ other }) => other.type !== "patent");
+    const neighborLabel = (other) => (other.type === "patent" ? `${other.id} · 专利` : `${other.label || other.id} · ${TYPE_LABELS[other.type] || other.type}`);
     $("#graphDetail").className = "node-detail";
     $("#graphDetail").innerHTML = `
       <h3>${escapeHtml(node.label || node.id)}</h3>
-      <div class="node-en">${escapeHtml(node.label_en || "")} · ${escapeHtml(TYPE_LABELS[node.type] || node.type)}</div>
+      <div class="node-en">${escapeHtml(isPatent ? (meta.title || node.label_en || "") : (node.label_en || ""))} · ${escapeHtml(TYPE_LABELS[node.type] || node.type)}</div>
       <div class="node-block"><h4>IPC</h4><p>${(node.ipc || []).map(escapeHtml).join(" · ") || "—"}</p></div>
-      <div class="node-block"><h4>频次</h4><p>${fmt(node.frequency)}</p></div>
-      <div class="node-block"><h4>关联专利</h4><p>${(node.patents || []).map(escapeHtml).join(" · ") || "—"}</p></div>
+      ${isPatent ? `
+        <div class="node-block"><h4>领域 / 语言</h4><p>${escapeHtml(meta.domain || "—")} · ${escapeHtml(meta.language || "—")}</p></div>
+        <div class="node-block"><h4>切片数</h4><p>${fmt(node.frequency)}</p></div>
+      ` : `
+        <div class="node-block"><h4>频次</h4><p>${fmt(node.frequency)}</p></div>
+        <div class="node-block"><h4>关联专利</h4><p>${(node.patents || []).map(escapeHtml).join(" · ") || "—"}</p></div>
+      `}
       <div class="node-block"><h4>1-hop 邻居（${neighbors.length}）</h4>
+        ${isPatent ? `<p class="small">术语 ${termNeighbors.length} · 同分类/相似专利 ${patentNeighbors.length}</p>` : ""}
         <div class="edge-list">
-          ${neighbors.map(({ edge, other }) => `<div class="edge-item" data-node="${escapeHtml(other.id)}"><span>${escapeHtml(other.label || other.id)}</span><span>${escapeHtml(edge.type)} · ${Number(edge.weight).toFixed(2)}</span></div>`).join("") || '<span class="soft small">无</span>'}
+          ${neighbors.map(({ edge, other }) => `<div class="edge-item" data-node="${escapeHtml(other.id)}"><span>${escapeHtml(neighborLabel(other))}</span><span>${escapeHtml(edge.type)} · ${Number(edge.weight).toFixed(2)}</span></div>`).join("") || '<span class="soft small">无</span>'}
         </div>
       </div>`;
     $$(".edge-item", $("#graphDetail")).forEach((el) => el.addEventListener("click", () => selectGraphNode(el.dataset.node)));
