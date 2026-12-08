@@ -76,7 +76,7 @@
 
 - **真实 OCR 语料**：中文扫描件 `CN116390940A`（TGFBR2-ECD 融合蛋白，15 页）用 RapidOCR 识别；英文 `US6285999B1`（PageRank，12 页）使用文本层 + 附图 OCR。页面图像、页码、章节、表格/附图模态、OCR 置信度都进入检索证据。
 - **真实索引算法**：FastEmbed 多语言向量 + 本地 FAISS `IVF_FLAT`（`nlist/nprobe`），对应生产 Milvus `IVF_FLAT`；BM25 + dense + 图谱三路召回，RRF `K=60` 融合，BGE CrossEncoder 重排。
-- **双语知识图谱**：28 节点 / 22 边，最长别名匹配 + 上下文/IPC 消歧 + 1-hop 加权扩展；扩展词只放大召回，不替换原 query。
+- **三层知识图谱**：20 个专利号节点 + 28 个术语节点；56 条 `mentions` + 56 条专利分类边（IPC/共享术语）+ 22 条术语边。最长别名匹配 + 上下文/IPC 消歧 + 术语 1-hop 扩展；专利–专利分类边做 0.5 衰减二跳，扩展词只放大召回，不替换原 query。
 - **可溯源答案**：抽取式生成，逐句绑定 `[C1]` 引用，附专利号、页码、章节、模态和页面原图；四维 groundedness（数值 0.35 / 引用 0.30 / 事实 0.20 / 逻辑 0.15）。
 - **可验证消融**：12 条标注查询 × 5 种模式，指标为 Hit@10 / MRR / NDCG@10 / 引用命中 / Groundedness / 延迟。
 
@@ -98,20 +98,20 @@ pytest
 
 | 模式 | Hit@10 | MRR | NDCG@10 | 引用命中 | Groundedness | 平均耗时 |
 |---|---:|---:|---:|---:|---:|---:|
-| BM25 | 0.917 | 0.917 | 0.872 | 0.917 | 1.000 | 11.2 ms |
-| Dense (FAISS IVF_FLAT) | 1.000 | 1.000 | 0.949 | 1.000 | 0.993 | 11.7 ms |
-| BM25 + Dense + RRF | 1.000 | 1.000 | 0.956 | 1.000 | 0.987 | 13.0 ms |
-| Hybrid + KG expansion | 1.000 | 1.000 | 0.956 | 1.000 | 0.983 | 15.3 ms |
-| Graph + BGE CrossEncoder | 1.000 | 1.000 | 0.956 | 1.000 | 0.985 | 2206.0 ms |
+| BM25 | 0.917 | 0.917 | 0.872 | 0.917 | 1.000 | 9.8 ms |
+| Dense (FAISS IVF_FLAT) | 1.000 | 1.000 | 0.949 | 1.000 | 0.993 | 11.6 ms |
+| BM25 + Dense + RRF | 1.000 | 1.000 | 0.956 | 1.000 | 0.987 | 12.8 ms |
+| Hybrid + KG expansion | 1.000 | 1.000 | 0.956 | 1.000 | 0.985 | 13.3 ms |
+| Graph + BGE CrossEncoder | 1.000 | 1.000 | 0.956 | 1.000 | 0.993 | 2035.3 ms |
 
 - BM25 的唯一失败是中文 query 检索英文 PageRank 专利，Dense 多语言向量把 Hit@10 从 0.917 提到 1.000。
 - RRF 把 NDCG@10 从 0.949 提到 0.956。
 - 图谱在这 20 篇小语料上没有继续提升 NDCG（期望专利已排第 1），它的价值在召回补充和专利 boost；文档保留真实结果，不伪造提升。
-- CrossEncoder 在本机 CPU 上约 2.2 s/query，UI 如实展示 `rerank_ms`；生产应使用 GPU / bge-reranker-v2-m3。
+- CrossEncoder 在本机 CPU 上约 2.0–2.4 s/query，UI 如实展示 `rerank_ms`；生产应使用 GPU / bge-reranker-v2-m3。
 
 > 边界：这是 12 条查询 / 20 篇专利的演示回归集，不是统计意义上的 benchmark；生产映射（1.5M 专利、Milvus `nlist=4096`、BGE-large、Redis L2）见 [docs/v2_optimization.md](docs/v2_optimization.md)。
 >
-> 切片与图谱对齐：v2 当前是字段级/页级规则切片（520 字、OCR 60 字 overlap），**尚未接入**旧 `PatentChunker` 的权利要求依赖/化学式保护；图谱是人工整理的 28 节点双语图，查询期做**别名词典最长匹配实体链接**，**没有 NER/RE 模型**。详见 [docs/v2_optimization.md#43-切片与图谱对齐的真实边界](docs/v2_optimization.md#43-切片与图谱对齐的真实边界)。
+> 切片与图谱对齐：v2 当前是字段级/页级规则切片（520 字、OCR 60 字 overlap），**尚未接入**旧 `PatentChunker` 的权利要求依赖/化学式保护；图谱是三层异构图（20 专利 + 28 术语，专利层按 IPC/共享术语规则构图），查询期做**别名词典最长匹配实体链接**，**没有 NER/RE 模型**。详见 [docs/v2_optimization.md#43-切片与图谱对齐的真实边界](docs/v2_optimization.md#43-切片与图谱对齐的真实边界)。
 
 ### UI 截图
 

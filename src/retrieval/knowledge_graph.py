@@ -36,6 +36,13 @@ DEFAULT_EXPANSION_WEIGHTS = {
     "treated_by": 0.6,
     "used_for": 0.7,
     "used_by": 0.7,
+    # Patent layer.  The edge weight already carries the classification
+    # strength, so these multipliers are neutral.
+    "mentions": 1.0,
+    "same_ipc_group": 1.0,
+    "same_ipc_subclass": 1.0,
+    "same_domain": 1.0,
+    "shared_terms": 1.0,
 }
 
 
@@ -48,6 +55,7 @@ class KGNode:
     ipc: List[str] = field(default_factory=list)
     frequency: int = 0
     patents: List[str] = field(default_factory=list)
+    metadata: Dict[str, Any] = field(default_factory=dict)
 
     @property
     def primary_zh(self) -> str:
@@ -140,6 +148,15 @@ class PatentKnowledgeGraph:
         self.alias_map: Dict[str, Set[str]] = {}
         self._load()
 
+    def _add_edge(self, raw: Dict[str, Any]) -> None:
+        source, target = raw.get("source"), raw.get("target")
+        if source not in self.nodes or target not in self.nodes:
+            return
+        edge = KGEdge(source, target, raw.get("type", ""), float(raw.get("weight", 0.5)))
+        self.edges.append(edge)
+        self.adjacency.setdefault(edge.source, []).append((edge.target, edge, True))
+        self.adjacency.setdefault(edge.target, []).append((edge.source, edge, False))
+
     def _load(self) -> None:
         data = json.loads(self.path.read_text(encoding="utf-8"))
         for raw in data.get("nodes", []):
@@ -151,19 +168,65 @@ class PatentKnowledgeGraph:
                 ipc=raw.get("ipc", []),
                 frequency=int(raw.get("frequency", 0)),
                 patents=raw.get("patents", []),
+                metadata=raw.get("metadata", {}),
             )
             self.nodes[node.id] = node
             for alias in set(node.aliases + node.names.get("zh", []) + node.names.get("en", [])):
                 if alias:
                     self.alias_map.setdefault(alias.casefold(), set()).add(node.id)
+
+        # New patent layer.  For backward compatibility with the old term-only
+        # JSON, synthesize patent nodes from the term→patent lists.
+        patent_nodes = data.get("patents", [])
+        if not patent_nodes:
+            seen: Dict[str, List[str]] = {}
+            for node in list(self.nodes.values()):
+                for pid in node.patents:
+                    seen.setdefault(pid, []).append(node.id)
+            patent_nodes = [
+                {
+                    "id": pid,
+                    "type": "patent",
+                    "names": {"zh": [pid], "en": [pid]},
+                    "aliases": [pid],
+                    "ipc": [],
+                    "frequency": 0,
+                    "metadata": {"title": pid},
+                }
+                for pid in sorted(seen)
+            ]
+        for raw in patent_nodes:
+            node = KGNode(
+                id=raw["id"],
+                names=raw.get("names", {}),
+                aliases=list(dict.fromkeys(raw.get("aliases", [raw["id"]]))),
+                type="patent",
+                ipc=raw.get("ipc", []),
+                frequency=int(raw.get("frequency", 0)),
+                patents=[],
+                metadata=raw.get("metadata", {}),
+            )
+            self.nodes.setdefault(node.id, node)
+            # Patent titles are not aliases: matching a long title in a query
+            # would create spurious links.  Only the patent number is indexed.
+            for alias in node.aliases:
+                if alias:
+                    self.alias_map.setdefault(alias.casefold(), set()).add(node.id)
+
         for raw in data.get("edges", []):
-            if raw["source"] not in self.nodes or raw["target"] not in self.nodes:
-                continue
-            edge = KGEdge(raw["source"], raw["target"], raw.get("type", ""), float(raw.get("weight", 0.5)))
-            self.edges.append(edge)
-            self.adjacency.setdefault(edge.source, []).append((edge.target, edge, True))
-            self.adjacency.setdefault(edge.target, []).append((edge.source, edge, False))
-        logger.info("Knowledge graph loaded: %d nodes, %d edges", len(self.nodes), len(self.edges))
+            self._add_edge(raw)
+        for raw in data.get("patent_term_edges", []):
+            self._add_edge(raw)
+        for raw in data.get("patent_edges", []):
+            self._add_edge(raw)
+
+        patent_count = sum(1 for node in self.nodes.values() if node.type == "patent")
+        logger.info(
+            "Knowledge graph loaded: %d nodes (%d patents), %d edges",
+            len(self.nodes),
+            patent_count,
+            len(self.edges),
+        )
 
     # ------------------------------------------------------------------ link
     def _context_score(self, node: KGNode, query: str) -> float:
@@ -241,6 +304,12 @@ class PatentKnowledgeGraph:
             node = self.nodes.get(entity.node_id)
             if not node:
                 continue
+            # A linked patent is itself the strongest patent signal.
+            if node.type == "patent":
+                expansion.patent_boosts[node.id] = max(
+                    expansion.patent_boosts.get(node.id, 0.0), 1.0
+                )
+            # A linked term directly mentions these patents.
             for patent_id in node.patents:
                 expansion.patent_boosts[patent_id] = max(
                     expansion.patent_boosts.get(patent_id, 0.0), 1.0
@@ -258,6 +327,26 @@ class PatentKnowledgeGraph:
                 scored.append((weight, target, edge, outgoing))
             scored.sort(key=lambda x: -x[0])
             for weight, target, edge, outgoing in scored[: self.max_expansions_per_node]:
+                if target.type == "patent":
+                    # Patent–patent classification edges contribute a weaker
+                    # boost than a direct term→patent mention.
+                    expansion.patent_boosts[target.id] = max(
+                        expansion.patent_boosts.get(target.id, 0.0), weight
+                    )
+                    # One additional classification hop with decay: a term
+                    # linked to patent A can surface A's same-IPC/shared-term
+                    # siblings, but never dominates A itself.
+                    sibling_edges = [
+                        (nid, e) for nid, e, _ in self.adjacency.get(target.id, [])
+                        if nid in self.nodes and self.nodes[nid].type == "patent"
+                    ]
+                    sibling_edges.sort(key=lambda item: -item[1].weight)
+                    for sibling_id, sibling_edge in sibling_edges[: self.max_expansions_per_node]:
+                        boost = weight * 0.5 * sibling_edge.weight
+                        expansion.patent_boosts[sibling_id] = max(
+                            expansion.patent_boosts.get(sibling_id, 0.0), boost
+                        )
+                    continue
                 texts = [target.primary_zh, target.primary_en, *target.aliases[:2]]
                 for text in dict.fromkeys(t for t in texts if t):
                     if text.casefold() in query_low:
@@ -292,11 +381,18 @@ class PatentKnowledgeGraph:
         by_relation: Dict[str, int] = {}
         for edge in self.edges:
             by_relation[edge.type] = by_relation.get(edge.type, 0) + 1
+        patent_count = sum(1 for n in self.nodes.values() if n.type == "patent")
         return {
             "nodes": len(self.nodes),
             "edges": len(self.edges),
             "by_type": by_type,
             "by_relation": by_relation,
+            "layers": {
+                "patents": patent_count,
+                "terms": len(self.nodes) - patent_count,
+                "patent_edges": sum(1 for e in self.edges if e.type.startswith("same_") or e.type == "shared_terms"),
+                "mentions_edges": sum(1 for e in self.edges if e.type == "mentions"),
+            },
             "sample_nodes": [
                 {"id": n.id, "zh": n.primary_zh, "en": n.primary_en, "type": n.type}
                 for n in list(self.nodes.values())[:10]
@@ -305,16 +401,26 @@ class PatentKnowledgeGraph:
 
     def to_dict(self) -> Dict[str, Any]:
         """Serialize the graph for the UI visualization."""
+        patent_count = sum(1 for n in self.nodes.values() if n.type == "patent")
         return {
+            "layers": {
+                "patents": patent_count,
+                "terms": len(self.nodes) - patent_count,
+                "nodes": len(self.nodes),
+                "edges": len(self.edges),
+            },
             "nodes": [
                 {
                     "id": n.id,
-                    "label": n.primary_zh,
-                    "label_en": n.primary_en,
+                    # Patent nodes are labeled by patent number; the title is
+                    # kept in label_en/metadata for the detail panel.
+                    "label": n.id if n.type == "patent" else n.primary_zh,
+                    "label_en": (n.metadata.get("title") if n.type == "patent" else n.primary_en) or n.primary_en,
                     "type": n.type,
                     "ipc": n.ipc,
                     "frequency": n.frequency,
                     "patents": n.patents,
+                    "metadata": n.metadata,
                 }
                 for n in self.nodes.values()
             ],

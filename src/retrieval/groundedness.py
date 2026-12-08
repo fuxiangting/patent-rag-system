@@ -94,6 +94,9 @@ class GroundednessChecker:
 
         # 1) numeric consistency
         answer_without_cites = CITE_RE.sub("", answer or "")
+        # Citation metadata such as "（说明书，第12页，text）" is provenance,
+        # not a factual claim; do not count its page number as unsupported.
+        answer_without_cites = re.sub(r"（[^（）]*第\d+页[^（）]*）", "", answer_without_cites)
         numeric_total = numeric_valid = 0
         for match in NUMBER_RE.finditer(answer_without_cites):
             number = match.group(1)

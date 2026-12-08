@@ -49,6 +49,7 @@ patent-rag-system-v3/
 │   ├── ingest_patents.py    # 专利导入脚本
 │   ├── batch_ingest.py      # 批量导入脚本
 │   ├── build_multimodal_case.py # 真实 PDF OCR/分块
+│   ├── build_patent_graph.py    # 三层专利图谱构图
 │   └── evaluate_patent_rag.py   # 五模式消融评测
 │
 ├── docs/                     # 文档目录
@@ -98,7 +99,7 @@ patent-rag-system-v3/
 
 - 真实公开专利 OCR：`CN116390940A`（中文扫描件，15 页）+ `US6285999B1`（英文 PageRank，12 页）；页面图像、页码、章节、表格/附图模态、OCR 置信度进入证据。
 - 本地 FAISS `IVF_FLAT`（`nlist/nprobe`）复现生产 Milvus 索引算法；BM25 + dense + 图谱三路召回，RRF `K=60`，BGE CrossEncoder 重排。
-- 双语知识图谱 28 节点 / 22 边，最长别名匹配 + 1-hop 扩展 + 专利 boost。
+- 三层知识图谱：20 个专利号节点 + 28 个术语节点；56 条 mentions + 56 条专利分类边（IPC/共享术语）+ 22 条术语边；最长别名匹配 + 1-hop 扩展 + 专利 boost。
 - 抽取式答案 + `[C1]` 引用 + 四维 groundedness；Web UI 可查看页面原图。
 - 12 条标注查询 × 5 模式消融：Hit@10 / MRR / NDCG@10 / 引用命中 / 延迟。
 
@@ -107,7 +108,7 @@ patent-rag-system-v3/
 ```bash
 python run_web.py          # http://127.0.0.1:8010
 python scripts/evaluate_patent_rag.py
-pytest                     # 76 passed
+pytest                     # 77 passed
 ```
 
 ## 快速开始
