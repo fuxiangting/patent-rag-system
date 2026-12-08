@@ -110,6 +110,8 @@ pytest
 - CrossEncoder 在本机 CPU 上约 2.2 s/query，UI 如实展示 `rerank_ms`；生产应使用 GPU / bge-reranker-v2-m3。
 
 > 边界：这是 12 条查询 / 20 篇专利的演示回归集，不是统计意义上的 benchmark；生产映射（1.5M 专利、Milvus `nlist=4096`、BGE-large、Redis L2）见 [docs/v2_optimization.md](docs/v2_optimization.md)。
+>
+> 切片与图谱对齐：v2 当前是字段级/页级规则切片（520 字、OCR 60 字 overlap），**尚未接入**旧 `PatentChunker` 的权利要求依赖/化学式保护；图谱是人工整理的 28 节点双语图，查询期做**别名词典最长匹配实体链接**，**没有 NER/RE 模型**。详见 [docs/v2_optimization.md#43-切片与图谱对齐的真实边界](docs/v2_optimization.md#43-切片与图谱对齐的真实边界)。
 
 ### UI 截图
 

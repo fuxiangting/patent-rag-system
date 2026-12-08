@@ -25,7 +25,7 @@
 | 融合排序 | RRF | RRF，`K=60`，对 dense/BM25/graph 三路按排名融合 |
 | 重排序 | BGE-Reranker | FastEmbed `BAAI/bge-reranker-base` CrossEncoder（CPU ONNX） |
 | 查询理解 | 实体/意图/IPC | 语言、意图、复杂度、实体链接、IPC 预测、图谱扩展 |
-| 专利分块 | 章节/权利要求 | 章节 + 页码 + 模态 + OCR 置信度 + 页面图像 |
+| 专利分块 | 章节/权利要求 | 字段级/页级规则切片 + 页码 + 模态 + OCR 置信度 + 页面图像（旧 `PatentChunker` 的权要依赖/化学式保护尚未接入 v2，见 4.3） |
 | 幻觉检测 | 四维检测 | 数值 0.35 / 引用 0.30 / 事实 0.20 / 逻辑 0.15 |
 | 缓存 | L1/L2/L3 | L1 LRU + L3 磁盘（L2 Redis 保留配置，默认关闭） |
 | 路由 | 简单/中等/复杂 | 简单走 BM25+缓存；复杂走图谱+CE，路由原因可见 |
@@ -128,6 +128,44 @@ answer + citations + groundedness + funnel + timings + cache
 - **1-hop + 频次截断**：控制扩展规模，避免多跳爆炸；每个节点最多 5 个扩展词。
 - **抽取式答案**：默认不调用 LLM，所有句子来自证据，引用可逐条核对；LLM 改写作为可选配置，不默认开启。
 - **四维 groundedness**：数值/引用是硬约束，事实/逻辑是软约束；低分报告问题，不静默放行。
+
+### 4.3 切片与图谱对齐的真实边界
+
+这一节专门澄清“切片方式”和“图谱对齐是否用 NER”，避免把规则实现说成模型能力。
+
+**当前 v2 的切片是三条规则路径：**
+
+1. **结构化示例 JSON**（`load_sample_patents`）：
+   - `abstract` 单独一块；
+   - `claims` 按条切分，每条权利要求一块；
+   - `description` 用 `_split_description` 按 `。！？.`/换行切句，累计到 520 字，**无 overlap**。
+2. **OCR PDF**（`build_multimodal_case.py`）：
+   - 每页先 OCR 或取文本层；
+   - `chunk_page_text` 按 `。！？.;\n` 切句，累计到 520 字；
+   - 超长片段用 520 字滑窗、overlap 60；
+   - 小于 30 字的碎片丢弃；
+   - 每个 chunk 继承页级 `section / modality / image / bbox / ocr_confidence`。
+3. **旧版 `PatentChunker`**（`src/ingestion/chunker.py`）：
+   - 设计上支持章节解析、权利要求依赖上下文、`ChemicalProtector` 化学式/生物序列保护；
+   - 参数为 `max_chunk_size=500`、`min_chunk_size=50`、`overlap_size=50`；
+   - **但当前 v2 服务没有接入它**，`create_patent_chunker()` 也没有被 v2 调用。因此 v2 目前**没有**权利要求父级上下文、化学式保护和真正的章节级分块。
+
+**这意味着：** 切片是“可解释的规则/长度切片”，不是语义分块；优点是页码/模态可追溯，缺点是边界依赖标点和 OCR 质量，跨栏/表格可能断裂。若要严格兑现项目介绍里的“智能文档分块”，下一步应把 `PatentChunker` 接入 v2，并补上页码映射。
+
+**图谱对齐没有使用 NER 模型。**
+
+- `data/patent_graph.json` 是人工整理的 28 节点 / 22 边双语图（名称、别名、类型、IPC、频次、关联专利）。
+- 查询时的 `PatentKnowledgeGraph.link()` 是**别名词典 + 最长匹配**的实体链接（gazetteer / alias-based entity linking）：
+  - 别名大小写归一；
+  - 按别名长度降序最长匹配；
+  - 拉丁词加词边界，避免 `PD-1` 匹配 `PD-10`；
+  - 重叠区间抑制；
+  - 类型/IPC/频次做上下文消歧；
+  - 精确名称置信度 0.98，别名 0.9。
+- 这不是 NER：没有 BIO 标注、没有 BERT/HanLP/LLM 实体抽取，也没有自动 NER+RE 构图。
+- `src/query/understanding.py` 里有 `ChemicalRecognizer`、`IPCRecognizer`、`OrganizationRecognizer`，但都是规则/词典识别，且 v2 服务没有使用这个 v1 引擎；该文件还明确注释“申请人提取：实际应用中需要 NER 识别”。
+
+**如果要补 NER/RE，合理路线是：** HanLP/BERT-NER 或 LLM 抽取实体 → 实体归一化（中英文别名）→ entity linking 到现有图谱 → 关系抽取/人工校验 → 用标注集评估实体 P/R/F1 和链接准确率。当前版本没有声称已经做到这一步。
 
 ---
 
@@ -246,7 +284,8 @@ pytest
 - 没有声称 1.5M 专利线上性能；所有数字来自 20 篇 demo 语料。
 - 没有默认调用 LLM；`config/demo.yaml` 中 `llm.enabled=false`，回答是抽取式的。
 - OCR 有识别误差；页面图像和置信度保留给人工核对。
-- 图谱是小型人工图，不是自动构建的大规模知识图谱。
+- 图谱是小型人工图，不是自动构建的大规模知识图谱；查询期是别名词典实体链接，**没有 NER/RE 模型**。
+- v2 没有接入旧 `PatentChunker` 的权利要求依赖/化学式保护；当前是字段级/页级规则切片（详见 4.3）。
 - CPU CrossEncoder 延迟约 2.2 s；UI 如实展示 `rerank_ms`，不隐藏成本。
 
 ---
