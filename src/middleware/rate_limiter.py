@@ -2,6 +2,7 @@
 API限流器模块 - 滑动窗口限流实现
 支持按IP、用户、API Key限流，可配置Redis分布式存储或内存存储
 """
+import asyncio
 import logging
 import time
 from collections import defaultdict
@@ -214,8 +215,12 @@ class RateLimiter:
         return self._limiter.is_allowed(key, config.limit, config.window)
 
     def is_allowed(self, key: str, limit: int = 100, window: int = 60) -> bool:
-        """直接检查限流"""
+        """直接检查限流（布尔便捷接口）"""
         return self._limiter.is_allowed(key, limit, window).allowed
+
+    def check_key(self, key: str, limit: int = 100, window: int = 60) -> RateLimitResult:
+        """检查限流并返回完整结果（供中间件读取 headers/retry_after）"""
+        return self._limiter.is_allowed(key, limit, window)
 
     def get_remaining(self, key: str, limit: int = 100, window: int = 60) -> int:
         """获取剩余请求数"""
@@ -227,14 +232,20 @@ class RateLimiter:
 # ================================
 
 def create_rate_limit_middleware(limiter: RateLimiter):
-    """创建FastAPI限流中间件"""
-    async def middleware(request, call_next):
+    """创建FastAPI限流中间件。
+
+    FastAPI/Starlette calls the returned callable inside an event loop and
+    awaits the coroutine.  Unit tests and scripts often call it synchronously;
+    in that case we run the coroutine to completion so both usages work.
+    """
+
+    async def _run(request, call_next):
         forwarded = request.headers.get("X-Forwarded-For")
         client_ip = forwarded.split(",")[0].strip() if forwarded else (
             request.client.host if request.client else "unknown"
         )
 
-        result = limiter.is_allowed(client_ip, limit=100, window=60)
+        result = limiter.check_key(client_ip, limit=100, window=60)
 
         if not result.allowed:
             from fastapi.responses import JSONResponse
@@ -242,15 +253,22 @@ def create_rate_limit_middleware(limiter: RateLimiter):
                 status_code=429,
                 content={
                     "detail": "请求过于频繁，请稍后再试",
-                    "retry_after": result.retry_after
+                    "retry_after": result.retry_after,
                 },
-                headers=result.headers
+                headers=result.headers,
             )
 
         response = await call_next(request)
         for header, value in result.headers.items():
             response.headers[header] = value
         return response
+
+    def middleware(request, call_next):
+        try:
+            asyncio.get_running_loop()
+        except RuntimeError:
+            return asyncio.run(_run(request, call_next))
+        return _run(request, call_next)
 
     return middleware
 

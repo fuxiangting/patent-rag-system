@@ -19,6 +19,12 @@ faiss-cpu>=1.7.4
 # faiss-gpu>=1.7.4  # GPU版本，需要CUDA
 rank-bm25>=0.2.2
 
+# v2 多模态 / 轻量本地推理（无需 API Key）
+fastembed>=0.3.0          # 多语言 MiniLM + BGE CrossEncoder (ONNX)
+rapidocr-onnxruntime>=1.3.0  # 扫描件 OCR
+onnxruntime>=1.17.0
+jieba>=0.42.1
+
 # ============================================
 # API服务
 # ============================================

@@ -1040,11 +1040,27 @@ class PatentRAGGraph:
         
         stopwords = set(['的', '了', '在', '是', '和', '与', '或', '等', '及', '一种', '最新'])
         
-        words = re.findall(r'[\u4e00-\u9fa5]+|[a-zA-Z]+|\d+', query)
-        
+        try:
+            import jieba
+
+            for term in (
+                "磷酸铁锂", "三元材料", "固态电解质", "钙钛矿", "石墨烯",
+                "碳纳米管", "量子点", "基因编辑", "融合蛋白", "抗体",
+            ):
+                jieba.add_word(term)
+            words = [w.strip() for w in jieba.lcut(query) if w.strip()]
+        except Exception:
+            words = re.findall(r'[\u4e00-\u9fa5]+|[a-zA-Z]+|\d+', query)
+            expanded: List[str] = []
+            for word in words:
+                if re.fullmatch(r'[\u4e00-\u9fa5]{3,}', word):
+                    expanded.extend(word[i:i + 2] for i in range(len(word) - 1))
+                else:
+                    expanded.append(word)
+            words = expanded
+
         keywords = [w for w in words if w not in stopwords and len(w) > 1]
-        
-        return keywords
+        return list(dict.fromkeys(keywords))
     
     def _detect_domain(self, query: str) -> Optional[str]:
         """检测领域"""

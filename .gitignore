@@ -135,6 +135,9 @@ data/indexes/*
 !data/indexes/.gitkeep
 data/checkpoints/*
 !data/checkpoints/.gitkeep
+data/cache/
+data/models/
+data/ocr_test/
 logs/*
 !logs/.gitkeep
 

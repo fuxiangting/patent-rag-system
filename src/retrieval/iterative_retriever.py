@@ -178,17 +178,23 @@ class QueryRewriter:
         例如: 磷酸铁锂 → [磷酸铁锂, LiFePO4, LFP, 磷酸铁锂电池]
         """
         expanded_queries = [query]
-        
+
+        # 合并内置词典与领域配置，领域配置只做补充而不是覆盖内置同义词。
+        synonym_map = {term: list(syns) for term, syns in self.PATENT_SYNONYMS.items()}
+        for term, syns in self.domain_synonyms.items():
+            merged = synonym_map.get(term, []) + list(syns)
+            synonym_map[term] = list(dict.fromkeys(merged))
+
         # 构建所有可能的同义词组合
         terms_to_expand = []
         term_positions = []
-        
-        for term, synonyms in {**self.PATENT_SYNONYMS, **self.domain_synonyms}.items():
+
+        for term, synonyms in synonym_map.items():
             if term in query:
                 terms_to_expand.append((term, synonyms))
                 start_idx = query.find(term)
                 term_positions.append((start_idx, start_idx + len(term)))
-        
+
         if not terms_to_expand:
             return expanded_queries
         
@@ -213,19 +219,19 @@ class QueryRewriter:
         generate_combinations(0, [])
         
         # 去重
-        expanded_queries = list(set(expanded_queries))
-        
-        # 生成OR查询
+        combinations = list(dict.fromkeys(expanded_queries))
+
+        # 生成OR查询，并放在组合查询之前，避免被截断丢弃。
         or_queries = []
         for term, synonyms in terms_to_expand:
             or_query = query.replace(term, f"({term} OR {' OR '.join(synonyms)})")
             or_queries.append(or_query)
-        
-        expanded_queries.extend(or_queries)
-        
+
+        expanded_queries = list(dict.fromkeys(combinations + or_queries))
+
         logger.info(f"同义词扩展: {query} → {len(expanded_queries)} 个查询")
-        
-        return expanded_queries[:5]  # 限制查询数量
+
+        return expanded_queries[:8]  # 限制查询数量
     
     def _hypernym_expansion(self, query: str) -> List[str]:
         """

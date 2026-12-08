@@ -21,17 +21,24 @@ patent-rag-system-v3/
 │
 ├── src/                      # 源代码目录
 │   ├── __init__.py
-│   ├── main.py               # 主入口文件
 │   ├── core/                 # 核心模块
 │   │   ├── config.py        # 配置管理
-│   │   └── rag_system.py    # RAG系统核心
+│   │   ├── rag_system.py    # v1 RAG系统核心（保留）
+│   │   └── patent_service.py # v2 服务编排
 │   ├── retrieval/            # 检索模块
-│   │   ├── hybrid_retriever.py  # 混合检索器
-│   │   └── reranker.py      # 重排序器
+│   │   ├── hybrid_retriever.py  # v1 混合检索器
+│   │   ├── reranker.py      # v1 重排序器
+│   │   ├── patent_index.py  # v2 BM25 + FAISS + RRF + CE
+│   │   ├── embedding.py     # FastEmbed 多语言向量
+│   │   ├── faiss_ivf.py     # 本地 IVF_FLAT
+│   │   ├── rerank.py        # BGE CrossEncoder
+│   │   ├── knowledge_graph.py # 双语图谱链接/扩展
+│   │   └── groundedness.py  # 四维可靠性
 │   ├── graph/                # 工作流模块
 │   │   └── workflow.py      # LangGraph工作流
 │   ├── api/                  # API模块
-│   │   └── server.py        # FastAPI服务
+│   │   ├── server.py        # v1 FastAPI服务
+│   │   └── demo_server.py   # v2 演示 API
 │   ├── ingestion/            # 数据导入模块
 │   │   └── ingestor.py      # 数据导入器
 │   └── utils/                # 工具模块
@@ -40,17 +47,24 @@ patent-rag-system-v3/
 ├── scripts/                  # 脚本目录
 │   ├── download_models.py   # 模型下载脚本
 │   ├── ingest_patents.py    # 专利导入脚本
-│   └── batch_ingest.py      # 批量导入脚本
+│   ├── batch_ingest.py      # 批量导入脚本
+│   ├── build_multimodal_case.py # 真实 PDF OCR/分块
+│   └── evaluate_patent_rag.py   # 五模式消融评测
 │
 ├── docs/                     # 文档目录
 │   ├── quickstart.md        # 快速开始指南
 │   ├── api.md               # API文档
 │   ├── architecture.md      # 系统架构说明
 │   ├── domain_adaptation.md # 领域适配指南
-│   └── scaling.md           # 大规模部署指南
+│   ├── scaling.md           # 大规模部署指南
+│   └── v2_optimization.md   # v2 设计/评测/面试讲法
 │
 ├── data/                     # 数据目录
 │   ├── sample_patents/      # 示例数据
+│   ├── raw_patents/         # 真实公开专利 PDF
+│   ├── multimodal/          # OCR JSON + 页面图像
+│   ├── patent_graph.json    # 双语知识图谱
+│   ├── eval_results.json    # 消融评测结果
 │   └── indexes/             # 索引存储
 │
 ├── examples/                 # 示例代码
@@ -79,6 +93,22 @@ patent-rag-system-v3/
 - Docker一键部署
 - FastAPI服务
 - 支持GPU加速
+
+## v2 实战增强（真实 OCR + 可解释检索）
+
+- 真实公开专利 OCR：`CN116390940A`（中文扫描件，15 页）+ `US6285999B1`（英文 PageRank，12 页）；页面图像、页码、章节、表格/附图模态、OCR 置信度进入证据。
+- 本地 FAISS `IVF_FLAT`（`nlist/nprobe`）复现生产 Milvus 索引算法；BM25 + dense + 图谱三路召回，RRF `K=60`，BGE CrossEncoder 重排。
+- 双语知识图谱 28 节点 / 22 边，最长别名匹配 + 1-hop 扩展 + 专利 boost。
+- 抽取式答案 + `[C1]` 引用 + 四维 groundedness；Web UI 可查看页面原图。
+- 12 条标注查询 × 5 模式消融：Hit@10 / MRR / NDCG@10 / 引用命中 / 延迟。
+
+完整说明见 [docs/v2_optimization.md](docs/v2_optimization.md)。
+
+```bash
+python run_web.py          # http://127.0.0.1:8010
+python scripts/evaluate_patent_rag.py
+pytest                     # 76 passed
+```
 
 ## 快速开始
 

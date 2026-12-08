@@ -1,0 +1,282 @@
+{
+  "version": "1.0",
+  "description": "检索导向的专利知识图谱：实体类型/中英别名/IPC/1-hop 关系/关联专利。图由领域专家维护，本文件是演示子集。",
+  "nodes": [
+    {
+      "id": "lithium_carbonate",
+      "names": {"zh": ["碳酸锂"], "en": ["lithium carbonate", "Li2CO3"]},
+      "aliases": ["碳酸锂", "Li2CO3", "lithium carbonate", "lithium carbonate battery grade"],
+      "type": "material",
+      "ipc": ["H01M"],
+      "frequency": 120,
+      "patents": ["CN115648723A", "CN202310000001A"]
+    },
+    {
+      "id": "lithium_salt",
+      "names": {"zh": ["锂盐"], "en": ["lithium salt"]},
+      "aliases": ["锂盐", "lithium salt", "lithium salts"],
+      "type": "material",
+      "ipc": ["H01M"],
+      "frequency": 90,
+      "patents": ["CN118345678A", "CN202310000007A"]
+    },
+    {
+      "id": "lfp",
+      "names": {"zh": ["磷酸铁锂"], "en": ["lithium iron phosphate", "LFP", "LiFePO4"]},
+      "aliases": ["磷酸铁锂", "LiFePO4", "LFP", "lithium iron phosphate", "磷酸铁锂正极材料"],
+      "type": "material",
+      "ipc": ["H01M4/58"],
+      "frequency": 150,
+      "patents": ["CN115648723A", "CN202310000001A"]
+    },
+    {
+      "id": "ternary",
+      "names": {"zh": ["三元材料", "镍钴锰酸锂"], "en": ["NCM", "ternary cathode", "LiNiCoMnO2"]},
+      "aliases": ["三元材料", "三元正极", "NCM", "NCA", "LiNi0.8Co0.1Mn0.1O2", "ternary cathode"],
+      "type": "material",
+      "ipc": ["H01M4/505", "H01M4/525"],
+      "frequency": 110,
+      "patents": ["CN116342156A", "CN202310000002A"]
+    },
+    {
+      "id": "cathode",
+      "names": {"zh": ["正极材料"], "en": ["cathode material"]},
+      "aliases": ["正极材料", "正极", "cathode", "cathode material", "positive electrode"],
+      "type": "component",
+      "ipc": ["H01M4"],
+      "frequency": 180,
+      "patents": ["CN115648723A", "CN116342156A", "CN202310000001A", "CN202310000002A"]
+    },
+    {
+      "id": "carbon_coating",
+      "names": {"zh": ["碳包覆"], "en": ["carbon coating"]},
+      "aliases": ["碳包覆", "碳涂层", "carbon coating", "carbon coated"],
+      "type": "process",
+      "ipc": ["H01M4/62"],
+      "frequency": 80,
+      "patents": ["CN115648723A", "CN202310000001A"]
+    },
+    {
+      "id": "lithium_battery",
+      "names": {"zh": ["锂电池", "锂离子电池"], "en": ["lithium battery", "lithium-ion battery"]},
+      "aliases": ["锂电池", "锂离子电池", "lithium battery", "lithium-ion battery", "Li-ion"],
+      "type": "application",
+      "ipc": ["H01M10"],
+      "frequency": 220,
+      "patents": ["CN115648723A", "CN116342156A", "CN118345678A", "CN202310000001A", "CN202310000002A", "CN202310000006A", "CN202310000007A", "CN202310000009A"]
+    },
+    {
+      "id": "solar_cell",
+      "names": {"zh": ["太阳能电池", "光伏"], "en": ["solar cell", "photovoltaic"]},
+      "aliases": ["太阳能电池", "光伏", "solar cell", "photovoltaic", "PV"],
+      "type": "application",
+      "ipc": ["H01L31", "H02S10"],
+      "frequency": 85,
+      "patents": ["CN117231456A", "CN202310000003A"]
+    },
+    {
+      "id": "display",
+      "names": {"zh": ["显示器件", "显示"], "en": ["display", "display device"]},
+      "aliases": ["显示器件", "显示", "display", "display device", "QLED"],
+      "type": "application",
+      "ipc": ["H01L33", "G09F"],
+      "frequency": 60,
+      "patents": ["CN118456789A"]
+    },
+    {
+      "id": "gene_editing",
+      "names": {"zh": ["基因编辑"], "en": ["gene editing"]},
+      "aliases": ["基因编辑", "gene editing", "genome editing"],
+      "type": "technology",
+      "ipc": ["C12N15"],
+      "frequency": 75,
+      "patents": ["CN118234567A", "CN202310000005A"]
+    },
+    {
+      "id": "perovskite",
+      "names": {"zh": ["钙钛矿"], "en": ["perovskite", "CH3NH3PbI3"]},
+      "aliases": ["钙钛矿", "CH3NH3PbI3", "perovskite", "perovskite solar cell", "钙钛矿太阳能电池"],
+      "type": "material",
+      "ipc": ["H01L31/18", "H02S10/10"],
+      "frequency": 95,
+      "patents": ["CN117231456A", "CN202310000003A"]
+    },
+    {
+      "id": "graphene",
+      "names": {"zh": ["石墨烯"], "en": ["graphene"]},
+      "aliases": ["石墨烯", "graphene", "石墨烯片"],
+      "type": "material",
+      "ipc": ["C01B32/182", "H01M4/38"],
+      "frequency": 130,
+      "patents": ["CN118123789A", "CN202310000004A"]
+    },
+    {
+      "id": "carbon_nanotube",
+      "names": {"zh": ["碳纳米管"], "en": ["carbon nanotube", "CNT"]},
+      "aliases": ["碳纳米管", "carbon nanotube", "CNT", "CNTs"],
+      "type": "material",
+      "ipc": ["C01B32/158", "H01M4/62"],
+      "frequency": 100,
+      "patents": ["CN118123789A", "CN202310000006A"]
+    },
+    {
+      "id": "solid_state_electrolyte",
+      "names": {"zh": ["固态电解质", "固态电池"], "en": ["solid-state electrolyte", "solid-state battery"]},
+      "aliases": ["固态电解质", "固态电池", "solid-state electrolyte", "solid state battery", "solid electrolyte"],
+      "type": "material",
+      "ipc": ["H01M10/0562"],
+      "frequency": 85,
+      "patents": ["CN118345678A", "CN202310000007A"]
+    },
+    {
+      "id": "quantum_dot",
+      "names": {"zh": ["量子点"], "en": ["quantum dot", "QD"]},
+      "aliases": ["量子点", "quantum dot", "quantum dots", "QD"],
+      "type": "material",
+      "ipc": ["C09K11/02"],
+      "frequency": 70,
+      "patents": ["CN118456789A"]
+    },
+    {
+      "id": "crispr",
+      "names": {"zh": ["CRISPR", "基因编辑"], "en": ["CRISPR", "gene editing", "CRISPR-Cas9"]},
+      "aliases": ["CRISPR", "CRISPR-Cas9", "基因编辑", "gene editing", "Cas9"],
+      "type": "technology",
+      "ipc": ["C12N15/11", "C12N9/22"],
+      "frequency": 105,
+      "patents": ["CN118234567A", "CN202310000005A"]
+    },
+    {
+      "id": "pd1",
+      "names": {"zh": ["PD-1", "PD-L1", "免疫检查点"], "en": ["PD-1", "PD-L1", "immune checkpoint"]},
+      "aliases": ["PD-1", "PD-L1", "免疫检查点", "immune checkpoint", "programmed death"],
+      "type": "target",
+      "ipc": ["C07K16/28", "A61K39/395"],
+      "frequency": 115,
+      "patents": ["CN118567890A", "CN202310000008A", "CN116390940A"]
+    },
+    {
+      "id": "mrna",
+      "names": {"zh": ["mRNA", "信使RNA"], "en": ["mRNA", "messenger RNA"]},
+      "aliases": ["mRNA", "信使RNA", "messenger RNA", "mRNA vaccine", "mRNA疫苗"],
+      "type": "technology",
+      "ipc": ["A61K39/00", "C12N15/67"],
+      "frequency": 75,
+      "patents": ["CN202310000010A"]
+    },
+    {
+      "id": "tgfb2_ecd",
+      "names": {"zh": ["TGFBR2-ECD", "TGFBR2胞外域"], "en": ["TGFBR2-ECD", "TGFBR2 extracellular domain", "TGF-beta trap"]},
+      "aliases": ["TGFBR2-ECD", "TGFBR2ECD", "TGFBR2 胞外域", "TGFBR2胞外域", "TGFBR2 extracellular domain", "TGF-β trap", "TGF-beta trap"],
+      "type": "protein",
+      "ipc": ["C07K14/705", "A61K38/17"],
+      "frequency": 140,
+      "patents": ["CN116390940A"]
+    },
+    {
+      "id": "tgf_beta",
+      "names": {"zh": ["TGF-β", "转化生长因子β"], "en": ["TGF-beta", "transforming growth factor beta"]},
+      "aliases": ["TGF-β", "TGF-beta", "TGFβ", "转化生长因子β", "transforming growth factor beta"],
+      "type": "protein",
+      "ipc": ["C07K14/495"],
+      "frequency": 125,
+      "patents": ["CN116390940A"]
+    },
+    {
+      "id": "fusion_protein",
+      "names": {"zh": ["融合蛋白"], "en": ["fusion protein"]},
+      "aliases": ["融合蛋白", "双功能分子", "fusion protein", "bifunctional molecule"],
+      "type": "protein",
+      "ipc": ["C07K19/00"],
+      "frequency": 135,
+      "patents": ["CN116390940A"]
+    },
+    {
+      "id": "mutant",
+      "names": {"zh": ["突变体", "突变"], "en": ["mutant", "mutation"]},
+      "aliases": ["突变体", "突变", "mutant", "mutation", "variant"],
+      "type": "concept",
+      "ipc": ["C07K14/705"],
+      "frequency": 145,
+      "patents": ["CN116390940A"]
+    },
+    {
+      "id": "degradation",
+      "names": {"zh": ["降解", "断裂"], "en": ["degradation", "cleavage"]},
+      "aliases": ["降解", "断裂", "降解产物", "degradation", "cleavage", "fragmentation"],
+      "type": "property",
+      "ipc": ["C07K"],
+      "frequency": 90,
+      "patents": ["CN116390940A"]
+    },
+    {
+      "id": "antibody",
+      "names": {"zh": ["抗体"], "en": ["antibody"]},
+      "aliases": ["抗体", "单克隆抗体", "antibody", "mAb", "immunoglobulin"],
+      "type": "protein",
+      "ipc": ["C07K16"],
+      "frequency": 160,
+      "patents": ["CN118567890A", "CN202310000008A", "CN116390940A"]
+    },
+    {
+      "id": "cancer",
+      "names": {"zh": ["肿瘤", "癌症"], "en": ["cancer", "tumor"]},
+      "aliases": ["肿瘤", "癌症", "cancer", "tumor", "tumour", "oncology"],
+      "type": "application",
+      "ipc": ["A61P35"],
+      "frequency": 200,
+      "patents": ["CN118567890A", "CN202310000008A", "CN116390940A"]
+    },
+    {
+      "id": "pagerank",
+      "names": {"zh": ["PageRank", "页面排名", "节点排名"], "en": ["PageRank", "node ranking", "page ranking"]},
+      "aliases": ["PageRank", "PAGERANK", "页面排名", "节点排名", "node ranking", "page ranking", "link ranking"],
+      "type": "algorithm",
+      "ipc": ["G06F17/30"],
+      "frequency": 120,
+      "patents": ["US6285999B1"]
+    },
+    {
+      "id": "linked_db",
+      "names": {"zh": ["链接数据库", "超链接数据库"], "en": ["linked database", "hyperlink database"]},
+      "aliases": ["链接数据库", "超链接数据库", "linked database", "hyperlink database", "linked documents"],
+      "type": "concept",
+      "ipc": ["G06F17/30"],
+      "frequency": 80,
+      "patents": ["US6285999B1"]
+    },
+    {
+      "id": "search_engine",
+      "names": {"zh": ["搜索引擎"], "en": ["search engine"]},
+      "aliases": ["搜索引擎", "search engine", "web search", "information retrieval"],
+      "type": "application",
+      "ipc": ["G06F17/30"],
+      "frequency": 100,
+      "patents": ["US6285999B1"]
+    }
+  ],
+  "edges": [
+    {"source": "lithium_carbonate", "target": "lithium_salt", "type": "hypernym", "weight": 0.8},
+    {"source": "lithium_carbonate", "target": "lfp", "type": "prepared_by", "weight": 0.7},
+    {"source": "lfp", "target": "cathode", "type": "hypernym", "weight": 0.8},
+    {"source": "ternary", "target": "cathode", "type": "hypernym", "weight": 0.8},
+    {"source": "cathode", "target": "lithium_battery", "type": "composed_of", "weight": 0.7},
+    {"source": "lfp", "target": "carbon_coating", "type": "composed_of", "weight": 0.7},
+    {"source": "carbon_nanotube", "target": "lithium_battery", "type": "composed_of", "weight": 0.6},
+    {"source": "graphene", "target": "lithium_battery", "type": "composed_of", "weight": 0.6},
+    {"source": "solid_state_electrolyte", "target": "lithium_battery", "type": "composed_of", "weight": 0.7},
+    {"source": "perovskite", "target": "solar_cell", "type": "hypernym", "weight": 0.8},
+    {"source": "quantum_dot", "target": "display", "type": "used_by", "weight": 0.6},
+    {"source": "crispr", "target": "gene_editing", "type": "alias", "weight": 1.0},
+    {"source": "mutant", "target": "tgfb2_ecd", "type": "variant_of", "weight": 0.7},
+    {"source": "fusion_protein", "target": "tgfb2_ecd", "type": "composed_of", "weight": 0.7},
+    {"source": "fusion_protein", "target": "antibody", "type": "composed_of", "weight": 0.7},
+    {"source": "fusion_protein", "target": "pd1", "type": "target", "weight": 0.6},
+    {"source": "tgfb2_ecd", "target": "tgf_beta", "type": "binds", "weight": 0.7},
+    {"source": "fusion_protein", "target": "degradation", "type": "property_of", "weight": 0.5},
+    {"source": "cancer", "target": "fusion_protein", "type": "treated_by", "weight": 0.6},
+    {"source": "pagerank", "target": "linked_db", "type": "used_for", "weight": 0.7},
+    {"source": "pagerank", "target": "search_engine", "type": "used_by", "weight": 0.7},
+    {"source": "search_engine", "target": "linked_db", "type": "used_for", "weight": 0.6}
+  ]
+}

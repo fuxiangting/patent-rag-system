@@ -134,7 +134,7 @@ class MetricsCollector:
         with self._lock:
             return [
                 {"timestamp": ts.isoformat(), "endpoint": ep, "error": err}
-                for ts, ep, err in reversed(self.errors[-limit:])
+                for ts, ep, err in self.errors[-limit:]
             ]
     
     @staticmethod
