@@ -23,6 +23,7 @@ class HybridRetriever:
     def __init__(self, config: Config):
         self.config = config
         self.documents = []  # 文档列表（本地缓存）
+        self.doc_embeddings = None  # 稠密向量（本地缓存 / Milvus后备）
         self.bm25_index = None  # BM25索引
         
         # 初始化嵌入模型
@@ -116,11 +117,24 @@ class HybridRetriever:
                 show_progress_bar=True
             )
             
-            # 添加到向量库
+            # 本地缓存一份向量，保证 Milvus 不可用时稠密检索仍可用
             if self.doc_embeddings is None:
                 self.doc_embeddings = embeddings
             else:
                 self.doc_embeddings = np.vstack([self.doc_embeddings, embeddings])
+
+            # 写入 Milvus（生产路径）；失败时保留本地向量，不静默丢失检索能力
+            if self.vector_store is not None:
+                try:
+                    self.vector_store.insert(
+                        ids=[str(doc.get("id") or f"doc_{len(self.documents) + i}") for i, doc in enumerate(documents)],
+                        patent_ids=[str(doc.get("patent_id") or doc.get("id") or "") for doc in documents],
+                        chunk_ids=list(range(len(documents))),
+                        embeddings=embeddings,
+                        metadata=documents,
+                    )
+                except Exception as e:
+                    logger.error(f"写入Milvus失败，保留本地向量索引: {e}")
         
         # 更新BM25索引
         if self.bm25_class:

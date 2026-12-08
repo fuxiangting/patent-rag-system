@@ -1,0 +1,68 @@
+# =============================================================================
+# Demo configuration: real OCR patents + bilingual MiniLM + FAISS IVF_FLAT +
+# BGE CrossEncoder + knowledge graph + multi-level cache.
+#
+# Production mapping: Milvus IVF_FLAT / BGE-large-zh / BGE-reranker-v2-m3.
+# =============================================================================
+server:
+  host: "127.0.0.1"
+  port: 8010
+  cors_origins: ["*"]
+
+paths:
+  sample_dir: "./data/sample_patents"
+  multimodal_dir: "./data/multimodal"
+  graph_path: "./data/patent_graph.json"
+  index_path: "./data/indexes/demo"
+
+embedding:
+  provider: "fastembed"   # fastembed | hash
+  model: "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+  cache_dir: "./data/models/fastembed"
+  dim: 384
+
+reranker:
+  provider: "fastembed"   # fastembed | lexical
+  model: "BAAI/bge-reranker-base"
+  cache_dir: "./data/models/fastembed"
+
+retrieval:
+  nlist: 8
+  nprobe: 4
+  candidate_k: 40
+  rerank_k: 30
+  rrf_k: 60
+  dense_weight: 1.0
+  sparse_weight: 1.0
+  graph_weight: 0.7
+  top_k: 10
+
+graph:
+  max_expansions_per_node: 5
+
+cache:
+  enabled: true
+  l1_max_size: 256
+  l1_ttl: 300
+  l2_enabled: false
+  l3_enabled: true
+  l3_cache_dir: "./data/cache"
+  l3_ttl: 86400
+  l3_max_size_mb: 200
+
+llm:
+  # Extractive answers are the default. Set enabled=true and a valid
+  # OpenAI-compatible key to let an LLM rewrite the grounded evidence.
+  enabled: false
+  base_url: "https://api.deepseek.com/v1"
+  api_key: ""
+  model: "deepseek-flash"
+  temperature: 0.1
+  max_tokens: 1200
+
+domains:
+  new_energy: "新能源（锂电池/正极/固态电池）"
+  new_material: "新材料（石墨烯/钙钛矿/量子点）"
+  biomed: "生物医药（融合蛋白/抗体/基因编辑）"
+  computer: "计算机（PageRank/链接数据库/搜索）"
+  general: "通用"

@@ -1,0 +1,1545 @@
+{
+  "patent": {
+    "patent_id": "CN116390940A",
+    "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+    "language": "zh",
+    "domain": "biomed",
+    "applicant": "PCT/CN2021/119565",
+    "ipc": "C07K14/705; A61K38/17",
+    "publication_date": "2023-07-04",
+    "source_pdf": "data/raw_patents/CN116390940A.pdf",
+    "notes": "真实扫描件，正文无文本层，RapidOCR 识别；前 15 页示例。"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "image": "data\\multimodal\\images\\CN116390940A\\page_1.png",
+      "text": "(19)国家知识产权局\n(12)发明专利申请\n(10)申请公布号CN 116390940A\n(43)申请公布日2023.07.04\n(21)申请号 202180051623.X\n聂磊高栋周雅琼吴振华苟金霞焦静雨胡锋钱慈\n(22)申请日 2021.09.22\n齐健\n(66)本国优先权数据\n(74)专利代理机构北京永新同创知识产权代理\n202011011927.7 2020.09.23 CN\n有限公司11376\n(85)PCT国际申请进入国家阶段日专利代理师栾星明程大军\n2023.02.21\n(51) Int.Cl.\n(86)PCT国际申请的申请数据\nC07K 14/71 (2006.01)\nPCT/CN2021/1195652021.09.22\nC07K 19/00 (2006.01)\n(87)PCT国际申请的公布数据\nC12N 15/12 (2006.01)\nW02022/063114 ZH 2022.03.31\nC12N 15/62(2006.01)\nA61K 39/395 (2006.01)\n(71)申请人海正生物制药有限公司\nA61K 47/42 (2017.01)\n地址311404浙江省杭州市富阳区胥口镇\nA61P 35/00 (2006.01)\n海正路8号申请人浙江博锐生物制药有限公司\nA61P 35/02(2006.01)\n(72)发明人王海彬高章照袁俊杰陈刚\n(54)发明名称\nTGFBR2-ECD突变体及包含其的融合蛋白与应用\n(57)摘要\nM\nTGFBR2-ECD突变体，以及包含其的融合多肽、靶向分子或融合蛋白，以及所述突变体、融合多肽、靶向分子或融合蛋白在制备用于治疗和/\n融合蛋白-HC\n或预防肿瘤性疾病的药物中的用途。\n降解产物抗PD-L1抗体-HC\n抗PD-L1抗体-LC\n融合蛋白-LC\n116390940",
+      "native_text": "(19)国家知识产权局\n(12)发明专利申请\n(10)申请公布号 \n(43)申请公布日 \n(21)申请号 202180051623.X\n(22)申请日 2021.09.22\n(66)本国优先权数据\n202011011927.7 2020.09.23 CN\n(85)PCT国际申请进入国家阶段日\n2023.02.21\n(86)PCT国际申请的申请数据\nPCT/CN2021/119565 2021.09.22\n(87)PCT国际申请的公布数据\nWO2022/063114 ZH 2022.03.31\n(71)申请人 海正生物制药有限公司\n地址 311404 浙江省杭州市富阳区胥口镇\n海正路8号\n    申请人 浙江博锐生物制药有限公司\n(72)发明人 王海彬　高章照　袁俊杰　陈刚　\n聂磊　高栋　周雅琼　吴振华　\n苟金霞　焦静雨　胡锋　钱慈　\n齐健　\n(74)专利代理机构 北京永新同创知识产权代理\n有限公司 11376\n专利代理师 栾星明　程大军\n(51)Int.Cl.\nC07K 14/71(2006.01)\nC07K 19/00(2006.01)\nC12N 15/12(2006.01)\nC12N 15/62(2006.01)\nA61K 39/395(2006.01)\nA61K 47/42(2017.01)\nA61P 35/00(2006.01)\nA61P 35/02(2006.01)\n \n(54)发明名称\nTGFBR2-ECD突变体及包含其的融合蛋白与\n应用\n(57)摘要\nTGFBR2‑ECD突变体，以及包含其的融合多\n肽、靶向分子或融合蛋白，以及所述突变体、融合\n多肽、靶向分子或融合蛋白在制备用于治疗和/\n或预防肿瘤性疾病的药物中的用途。\nCN 116390940 A\n2023.07.04\nCN 116390940 A",
+      "ocr_confidence": 0.9903,
+      "modality": "text",
+      "section": "abstract",
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "figures": []
+    },
+    {
+      "page": 2,
+      "image": "data\\multimodal\\images\\CN116390940A\\page_2.png",
+      "text": "(12)按照专利合作条约所公布的国际申请\n(19)世界知识产权组织国际局\n(10)国际公布号\n(43)国际公布日\nWO2022/063114A1\n2022年3月31日(31.03.2022)\nWIPOIPCT\n(51)国际专利分类号：\n号,Zhejiang 318000(CN)。苟金霞(GOU,Jinxia);\nA61P35/00 (2006.01)\nA61K 47/64 (2017.01)\n中国浙江省台州市椒江区海正大道1号,Zhejiang\nA61P37/02 (2006.01)\n318000(CN)。焦静雨(JIAO,Jingyu)；中国浙江\n(21)国际申请号：\n省杭州市富阳区胥口镇海正路8号,Zhejiang\n311404(CN)。胡锋(HU,Feng)；中国浙江省杭\n(22)国际申请日：\n2021年9月22日(22.09.2021)\n州市富阳区胥口镇海正路8号，Zhejiang311404\n(25)申请语言：\n中文\n(CN)。钱慈(QIAN,Ci)；中国浙江省杭州市富阳区胥口镇海正路8号，Zhejiang311404(CN)。\n(26)公布语言：\n中文齐健(QI,Jian)：中国浙江省杭州市富阳区胥口\n(30)优先权：\n镇海正路8号,Zhejiang311404(CN)。\n202011011927.72020年9月23日(23.09.2020)CN\n(74)代理人：北京永新同创知识产权代理有限公\n(71)申请人：海正生物制药有限公司(HISUN\n司(NTDUNIVATIONINTELLECTUALPROPERTY\nBIOPHARMACEUTICAL CO.,LTD.)[CN/CN];中\nAGENCYLTD.)：中国北京市东城区北三国浙江省杭州市富阳区胥口镇海正路环东路36号北京环球贸易中心C座10\n8号，Zhejiang311404(CN)。\n层,Beijing 100013(CN)。\n(72)发明人：王海彬(WANG,Haibin)：中国浙江省杭(81)指定国(除另有指明，要求每一种可提供的国家州市富阳区胥口镇海正路8号，Zhejiang311404\n保护)：AE,AG,AL,AM,AO,AT,AU,AZ,BA,BB,BG,\n(CN)。高章照(GAO,Zhangzhao)；中国浙江省杭\nBH,BN,BR,BW,BY,BZ,CA,CH,CL,CN,CO,CR,CU,\n州市富阳区胥口镇海正路8号，Zhejiang311404\nCZ,DE,DJ,DK,DM,DO,DZ,EC,EE,EG,ES,FI,GB\n(CN)。袁俊杰(YUAN,Junjie)：中国浙江省杭\nGD, GE,GH, GM, GT, HN, HR, HU, ID, IL, IN, IR, IS,IT,\n州市富阳区胥口镇海正路8号，Zhejiang311404\nJO, JP, KE, KG, KH, KN, KP, KR, KW, KZ, LA,LC, LK,\n(CN)。陈刚(CHEN,Gang)；中国浙江省杭州市\nLR, LS, LU,LY,MA, MD, ME, MG, MK, MN, MW, MX,\n富阳区胥口镇海正路8号，Zhejiang311404(CN)。\nMY, MZ,NA, NG, NI, NO,NZ,OM, PA,PE,PG, PH,PL,\n聂磊(NIE,Lei)；中国浙江省台州市椒江区海\nPT,QA,RO,RS,RU,RW,SA,SC,SD,SE,SG,SK,SL,\n正大道1号，Zhejiang318000(CN)。高栋(GA0,\nST, SV, SY,TH, TJ, TM, TN,TR, TT, TZ,UA,UG, US,\nDong)：中国浙江省杭州市富阳区胥口镇海正\nUZ,VC,VN, WS,ZA,ZM,ZW。\n路8号，Zhejiang311404(CN)。周雅琼(ZHOU，\n(84)指定国(除另有指明，要求每一种可提供的地区\nYaqiong)；中国浙江省杭州市富阳区胥口镇海保护):ARIPO(BW,GH,GM,KE,LR,LS,MW,MZ\n正路8号，Zhejiang311404(CN)。吴振华(WU,\nNA,RW,SD,SL,ST,SZ,TZ,UG,ZM,ZW),欧亚(AM,\nZhenhua)：中国浙江省台州市椒江区海正大道1\nAZ,BY,KG,KZ,RU,TJ,TM),欧洲(AL,AT,BE,BG\n(54)发明名称：TGFBR2-ECD突变体及包含其的融合蛋白与应用\n(57) Abstract: Provided are a TGFBR2-ECD mutant, a fusion polypep-\ntide,targeting molecule or fusion protein comprising same,and the use of\nthe mutant,fusion polypeptide,targeting molecule orfusion proteinin the\npreparation of a drug for treating and/or preventing ncoplastic diseases.\n一融合蛋白-HCCC\nAA\n抗PD-L1抗体-HC\n降解产物DD\n(57)摘要：TGFBR2-ECD突变体，以及包含其的融合多图1B\n肽、靶向分子或融合蛋白，以及所述突变体、融合\n2022/063114\n多肽、靶向分子或融合蛋白在制备用于治疗和/或\nBB\n抗PD-L1抗体-LC\n融合蛋白-LCCC\n预防肿瘤性疾病的药物中的用途。\nAA Anti-PD-L1 antibody-HC\nBB Anti-PD-L1 antibody-LC\nCC Fusion protein\nDD Degradation product\n[见续页]",
+      "native_text": "",
+      "ocr_confidence": 0.9721,
+      "modality": "text",
+      "section": "abstract",
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "figures": []
+    },
+    {
+      "page": 3,
+      "image": "data\\multimodal\\images\\CN116390940A\\page_3.png",
+      "text": "WO2022/063114A11\nCH,CY,CZ,DE,DK,EE,ES,FI,FR,GB,GR,HR,HU,\nIE, IS, IT,LT,LU, LV, MC, MK, MT, NL, NO, PL,PT,\nRO,RS,SE,SI,SK,SM,TR),OAPI (BF,BJ,CF,CG,CI,\nCM, GA, GN, GQ, GW, KM, ML, MR,NE, SN,TD, TG)。\n本国际公布：\n包括国际检索报告（条约第21条（3)）。\n包括说明书序列表部分(细则5.2(a)）。",
+      "native_text": "",
+      "ocr_confidence": 0.9516,
+      "modality": "text",
+      "section": "front_page",
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "figures": []
+    },
+    {
+      "page": 4,
+      "image": "data\\multimodal\\images\\CN116390940A\\page_4.png",
+      "text": "TGFBR2-ECD突变体及包含其的融合蛋白与应用蛋白与应用\"的第202011011927.7号中国专利申请的优先权，该申请的内容整体援引加入本文。\n技术领域本发明涉及生物医药领域。具体而言，本发明提供了一种多肽，其为TGF-βRII胞外区(TGFBR2-ECD)突变体，以及包含TGFBR2-ECD突变体的融合蛋白，以及其在制备药物中的用途。\n背景技术转化生长因子-β(TGF-β)具有TGF-B1、TGF-β2和TGF-β3三种高同源亚型，它们共同属于TGF-β超家族。TGF-β与膜上受体的高亲和力结合，可激活下游SMAD蛋白磷酸化通路参与疾病发生发展进程。\n在肿瘤发展进程中，TGF-β调控肿瘤细胞增殖、分化和迁移等相关基因的异常表达而参与增强肿瘤组织血管生成、细胞转移和间充质转化等癌症进程，还参与人体免疫监测系统抑制而最终发挥促癌效应。TGF-β的异常表达改变了肿瘤组织微环境，其在体内的高表达水平与多种肿瘤不良预后相关。在结直肠癌中，TGF-β下游通路的SMAD活化可激活不良预后相关生物标志物的表达，TGF-β1和TGF-β3在患者体内的高表达与其不良预后呈显著相关。研究表明，TGF-β可促进Treg细胞生成，抑制CD8+T细胞以及\nNK细胞的激活和分化，也参与抑制第一代CAR-T和CD137共刺激信号的CAR-T增殖。\n此外，TGF-β与多种炎症和自身免疫性疾病密切相关：在炎症性肠病模型中，TGF-β 通过诱导Th17细胞的大量分化，而导致Th17细胞相关自身免疫性疾病的恶化；在哮喘模型中，IⅡL-13通过诱导产生TGF-β参与患者肺部纤维化进程。\nTGF-β信号转导由TGF-β 受体复合物介导。TGF-β 受体复合物是由一个TGF-βI型受体(TGF-βRI)同源二聚体和一个TGF-βⅡI型受体(TGF-βRII)同源二聚体组成。研究发现，\nTGFBR2-ECD可以用来开发TGF-βTrap，起到捕获TGF-β的作用，从而阻断TGF-β信号通路。\n在肿瘤治疗中，对肿瘤微环境的TGF-β抑制已是一个公认的有效治疗靶点，但在临床研究中单用TGF-β抑制剂疗效不佳。现有技术中已经开发了一些包含TGF-βTrap的",
+      "native_text": "",
+      "ocr_confidence": 0.9948,
+      "modality": "text",
+      "section": "technical_field",
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "figures": []
+    },
+    {
+      "page": 5,
+      "image": "data\\multimodal\\images\\CN116390940A\\page_5.png",
+      "text": "双功能分子，例如包含抗PD-L1抗体和TGF-βTrap（参见例如WO2018/205985和\nWO2015/118175)的双功能分子，可以同时阻断TGF-B信号通路并抑制免疫检查点，用于癌症治疗。其中，WO2015/118175的方案采用野生型TGFBR2-ECD作为TGF-βTrap，\n其与PD-L1抗体融合形成的双功能分子在生产过程中易发生较严重的降解断裂，极大影响了药物成药性开发，对药物的有效性和安全性也产生了挑战。W02018/205985的方案通过截去野生型TGFBR2-ECD的N端易断裂区，而获得了更为稳定的双功能分子，但是截短型的TGFBR2-ECD在体内环境中可能会因为缺乏N端的原始序列而形成与野生型蛋白差异较大的结构，而存在一些未知风险。\n10发明内容本发明提供一种TGF-BRⅡI胞外区的突变体，其能够结合TGF-β，并且在N端带有一个或多个氨基酸突变，从而与野生型TGF-BRII胞外区相比，所述突变体包含在易断裂区域的氨基酸突变和/或亲水性的改进。\n在一实施方案中，本发明的突变体包含SEQIDNO:1的氨基酸序列，并且在其N\n15端第1-24位氨基酸中带有一个或多个氨基酸突变。\n在一些优选的实施方案中，所述突变体在三个区域中的每一个中均包含氨基酸突变，\n并且在所述三个区域的每一个中包含至少一个S或T，其中所述三个区域包括：第一区域QKS（第6-8位氨基酸）第二区域NNDMI（第10-14位氨基酸)以及第三区域DNNG（第\n17-20位氨基酸）。\n在一些实施方案中，所述氨基酸突变包括用亲水性氨基酸、N-X-S/T基序或其组合在所述三个区域中的每一个中进行氨基酸取代，其中X为脯氨酸(P)以外的任何氨基酸。\n优选地，在所述三个区域中的每一个中至少取代一次。更优选地，在所述三个区域中的每一个中至少取代两次。在一些实施方案中，亲水性氨基酸选自G、T、S、N、E、Y\n或其组合。在一些实施方案中，N-X-S/T基序为N-A-S。\n在一些实施方案中，所述氨基酸突变包括将第一区域QKS突变为GGS、TGS或\nNAS，将第二区域NNDMI突变为GGSGI、TGSGI或NASGI，以及将第三区域DNNG\n突变为GGSG、TGSG或GNAS。在一具体实施方案中，本发明的突变体具有选自SEQ\nIDNO:2-6的氨基酸序列。\n在另一些优选的实施方案中，所述突变体在所述三个区域中的每一个中均包含氨\n30基酸突变，并且在所述三个区域的每一个中包含至少一个S或T，并且还包含在所述三个区域上下游区域中的氨基酸突变。在这些实施方案中，所述氨基酸突变包括用G、S、\nE、T或其组合在所述三个区域的每一个中至少取代一个氨基酸，以及用T、Y或其组合在每个区域的上下游区域中至少取代一个氨基酸。在一些实施方案中，所述氨基酸突变包括将第一位氨基酸I突变为T，将第5-8位氨基酸(VQKS)突变为TQES或TQTS，\n35将第9-15位氨基酸(VNNDMIV)突变为TSESMIT或TNNSMIT，以及将第17-24位氨基",
+      "native_text": "",
+      "ocr_confidence": 0.9939,
+      "modality": "text",
+      "section": "invention_content",
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "figures": []
+    },
+    {
+      "page": 6,
+      "image": "data\\multimodal\\images\\CN116390940A\\page_6.png",
+      "text": "酸(DNNGAVKF)突变为GESGATKY或GTSGATKY。在一具体实施方案中，所述突变体具有SEQIDNO:7或SEQIDNO:8的氨基酸序列。\n在另一方面，本发明提供一种靶向分子，其包含本发明的突变体和靶向部分，其中所述靶向部分与所述突变体的N末端共价连接，所述靶向部分所靶向的分子选自：生长因子及其受体、细胞因子及其受体、细胞表面抗原、免疫检查点分子、激素和其他体内生物活性成分。在一实施方案中，所述靶向部分为抗体或其抗原结合片段、拟抗体、配体、体内活性蛋白的配体结合结构域或功能活性结构域。在一实施方案中，所述靶向部分为Fc片段，优选人IgG1的Fc片段。在一实施方案中，将人IgG1的Fc片段融合至本发明的TGFBR2-ECD突变体的N末端以提供Fc-TGFBR2-ECD融合蛋白。在一具体\n10实施方案中，所述Fc-TGFBR2-ECD融合蛋白包含SEQIDNO:52的氨基酸序列。\n在一具体实施方案中，所述靶向部分为抗PD-L1抗体或其抗原结合片段。\n在另一方面，本发明提供一种融合多肽，其包含本发明的突变体和第一多肽，并且所述第一多肽的C末端与所述突变体的N末端共价连接。在一实施方案中，所述第一多肽包含抗体的至少一个重链可变区或抗体的至少一个轻链可变区。在一具体实施方案\n15中，所述抗体为抗PD-L1抗体。\n在又一方面，本发明提供一种融合蛋白，其包含本发明的融合多肤和第二多肽，其中所述第二多肽在与所述第一多肽组合时，形成靶向部分。在一实施方案中，所述第一多肽包含抗体的至少一个重链可变区，所述第二多肽包含抗体的至少一个轻链可变区。\n在又一实施方案中，所述第一多肽包含抗体的至少一个轻链可变区，所述第二多肽包含抗体的至少一个重链可变区。在一具体实施方案中，所述抗体为抗PD-L1抗体。在一具体实施方案中，本发明的融合蛋白形成二聚体。\n在另一方面，本发明还提供一种药物组合物，其包含本发明的靶向分子、融合多肽或者融合蛋白，以及药学上可接受的载剂。本发明还提供所述靶向分子、融合多肽、\n在又一方面，本发明还提供编码所述突变体、靶向分子、融合多肽或者融合蛋白的核酸分子，包含所述核酸分子的表达载体，以及包含所述核酸分子或表达载体的宿主细胞。\n附图说明图1A:抗PD-L1/TGF-βTrap的结构示意图以及野生型抗PD-L1/TGF-βTrap发生降解的示意图。\n图1B:野生型抗PD-L1/TGF-βTrap及突变型抗PD-L1/TGF-βTrap的还原蛋白电泳，\n用银染法使蛋白条带显色：泳道1为抗PD-L1抗体,泳道2为野生型抗PD-L1/TGF-βTrap,\n泳道3为Mu5；HC，重链；LC，轻链；融合蛋白-HC，抗PD-L1的抗体重链和TGFBR2-ECD\n35的融合多肽；融合蛋白-LC，抗PD-L1/TGF-βTrap中的抗体轻链，与抗PD-L1抗体轻链",
+      "native_text": "",
+      "ocr_confidence": 0.9935,
+      "modality": "text",
+      "section": "drawings",
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "figures": []
+    },
+    {
+      "page": 7,
+      "image": "data\\multimodal\\images\\CN116390940A\\page_7.png",
+      "text": "一致；降解产物，融合蛋白-HC由于TGFBR2-ECD的N端断裂而产生的缺失\nTGFBR2-ECD产物。\n图2：SEC-HPLC图谱示出野生型抗PD-L1/TGF-βTrap（WT）(2A)及突变型抗\nPD-L1/TGF-βTrap(Mu5)(2B)中各组分的比例；Mono，单体；LMW，低分子量降解物。\n图3:非还原型CE-SDS毛细管电泳图谱示出野生型抗PD-L1/TGF-βTrap(WT)(3A)\n及突变型抗PD-L1/TGF-βTrap(Mu5)(3B)中各组分的比例：Fragment,非完整结构蛋白;\nIntact，完整蛋白。\n图4：还原型CE-SDS 毛细管电泳图谱示出野生型抗PD-L1/TGF-β Trap(WT)(4A)\n及突变型抗 PD-L1/TGF-β Trap(Mu5)(4B)中各组分的比例：HC，抗PD-L1/TGF-β Trap\n中的抗体重链和TGFBR2-ECD的融合多肽；LC，抗PD-L1/TGF-βTrap中的抗体轻链；\nFragment，非完整结构蛋白片段；Intact，完整蛋白。\nhPD-L1(5A)和hTGF-β1(5B)的结合活性的ELISA检测结果。\n图6：野生型抗 PD-L1/TGF-β Trap(WT)(6A)及突变型抗 PD-L1/TGF-β Trap (Mu5)\n15(6B)与hTGF-β1相互作用的分子动力学检测结果。\nPD-L1/TGF-β Trap及突变型PD-L1/TGF-β Trap对EMT途径基因的表达抑制，所检测的基因从左到右依次为：CDH2、MMP2、MMP3、MMP9、TWIST1、VIMENTIN；细胞样品分别为：（1)TGF-b12 ng：培养基中加入终浓度为2ng/ml的hTGF-β1，培养48h，\n作为阴性对照；(2)TGF-b1+WT:TGF-b12ng/ml,同时加入5μg/ml野生型PD-L1/TGF-β\nTrap，培养48h；(3)TGF-b1+Mu5：TGF-b12ng/ml，同时加入5μg/mlMu5，培养48h。\n图8：在MC38/hPD-L1小鼠结肠癌细胞皮下移植瘤模型中检测突变型抗\nPD-L1/TGF-βTrap(Mu5)的体内肿瘤抑制活性；曲线示出随时间各组小鼠中的相对肿瘤\n25体积。\n具体实施方式定义在本发明中，除非另有说明，否则本文中使用的科学和技术名词具有本领域技术人\n30员所通常理解的含义。并且，本文中所用的蛋白质和核酸化学、分子生物学、细胞和组织培养、微生物学、免疫学相关术语和实验室操作步骤均为相应领域内广泛使用的术语和常规步骤。同时，为了更好地理解本发明，下面提供相关术语的定义和解释。\n一，\n7、8个(种)或更多个(种)。\n如本文所用，“抗体\"指免疫球蛋白和免疫球蛋白片段，无论天然的或者部分或全部",
+      "native_text": "",
+      "ocr_confidence": 0.9806,
+      "modality": "table",
+      "section": "detailed_description",
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "figures": []
+    },
+    {
+      "page": 8,
+      "image": "data\\multimodal\\images\\CN116390940A\\page_8.png",
+      "text": "抗体包括具有与免疫球蛋白抗原结合结构域（抗体结合位点)同源或基本上同源的结合结构域的任何蛋白。抗体涵盖抗原结合片段。如本文所用，因此术语抗体包括合成抗体、\n重组产生的抗体、多特异性抗体(例如双特异性抗体)、人抗体、非人抗体、人源化抗体、\n嵌合抗体、胞内抗体、单域抗体以及抗原结合片段，例如但不限于Fab片段、Fab\"片段、\nF(ab\")片段、Fv片段、二硫键连接的Fv(dsFv)、Fd片段、Fd'片段、单链Fv(scFv)、单链Fab（scFab)、双抗体、二硫键连接的Fab（dscFab)或者上述任何抗体的抗原结合片段。\n本文所提供的抗体包括任何免疫球蛋白类型(例如，IgG、IgM、IgD、IgE、IgA和IgY)、\n任何类别(例如IgG1、IgG2、IgG3、IgG4、IgA1和IgA2)或亚类(例如，IgG2a和IgG2b)\n10的成员。\n如本文所用，抗体的“抗原结合片段\"指全长抗体的任何部分，其少于全长，但是至少包含结合抗原的所述抗体的部分可变区（例如一个或多个CDR和/或一个或多个抗原结合位点)，并且因此保留全长抗体的至少部分特异性结合抗原的能力。抗原结合片段包括通过酶促处理全长抗体所产生的抗体衍生物，以及通过化学合成或基因工程技术\n(例如DNA重组技术)产生的衍生物。抗原结合片段的实例包括但不限于Fab、Fab\"、\nF(ab\")、单链Fv(scFv)、Fv、dsFv、双抗体、Fd和Fd'片段以及其他片段，包括修饰的片段(参见，例如 Methods in Molecular Biology，Vol 207:Recombinant Antibodies for\nCancer Therapy Methods and Protocols (2003); Chapter 1; p 3-25, Kipriyanov)。所述片段可以包括连接在一起的多条链，例如通过二硫键和/或通过肽接头。抗原结合片段包括任何抗体片段，其在被插入抗体框架(例如通过置换相应区域)时获得免疫特异性地结合抗原的抗体。\n“传统\"或“全长\"抗体通常包含四个多肽：两个重链和两个轻链。每个链可以包含可变区和恒定区。每个轻链从N末端到C末端包含轻链可变区(VL)和轻链恒定区(CL)。每个重链从N末端到C末端包含重链可变区(VH)以及一个或多个重链恒定区(CH)，重链恒\n25定区从N末端到C 末端可以包括CH1、CH2和CH3，或CHl、CH2、CH3和CH4。每个\nV和每个V可以包含三个高度可变的“互补决定区(CDR)和四个相对保守的“框架区\n(FR)”。在本文中，轻链可变区的CDR可以称为LCDR1、LCDR2和LCDR3，重链可变区的CDR可以称为HCDR1、HCDR2和HCDR3。本领域技术人员可以使用本领域熟知的方法识别CDR，例如使用Kabat或Chothia编码法(参见例如Kabat,E.A.et al.(1991)\nSequences ofProteins ofImmunological Interest,FifthEdition,U.S.Department of Health\nand Human Services, NIH Publication No. 91-3242, and Chothia, C. et al. (1987) J. Mol. Biol.\n196:901-917)。通常认为包含六个CDR(即三个重链CDR和三个轻链CDR)的Fv片段是一个抗原结合位点的最小单位，但在某些情况下，包含少于六个CDR(例如三、四或五个)的其他片段(例如单域抗体，又称为纳米抗体)同样具有结合抗原的能力。\n如本文所用，“Fv片段\"是指包含一对VH和VL的抗原结合片段。可以通过肽接头",
+      "native_text": "",
+      "ocr_confidence": 0.9884,
+      "modality": "text",
+      "section": "description",
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "figures": []
+    },
+    {
+      "page": 9,
+      "image": "data\\multimodal\\images\\CN116390940A\\page_9.png",
+      "text": "将VH和VL连接来获得“单链Fv（scFv)”。通过向Fv或scFv中引I入二硫键可以分别获得\"二硫键稳定的Fv(dsFv)\"或“单链二硫键稳定的Fv(scdsFv或dsscFv)”。\n如本文所用，“Fab\"包含一个完整的抗体轻链(VL-CL)和抗体重链可变区和一个重链\n5(scFab)”。\"F(ab\")2\"基本上包含通过铰链区的二硫键连接的两个Fab片段。\"Fab\"为F(ab\")2\n的一半，其可以通过还原F(ab\")铰链区的二硫键获得。\n如本文所用，“Fc片段”是指全长抗体经木瓜蛋白酶消化的可结晶片段。一般而言，\nIgG的Fc片段可以包含部分铰链区、CH2和CH3。在本文中，Fc片段可以包含至少部分铰链区（例如铰链区的全部或部分）、CH2和CH3。本领域技术人员可以根据已知的算法和软件判断CDR、FR、VH、VL、CL、CH1、CH2、CH3 和铰链区在抗体中的位置，\n可以应用的算法和软件的描述可以参见例如WilliamR.Strohl，LilaM.Strohl，(2012),\nTherapeutic Antibody Engineering, Woodhead Publishing, pp. 37-56。\n如本文所用，“双抗体(diabody)”是指这样的抗体，其包含两个scFv，其中每个scFv\n中的V和VL之间通过短肽接头(大约5-10个氨基酸残基)连接，使得VH和VL链间配\n15对(即第一scFv的VH和第二scFv的VL配对，第一scFv的VL和第二scFv的VH配对)\n形成抗原结合位点。\n如本文所用，“嵌合抗体\"指这样的抗体，其中的一部分（例如CDR、FR、可变区、\n恒定区或其组合)与衍生自特定物种的抗体中相应序列相同或同源，剩余的部分与衍生自另一物种的抗体中相应序列相同或同源。嵌合抗体可以通过抗体工程化产生。抗体工程化的方法是本领域技术人员公知的。特别地，可以通过DNA重组技术生成嵌合抗体（例如参加 Sambrook, J.,et al. (1989). Moleculcar cloning: a laboratory mamual, 2nd ed. Cold\nSpring Harbor Laboratory, Cold Spring Harbor, N.Y)。\n如本文所用，术语“人源化抗体”是指非人抗体经修饰以增加与人抗体的序列同源性的抗体。人源化抗体可以通过抗体工程化改造任何非人物种抗体或其中包含非人物种来\n25源序列的抗体(例如嵌合抗体)来获得。由非人抗体获得人源化抗体的技术是本领域技术人员熟知的。\n如本文所用，术语“人抗体”是指由人产生的抗体或使用本领域已知的任何技术制备的具有与由人产生的抗体相对应的氨基酸序列的抗体。人抗体的定义涵盖完整或全长抗体、其片段和/或包含至少一种人重链和/或轻链多肽的抗体。\n如本文所用，“单域抗体(sdAb)”又称为\"纳米抗体”，是指包含单个免疫球蛋白可变结构域（单可变结构域)作为功能性抗原结合片段的抗体。与全长抗体的可变区类似，单可变结构域通常包含形成抗原结合位点的CDR1、CDR2和CDR3以及起支持作用的框架区。\n“亲和力\"或“结合亲和力”用来衡量分子与其配体之间通过非共价作用力相互结合的\n35强度，例如本发明的靶向部分与其靶点之间的结合强度，例如抗体或抗原结合片段与抗",
+      "native_text": "",
+      "ocr_confidence": 0.9858,
+      "modality": "text",
+      "section": "description",
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "figures": []
+    },
+    {
+      "page": 10,
+      "image": "data\\multimodal\\images\\CN116390940A\\page_10.png",
+      "text": "原之间或者本发明的TGFBR2-ECD突变体与TGF-β之间的结合强度。亲和力的大小通常报告为平衡解离常数Kp，常通过测量缔合常数(ka)和解离常数(kd)并计算kd除以ka\n的商来确定(KD=kd/ka)。Kp可以利用常规技术容易地测定，例如通过平衡透析；通过使用OctetRED96检测系统，利用制造商所列的一般方法；通过使用酶联免疫吸附测定\n5(ELISA)；通过利用放射性标记的靶抗原进行放射免疫测定；或者通过技术人员已知的其他方法。\n“特异性结合”是指两个分子之间以较高的亲和力相互结合，通常，特异性结合的两个分子之间的KD值可以为10°、10-7、10*到10M或更低。例如，抗体或抗原结合片段通过抗原结合位点与抗原的抗体结合位点之间可以以10°到10\"M的KD值特异性结\n10合，TGFBR2-ECD与TGF-β之间可以以10°到10M的KD值特异性结合。\n在多肽或蛋白中，合适的保守氨基酸取代是本领域技术人员已知的，并且一般可以进行而不改变所得分子的生物活性。通常，本领域技术人员认识到多肤的非必需区中的单个氨基酸取代基本上不改变生物活性（参见，例如Watsonetal.,MolecularBiologyofthe\nGene, 4th Edition, 1987, The Benjamin/Cummings Pub. co., p.224)。\n如本文所用，术语“多肽\"指包含至少两个通过肽键连接的氨基酸或其衍生物的聚合物。“蛋白”可以由一条或更多条多肤以共价或非共价方式形成。\n如本文所用，术语“突变”是指多肽或蛋白中包含一个或多个氨基酸的取代、缺失或增加。所述取代可以是保守或非保守取代。在本发明的实施方案中，可以用一个氨基酸取代另一氨基酸(例如用G取代Q)，也可以用一个氨基酸基序取代另一个氨基酸基序(例如用N-A-S基序取代Q-K-S基序)。在本文中，将取代一个位置上的氨基酸基序或一个位点上的氨基酸的事件描述为取代一次。在本文中，当指定突变位置时，第n位氨基酸变位置的指定以SEQIDNO：1为基准。\n如本文所用，“野生型”多肽或蛋白是指天然存在的，未经人为改造的多肽或蛋白。\n25多肽或蛋白的“突变型\"或“突变体\"相对于“野生型\"的多肽或蛋白带有突变。例如，野生型TGF-βRⅡI胞外区包含SEQIDNO:1的序列。TGF-βRII胞外区的突变体相对于SEQID\nNO:1的序列带有突变。\n如本文所用，术语“多核苷酸\"和“核酸分子\"指包含至少两个连接的核苷酸或核苷酸衍生物的寡聚体或聚合物，包括通常通过磷酸二酯键连接在一起的脱氧核糖核酸(DNA)\n30和核糖核酸(RNA)。\n本发明的多肽、蛋白或核酸分子可以是“分离的”。表述“分离的\"指多肽、蛋白或核酸分子可以例如是经过人工改造的，和/或与其天然存在的环境中的其他物质分离的。诸或培养基，或者在化学合成时基本上不含化学前体或其他化学成分。\n如本文所用，“表达”\"指通过多核苷酸的转录和翻译产生多肽的过程。多肽的表达水",
+      "native_text": "",
+      "ocr_confidence": 0.9865,
+      "modality": "text",
+      "section": "description",
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "figures": []
+    },
+    {
+      "page": 11,
+      "image": "data\\multimodal\\images\\CN116390940A\\page_11.png",
+      "text": "平可以利用本领域已知的任何方法来评价，包括例如测定从宿主细胞产生的多肽的量的方法。这类方法可以包括但不限于通过ELISA定量细胞裂解物中的多肽，凝胶电泳之后考马斯蓝染色或银染，Lowry蛋白测定以及Bradford蛋白测定。\n如本文所用，“宿主细胞”是用于接受、保持、复制或扩增载体的细胞。宿主细胞还\n5可以用来表达核酸或载体所编码的多肽。宿主细胞可以是真核细胞或原核细胞。合适的宿主细胞包括但不限于CHO细胞、各种COS细胞、HeLa细胞、HEK细胞例如HEK293\n细胞。\n如本文所用，“载体”是用于将外源核酸导入宿主细胞的媒介，当载体转化入适当的宿主细胞时，外源核酸得以扩增或表达。载体包括那些通常通过限制酶切消化和连接可\n10以将编码多肽或其片段的核酸引入其中的载体。载体还包括那些包含编码多肽的核酸的载体。载体通常保持游离，但是可以设计为使基因或其部分整合入基因组的染色体。还考虑人工染色体的载体，例如酵母人工载体和哺乳动物人工染色体。如本文所用，载体的定义涵盖质粒、线性化质粒、病毒载体、粘粒、噬菌体载体、噬菌粒、人工染色体(例如，酵母人工染色体和哺乳动物人工染色体)等。如本文所用，载体可以在宿主细胞中\n15表达或复制。\n如本文所用，“表达载体\"包括能够表达多肽的载体，其包含编码目标多肽的多核苷酸序列。编码目标多肽的多核苷酸序列与能够影响其表达的调控序列可操作地连接。这类调控序列可以包括启动子和终止子序列，并且任选地可以包括一个或多个复制起点、\n一个或多个选择标记、增强子、多腺苷酸化信号等。表达载体一般来源于质粒或病毒\nDNA，或者可以包含这两者的元件。因此，表达载体可以指重组DNA或RNA构建体，\n例如质粒、噬菌体载体、重组病毒或其他载体，当引入适当的宿主细胞时，导致克隆\nDNA或RNA的表达。适当的表达载体是本领域技术人员公知的，并且包括在真核细胞和/或原核细胞中可复制的表达载体以及保持游离的表达载体或者整合入宿主细胞基因组的表达载体。\n如本文所用，术语“靶向部分\"指能特异性地结合靶点的分子。靶向部分可以将与其共价连接的分子(例如本发明的TGFBR2-ECD突变体)靶向到特定的靶点。靶向部分可以识别一个或多个靶点。\n如本文所用，术语“配体\"指能够调节特定的细胞生理活动的活性物质，其可以与特定体内活性蛋白结合，激活细胞内的生理生化反应。\n如本文所用，“体内活性蛋白”指配体本身以及可以调节细胞生理活动，例如接受细胞外或细胞内配体并介导信号转导的蛋白，其可以具有配体结合结构域和/或功能性结构域。体内活性蛋白可以为配体、受体、激酶、离子通道或其他参与信号转导的蛋白。如本文所用，术语“配体结合结构域\"指体内活性蛋白中能够特异性识别并结合配体的结构域。“功能性结构域\"指体内活性蛋白中能够介导信号转导，激活细胞内的生理生化反应\n35的结构域。",
+      "native_text": "",
+      "ocr_confidence": 0.9957,
+      "modality": "text",
+      "section": "description",
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "figures": []
+    },
+    {
+      "page": 12,
+      "image": "data\\multimodal\\images\\CN116390940A\\page_12.png",
+      "text": "如本文所用，“治疗有效量”或“治疗有效剂量\"指施用于对象之后至少足以产生疗效的物质、化合物、材料或包含化合物的组合物的量。因此，其为防止、治愈、改善、阻滞或部分阻滞疾病或病症的症状所必需的量。同样，如本文所用，“预防有效量\"或“预防有效剂量\"指在施用于对象时会具有预期的预防效果的物质、化合物、材料或包含化\n5合物的组合物的量，例如，防止或延迟疾病或症状的发生或复发，减少疾病或症状发生或复发的可能性。完全预防有效剂量不必通过施用一个剂量发生，并且可以仅在施用一系列剂量之后发生。因此，预防有效量可以在一次或多次施用中施用。\n如本文中所使用的，术语“个体”是指哺乳动物，例如人。\n10TGFBR2-ECD突变体在一方面，本发明提供一种TGF-βRII胞外区(TGFBR2-ECD)的突变体，其能够结合\nTGF-β，并且在N端带有一个或多个(例如1、2、3、4、5、6、7、8、9、10、11、12、\n13、14或15个)氨基酸突变，从而与野生型TGF-BRⅡI胞外区相比，所述突变体包含在易断裂区域的氨基酸突变和/或亲水性的改进。\n如本文所用，术语\"TGF-βRII胞外区\"或“TGFBR2-ECD\"具有相同含义，是指TGF-β\nⅡI型受体(TGF-βRII)的胞外结构域，其具有结合TGF-β的活性。二聚化TGFBR2-ECD可聚体，从而抑制TGF-β信号通路以及消除TGF-β信号通路相关的免疫抑制。可以使用本领域已知的各种检测方法确定TGF-β信号通路的抑制，例如检测TGF-β信号通路控\n20制的下游基因的表达。\n野生型TGFBR2-ECD为136个氨基酸的肽段(SEQIDNO:1)，其可以与其他多肽组合形成包含TGF-βTrap的双功能分子，例如抗PD-L1/TGF-βTrap（参见例如\nWO2015/118175和WO2018/205985)。但是，包含野生型TGFBR2-ECD的双功能分子易发生断裂，不利于后续的成药性开发。本发明的TGFBR2-ECD突变体为相对于野生型发明的TGFBR2-ECD突变体的双功能分子在生产过程中不易产生降解，具有更好的成药性。\n发明人发现，野生型TGFBR2-ECD容易在N端第1-24位氨基酸中发生断裂。在一实施方案中，所述突变体包含SEQIDNO:1的氨基酸序列，并且在其N端第1-24位氨基酸中带有一个或多个氨基酸突变，例如1、2、3、4、5、6、7、8、9、10、11、12、\n13、14或15个，优选9个或更多个。在另一实施方案中，所述氨基酸突变的数目为16\n个以下。\n在一些优选的实施方案中，所述突变体在三个区域中的至少一个，优选每一个中均包含氨基酸突变。优选地所述突变体在所述三个区域的每一个中包含至少一个S或T。\n-",
+      "native_text": "",
+      "ocr_confidence": 0.983,
+      "modality": "text",
+      "section": "description",
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "figures": []
+    },
+    {
+      "page": 13,
+      "image": "data\\multimodal\\images\\CN116390940A\\page_13.png",
+      "text": "基酸)以及第三区域DNNG(第17-20位氨基酸)。\n在一些实施方案中，所述氨基酸突变包括用亲水性氨基酸、N-X-S/T基序或其组合在所述三个区域中的每一个中进行氨基酸取代，其中X为脯氨酸(P)以外的任何氨基酸。\n优选地，在所述三个区域中的每一个中至少取代一次。更优选地，在所述三个区域中的\n5每一个中至少取代两次。在一些实施方案中，亲水性氨基酸选自G、T、S、N、E、Y\n或其组合。在一些实施方案中，N-X-S/T基序为N-A-S。\n在一些实施方案中，所述氨基酸突变包括将第一区域QKS突变为GGS、TGS或\nNAS，将第二区域NNDMI突变为GGSGI、TGSGI或NASGI，以及将第三区域DNNG\n突变为GGSG、TGSG或GNAS。在一具体实施方案中，本发明的突变体具有选自SEQ\n10IDNO:2-6的氨基酸序列。\n在另一些优选的实施方案中，所述突变体在所述三个区域中的每一个中均包含氨基酸突变，并且在所述三个区域的每一个中包含至少一个S或T，并且还包含在所述三个区域上下游区域中的氨基酸突变。在这些实施方案中，所述氨基酸突变包括用G、S、E、\nT或其组合在所述三个区域的每一个中至少取代一个氨基酸，以及用T、Y或其组合在\n15每个区域的上下游区域中至少取代一个氨基酸。在一些优选的实施方案中，所述氨基酸突变包括将第一位氨基酸I突变为T，将第5-8位氨基酸(VQKS)突变为TQES或TQTS，\n将第9-15位氨基酸（VNNDMIV)突变为TSESMIT或TNNSMIT，以及将第17-24位氨基酸(DNNGAVKF)突变为GESGATKY或GTSGATKY。在一具体实施方案中，所述突变体具有SEQIDNO:7或SEQIDNO:8的氨基酸序列。\n靶向分子在又一方面，本发明提供了一种靶向分子，其包含本发明的TGFBR2-ECD突变体和靶向部分，所述靶向部分与所述突变体的N末端共价连接。在一实施方案中，所述靶向部分靶向选自以下的靶点：生长因子及其受体、细胞因子及其受体、细胞表面抗原、\n25免疫检查点分子、激素和其他体内生物活性成分。本发明的靶向分子又称为双功能分子，\n其可以起到同时阻断TGF-β信号通路和特异性结合特定靶点的双重作用。\n靶向部分和TGFBR2-ECD突变体可以以任何方式共价连接形成靶向分子。例如，\n可以利用DNA重组技术将靶向部分中的一个或多个多肽与突变体以重组多肽或蛋白的方式共价连接，也可以利用化学偶联或酶催化偶联的方法将靶向部分共价连接。\n在一实施方案中，所述靶向部分包含一个或多个多肽，并且其中至少一个多肽的C\n末端与所述突变体的N末端共价连接形成融合多肽。\n在一些实施方案中，所述靶向分子还包含所述靶向部分和所述突变体之间的接头。\n优选的接头为肽接头。优选地，所述接头为(G4S)nG，其中n为2-6的整数，优选为3-5\n的整数，更优选地为4。",
+      "native_text": "",
+      "ocr_confidence": 0.9965,
+      "modality": "text",
+      "section": "description",
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "figures": []
+    },
+    {
+      "page": 14,
+      "image": "data\\multimodal\\images\\CN116390940A\\page_14.png",
+      "text": "靶向部分靶向部分可以与其靶点特异性结合。在优选的实施方案中，靶向部分可以靶向肿瘤特异性标志物、肿瘤干细胞、肿瘤微环境、免疫检查点或肿瘤形成调控机制。靶向部分的靶点可以包括例如生长因子或其受体、细胞因子或其受体、细胞表面抗原、免疫检查\n5点分子、激素或者其他体内生物活性成分等。免疫检测点分子可以包括例如PD1、CTLA4、\nLAG-3、BTLA、TIM-2、LAIR1、PD-L1、B7-DC、B7-H3、B7-H4、HVEM和TIM-4。\n在一优选实施方案中，靶向部分靶向肿瘤微环境，例如可以靶向本文所述的细胞因子或其受体或者生长因子或其受体。靶向部分的靶点的实例可以包括但不限于：CD13、CD19、\nCD22、CD25、CD27、CD30/TNFRSF8、CD33、CD37、CD44v6、CD56、CD70、CD71、\nCD74、CD79b、CD117/KIT、CD123、CD138、CD142、CD174、CD227/MUC1、CD352、\nCLDN18.2、DLL3、CN33、GPNMB、ENPP3、Nectin-4、HER2/ErbB2、EGFR、FGFR、\nVEGFR、HGFR、PDGFR、VEGF、HGF、FGF、FGF-2、PDGF、EGF、Galectin-3、\nSLC44A4/AGS-5、CEACAM5、PSMA、TIM1、LY6E、LIV1、SLITRK6、SLAMF7/CS1、\nBCMA、AXL、NaPi2B、GCC、STEAP1、MUC16、Mesothelin、ETBR、EphA2、5T4、\nFOLR1、LAMP1、Cadherin 6、CA6、IntegrinαV、TDGF1、Ephrin A4、PTK7、NOTCH3、\nC4.4A、FLT3、PD1、CTLA4、LAG-3、BTLA、TIM-2、LAIR1、PD-L1、B7-DC、B7-H3、\nB7-H4、HVEM和TIM-4。\n可以用于本发明的靶向部分包括但不限于例如，抗体或其抗原结合片段、拟抗体、\n配体、体内活性蛋白的配体结合结构域或功能活性结构域等。在一些实施方案中，靶向部分为配体。在一实施方案中，所述配体为细胞表面抗原、细胞因子、生长因子或激素。\n细胞表面抗原可以包括肿瘤特异性抗原和肿瘤相关抗原。细胞因子可以选自：G-CSF、\nGM-CSF、eotaxin/CCL11、MCP-1/CCL2、MIP-1α/CCL4、RANTES/CCL5、IL-1、IL-2、\nIL-4、IL-5、IL-6、IL-7、IL-8、IL-10、IL-12、IL-13、IL-15、IL-17、IL-18、IL-23、INFα、\nINFβ、INF和TNFα和TNFβ。生长因子可以选自：VEGF、HGF、FGF、FGF-2、PDGF、\nIGF、TGF、NGF、EPO和EGF。激素可以为肽类激素或留体激素，优选为肽类激素。\n在一些实施方案中，靶向部分为体内活性蛋白的配体结合结构域。体内活性蛋白可以为受体(例如T细胞受体或其共受体、细胞因子受体、生长因子受体、激素受体等)、激酶、\n离子通道或其他参与信号转导的蛋白。优选地，所述配体结合结构域或功能性结构域为\nT细胞受体、细胞因子受体、生长因子受体、激素受体的配体结合结构域或功能性结构\n30域。配体、配体结合结构域或功能活性结构域可以是野生型或突变型。\n在一实施方案中，所述靶向部分为抗体或其抗原结合片段、拟抗体、配体、体内活性蛋白的配体结合结构域或功能活性结构域。\n在一些实施方案中，靶向部分为Fc片段。优选地，靶向部分为人IgG1的Fc片段。\n可以修饰Fc片段以获得期望的体内活性，例如延长靶向分子的血清半衰期，或者增强\n35或削弱靶向分子的效应功能(例如抗体依赖的细胞介导的毒性作用(ADCC)和补体依赖的",
+      "native_text": "",
+      "ocr_confidence": 0.9966,
+      "modality": "text",
+      "section": "description",
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "figures": []
+    },
+    {
+      "page": 15,
+      "image": "data\\multimodal\\images\\CN116390940A\\page_15.png",
+      "text": "细胞毒性作用(CDC))。在一些实施方案中，人IgG1的Fc片段包含N297A突变，即人\nIgG1重链第297位的天冬酰胺(N)被突变为丙氨酸(A)。包含N297A突变的Fc片段失去与FcyR的结合能力，从而消除Fc片段介导的ADCC。在一实施方案中，人IgG1的Fc\n片段包含SEQIDNO:53的氨基酸序列。在一实施方案中，将人IgG1的Fc片段任选地通过接头融合至本发明的TGFBR2-ECD突变体的N末端以提供Fc-TGFBR2-ECD融合蛋白。在一具体实施方案中，所述Fc-TGFBR2-ECD融合蛋白包含SEQIDNO:52的氨基酸序列。\n优选地，靶向部分为抗体或其抗原结合片段，例如与上述靶点特异性结合的抗体或其抗原结合片段。抗体或其抗原结合片段可以选自合成抗体、重组产生的抗体、多特异\n10性抗体、双特异性抗体、人抗体、非人抗体、人源化抗体、嵌合抗体、胞内抗体、单域抗体、Fab片段、Fab'片段、F(ab\")片段、Fv片段、dsFv片段、Fd片段、Fd'片段、scFv、\nscFab、双抗体。在一优选实施方案中，靶向部分为靶向肿瘤微环境的抗体或其抗原结合片段。在一具体实施方案中，所述靶向部分为抗PD-L1抗体或其抗原结合片段。所述抗PD-L1抗体包括但不限于MSB0010718C、MEDI4736、BMS-936559、MPDL3280A\n15以及WO2019/233462中所描述的抗PD-L1抗体。\n在一些实施方案中，靶向部分包含抗PD-L1抗体或其抗原结合片段。优选地，所述抗PD-L1抗体或其抗原结合片段如上所述。\n在一实施方案中，靶向部分包含抗体的VH和VL，并且VH和VL的C末端各自与两个突变体的N末端共价连接。在一实施方案中，所述抗体为如本文所述的抗PD-L1\n20抗体。\n在一实施方案中，靶向部分包含第一抗体的V与VL和第二抗体的VH与VL，并且两个V：的C末端各自与两个突变体的N末端共价连接。第一抗体和第二抗体可以相同或不同。在一实施方案中，所述第一抗体和第二抗体为如本文所述的抗PD-L1抗体。\n在一实施方案中，靶向部分包含抗体的VH-CH1和轻链，并且CH1和CL的C末端\n25各自与两个突变体的N末端共价连接。在一实施方案中，所述抗体为如本文所述的抗\nPD-L1抗体。\n在一实施方案中，靶向部分包含第一抗体的VH-CHl与轻链和第二抗体的VH-CHl\n与轻链，并且两个V-Cu1的C末端各自与两个突变体的N末端共价连接。第一抗体和第二抗体可以相同或不同。在一实施方案中，所述第一抗体和第二抗体为如本文所述的\n30抗PD-L1抗体。\n在一实施方案中，靶向部分包含第一抗体的重链与轻链和第二抗体的重链与轻链，\n并且两个重链的C末端各自与两个突变体的N末端共价连接。第一抗体和第二抗体可以相同或不同。在一实施方案中，所述第一抗体和第二抗体为如本文所述的抗PD-L1\n抗体。",
+      "native_text": "",
+      "ocr_confidence": 0.992,
+      "modality": "text",
+      "section": "description",
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "figures": []
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "CN116390940A-p1-c1",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "(19)国家知识产权局\n(12)发明专利申请\n(10)申请公布号CN 116390940A\n(43)申请公布日2023.07.04\n(21)申请号 202180051623.X\n聂磊高栋周雅琼吴振华苟金霞焦静雨胡锋钱慈\n(22)申请日 2021.09.22\n齐健\n(66)本国优先权数据\n(74)专利代理机构北京永新同创知识产权代理\n202011011927.7 2020.09.23 CN\n有限公司11376\n(85)PCT国际申请进入国家阶段日专利代理师栾星明程大军\n2023.02.21\n(51) Int.Cl.\n(86)PCT国际申请的申请数据\nC07K 14/71 (2006.01)\nPCT/CN2021/1195652021.09.22\nC07K 19/00 (2006.01)\n(87)PCT国际申请的公布数据\nC12N 15/12 (2006.01)\nW02022/063114 ZH 2022.03.31\nC12N 15/62(2006.01)\nA61K 39/395 (2006.01)\n(71)申请人海正生物制药有限公司\nA61K 47/42 (2017.01)\n地址311404浙江省杭州市富阳区胥口镇",
+      "section": "abstract",
+      "page": 1,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_1.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.9903,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": true
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p1-c2",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "(71)申请人海正生物制药有限公司\nA61K 47/42 (2017.01)\n地址311404浙江省杭州市富阳区胥口镇\nA61P 35/00 (2006.01)\n海正路8号申请人浙江博锐生物制药有限公司\nA61P 35/02(2006.01)\n(72)发明人王海彬高章照袁俊杰陈刚\n(54)发明名称\nTGFBR2-ECD突变体及包含其的融合蛋白与应用\n(57)摘要\nM\nTGFBR2-ECD突变体，以及包含其的融合多肽、靶向分子或融合蛋白，以及所述突变体、融合多肽、靶向分子或融合蛋白在制备用于治疗和/\n融合蛋白-HC\n或预防肿瘤性疾病的药物中的用途。\n降解产物抗PD-L1抗体-HC\n抗PD-L1抗体-LC\n融合蛋白-LC\n116390940",
+      "section": "abstract",
+      "page": 1,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_1.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.9903,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": true
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p2-c1",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "(12)按照专利合作条约所公布的国际申请\n(19)世界知识产权组织国际局\n(10)国际公布号\n(43)国际公布日\nWO2022/063114A1\n2022年3月31日(31.03.2022)\nWIPOIPCT\n(51)国际专利分类号：\n号,Zhejiang 318000(CN)。苟金霞(GOU,Jinxia);\nA61P35/00 (2006.01)\nA61K 47/64 (2017.01)\n中国浙江省台州市椒江区海正大道1号,Zhejiang\nA61P37/02 (2006.01)\n318000(CN)。焦静雨(JIAO,Jingyu)；中国浙江\n(21)国际申请号：\n省杭州市富阳区胥口镇海正路8号,Zhejiang\n311404(CN)。胡锋(HU,Feng)；中国浙江省杭\n(22)国际申请日：\n2021年9月22日(22.09.2021)\n州市富阳区胥口镇海正路8号，Zhejiang311404\n(25)申请语言：\n中文\n(CN)。钱慈(QIAN,Ci)；中国浙江省杭州市富阳区胥口镇海正路8号，Zhejiang311404(CN)。\n(26)公布语言：\n中文齐健(QI,Jian)：中国浙江省杭州市富阳区胥口",
+      "section": "abstract",
+      "page": 2,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_2.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.9721,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p2-c2",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "号，Zhejiang311404(CN)。\n(26)公布语言：\n中文齐健(QI,Jian)：中国浙江省杭州市富阳区胥口\n(30)优先权：\n镇海正路8号,Zhejiang311404(CN)。\n202011011927.72020年9月23日(23.09.2020)CN\n(74)代理人：北京永新同创知识产权代理有限公\n(71)申请人：海正生物制药有限公司(HISUN\n司(NTDUNIVATIONINTELLECTUALPROPERTY\nBIOPHARMACEUTICAL CO.,LTD.)[CN/CN];中\nAGENCYLTD.)：中国北京市东城区北三国浙江省杭州市富阳区胥口镇海正路环东路36号北京环球贸易中心C座10\n8号，Zhejiang311404(CN)。\n层,Beijing 100013(CN)。\n(72)发明人：王海彬(WANG,Haibin)：中国浙江省杭(81)指定国(除另有指明，要求每一种可提供的国家州市富阳区胥口镇海正路8号，Zhejiang311404\n保护)：AE,AG,AL,AM,AO,AT,AU,AZ,BA,BB,BG,\n(CN)。高章照(GAO,Zhangzhao)；中国浙江省杭",
+      "section": "abstract",
+      "page": 2,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_2.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.9721,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p2-c3",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": ",AL,AM,AO,AT,AU,AZ,BA,BB,BG,\n(CN)。高章照(GAO,Zhangzhao)；中国浙江省杭\nBH,BN,BR,BW,BY,BZ,CA,CH,CL,CN,CO,CR,CU,\n州市富阳区胥口镇海正路8号，Zhejiang311404\nCZ,DE,DJ,DK,DM,DO,DZ,EC,EE,EG,ES,FI,GB\n(CN)。袁俊杰(YUAN,Junjie)：中国浙江省杭\nGD, GE,GH, GM, GT, HN, HR, HU, ID, IL, IN, IR, IS,IT,\n州市富阳区胥口镇海正路8号，Zhejiang311404\nJO, JP, KE, KG, KH, KN, KP, KR, KW, KZ, LA,LC, LK,\n(CN)。陈刚(CHEN,Gang)；中国浙江省杭州市\nLR, LS, LU,LY,MA, MD, ME, MG, MK, MN, MW, MX,\n富阳区胥口镇海正路8号，Zhejiang311404(CN)。\nMY, MZ,NA, NG, NI, NO,NZ,OM, PA,PE,PG, PH,PL,\n聂磊(NIE,Lei)；中国浙江省台州市椒江区海",
+      "section": "abstract",
+      "page": 2,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_2.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.9721,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p2-c4",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "NG, NI, NO,NZ,OM, PA,PE,PG, PH,PL,\n聂磊(NIE,Lei)；中国浙江省台州市椒江区海\nPT,QA,RO,RS,RU,RW,SA,SC,SD,SE,SG,SK,SL,\n正大道1号，Zhejiang318000(CN)。高栋(GA0,\nST, SV, SY,TH, TJ, TM, TN,TR, TT, TZ,UA,UG, US,\nDong)：中国浙江省杭州市富阳区胥口镇海正\nUZ,VC,VN, WS,ZA,ZM,ZW。\n路8号，Zhejiang311404(CN)。周雅琼(ZHOU，\n(84)指定国(除另有指明，要求每一种可提供的地区\nYaqiong)；中国浙江省杭州市富阳区胥口镇海保护):ARIPO(BW,GH,GM,KE,LR,LS,MW,MZ\n正路8号，Zhejiang311404(CN)。吴振华(WU,\nNA,RW,SD,SL,ST,SZ,TZ,UG,ZM,ZW),欧亚(AM,\nZhenhua)：中国浙江省台州市椒江区海正大道1\nAZ,BY,KG,KZ,RU,TJ,TM),欧洲(AL,AT,BE,BG\n(54)发明名称：TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "section": "abstract",
+      "page": 2,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_2.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.9721,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p2-c5",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "RU,TJ,TM),欧洲(AL,AT,BE,BG\n(54)发明名称：TGFBR2-ECD突变体及包含其的融合蛋白与应用\n(57) Abstract: Provided are a TGFBR2-ECD mutant, a fusion polypep-\ntide,targeting molecule or fusion protein comprising same,and the use of\nthe mutant,fusion polypeptide,targeting molecule orfusion proteinin the\npreparation of a drug for treating and/or preventing ncoplastic diseases.\n一融合蛋白-HCCC\nAA\n抗PD-L1抗体-HC\n降解产物DD\n(57)摘要：TGFBR2-ECD突变体，以及包含其的融合多图1B\n肽、靶向分子或融合蛋白，以及所述突变体、融合\n2022/063114\n多肽、靶向分子或融合蛋白在制备用于治疗和/或\nBB\n抗PD-L1抗体-LC\n融合蛋白-LCCC\n预防肿瘤性疾病的药物中的用途。",
+      "section": "abstract",
+      "page": 2,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_2.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.9721,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p2-c6",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "向分子或融合蛋白在制备用于治疗和/或\nBB\n抗PD-L1抗体-LC\n融合蛋白-LCCC\n预防肿瘤性疾病的药物中的用途。\nAA Anti-PD-L1 antibody-HC\nBB Anti-PD-L1 antibody-LC\nCC Fusion protein\nDD Degradation product\n[见续页]",
+      "section": "abstract",
+      "page": 2,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_2.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.9721,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p3-c1",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "WO2022/063114A11\nCH,CY,CZ,DE,DK,EE,ES,FI,FR,GB,GR,HR,HU,\nIE, IS, IT,LT,LU, LV, MC, MK, MT, NL, NO, PL,PT,\nRO,RS,SE,SI,SK,SM,TR),OAPI (BF,BJ,CF,CG,CI,\nCM, GA, GN, GQ, GW, KM, ML, MR,NE, SN,TD, TG)。\n本国际公布：\n包括国际检索报告（条约第21条（3)）。\n包括说明书序列表部分(细则5.2(a)）。",
+      "section": "front_page",
+      "page": 3,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_3.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.9516,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p4-c1",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "TGFBR2-ECD突变体及包含其的融合蛋白与应用蛋白与应用\"的第202011011927.7号中国专利申请的优先权，该申请的内容整体援引加入本文。\n技术领域本发明涉及生物医药领域。具体而言，本发明提供了一种多肽，其为TGF-βRII胞外区(TGFBR2-ECD)突变体，以及包含TGFBR2-ECD突变体的融合蛋白，以及其在制备药物中的用途。\n背景技术转化生长因子-β(TGF-β)具有TGF-B1、TGF-β2和TGF-β3三种高同源亚型，它们共同属于TGF-β超家族。TGF-β与膜上受体的高亲和力结合，可激活下游SMAD蛋白磷酸化通路参与疾病发生发展进程。\n在肿瘤发展进程中，TGF-β调控肿瘤细胞增殖、分化和迁移等相关基因的异常表达而参与增强肿瘤组织血管生成、细胞转移和间充质转化等癌症进程，还参与人体免疫监测系统抑制而最终发挥促癌效应。TGF-β的异常表达改变了肿瘤组织微环境，其在体内的高表达水平与多种肿瘤不良预后相关。在结直肠癌中，TGF-β下游通路的SMAD活化可激活不良预后相关生物标志物的表达，TGF-β1和TGF-β3在患者体内的高表达与其不良预后呈显著相关。",
+      "section": "technical_field",
+      "page": 4,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_4.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.9948,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p4-c2",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "路的SMAD活化可激活不良预后相关生物标志物的表达，TGF-β1和TGF-β3在患者体内的高表达与其不良预后呈显著相关。研究表明，TGF-β可促进Treg细胞生成，抑制CD8+T细胞以及\nNK细胞的激活和分化，也参与抑制第一代CAR-T和CD137共刺激信号的CAR-T增殖。\n此外，TGF-β与多种炎症和自身免疫性疾病密切相关：在炎症性肠病模型中，TGF-β 通过诱导Th17细胞的大量分化，而导致Th17细胞相关自身免疫性疾病的恶化；在哮喘模型中，IⅡL-13通过诱导产生TGF-β参与患者肺部纤维化进程。\nTGF-β信号转导由TGF-β 受体复合物介导。TGF-β 受体复合物是由一个TGF-βI型受体(TGF-βRI)同源二聚体和一个TGF-βⅡI型受体(TGF-βRII)同源二聚体组成。研究发现，\nTGFBR2-ECD可以用来开发TGF-βTrap，起到捕获TGF-β的作用，从而阻断TGF-β信号通路。\n在肿瘤治疗中，对肿瘤微环境的TGF-β抑制已是一个公认的有效治疗靶点，但在临床研究中单用TGF-β抑制剂疗效不佳。现有技术中已经开发了一些包含TGF-βTrap的",
+      "section": "technical_field",
+      "page": 4,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_4.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.9948,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p5-c1",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "双功能分子，例如包含抗PD-L1抗体和TGF-βTrap（参见例如WO2018/205985和\nWO2015/118175)的双功能分子，可以同时阻断TGF-B信号通路并抑制免疫检查点，用于癌症治疗。其中，WO2015/118175的方案采用野生型TGFBR2-ECD作为TGF-βTrap，\n其与PD-L1抗体融合形成的双功能分子在生产过程中易发生较严重的降解断裂，极大影响了药物成药性开发，对药物的有效性和安全性也产生了挑战。W02018/205985的方案通过截去野生型TGFBR2-ECD的N端易断裂区，而获得了更为稳定的双功能分子，但是截短型的TGFBR2-ECD在体内环境中可能会因为缺乏N端的原始序列而形成与野生型蛋白差异较大的结构，而存在一些未知风险。\n10发明内容本发明提供一种TGF-BRⅡI胞外区的突变体，其能够结合TGF-β，并且在N端带有一个或多个氨基酸突变，从而与野生型TGF-BRII胞外区相比，所述突变体包含在易断裂区域的氨基酸突变和/或亲水性的改进。\n在一实施方案中，本发明的突变体包含SEQIDNO:1的氨基酸序列，并且在其N\n15端第1-24位氨基酸中带有一个或多个氨基酸突变。",
+      "section": "invention_content",
+      "page": 5,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_5.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.9939,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p5-c2",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "中，本发明的突变体包含SEQIDNO:1的氨基酸序列，并且在其N\n15端第1-24位氨基酸中带有一个或多个氨基酸突变。\n在一些优选的实施方案中，所述突变体在三个区域中的每一个中均包含氨基酸突变，\n并且在所述三个区域的每一个中包含至少一个S或T，其中所述三个区域包括：第一区域QKS（第6-8位氨基酸）第二区域NNDMI（第10-14位氨基酸)以及第三区域DNNG（第\n17-20位氨基酸）。\n在一些实施方案中，所述氨基酸突变包括用亲水性氨基酸、N-X-S/T基序或其组合在所述三个区域中的每一个中进行氨基酸取代，其中X为脯氨酸(P)以外的任何氨基酸。\n优选地，在所述三个区域中的每一个中至少取代一次。更优选地，在所述三个区域中的每一个中至少取代两次。在一些实施方案中，亲水性氨基酸选自G、T、S、N、E、Y\n或其组合。在一些实施方案中，N-X-S/T基序为N-A-S。\n在一些实施方案中，所述氨基酸突变包括将第一区域QKS突变为GGS、TGS或\nNAS，将第二区域NNDMI突变为GGSGI、TGSGI或NASGI，以及将第三区域DNNG\n突变为GGSG、TGSG或GNAS。在一具体实施方案中，本发明的突变体具有选自SEQ",
+      "section": "invention_content",
+      "page": 5,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_5.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.9939,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p5-c3",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "ASGI，以及将第三区域DNNG\n突变为GGSG、TGSG或GNAS。在一具体实施方案中，本发明的突变体具有选自SEQ\nIDNO:2-6的氨基酸序列。\n在另一些优选的实施方案中，所述突变体在所述三个区域中的每一个中均包含氨\n30基酸突变，并且在所述三个区域的每一个中包含至少一个S或T，并且还包含在所述三个区域上下游区域中的氨基酸突变。在这些实施方案中，所述氨基酸突变包括用G、S、\nE、T或其组合在所述三个区域的每一个中至少取代一个氨基酸，以及用T、Y或其组合在每个区域的上下游区域中至少取代一个氨基酸。在一些实施方案中，所述氨基酸突变包括将第一位氨基酸I突变为T，将第5-8位氨基酸(VQKS)突变为TQES或TQTS，\n35将第9-15位氨基酸(VNNDMIV)突变为TSESMIT或TNNSMIT，以及将第17-24位氨基",
+      "section": "invention_content",
+      "page": 5,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_5.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.9939,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p6-c1",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "酸(DNNGAVKF)突变为GESGATKY或GTSGATKY。在一具体实施方案中，所述突变体具有SEQIDNO:7或SEQIDNO:8的氨基酸序列。\n在另一方面，本发明提供一种靶向分子，其包含本发明的突变体和靶向部分，其中所述靶向部分与所述突变体的N末端共价连接，所述靶向部分所靶向的分子选自：生长因子及其受体、细胞因子及其受体、细胞表面抗原、免疫检查点分子、激素和其他体内生物活性成分。在一实施方案中，所述靶向部分为抗体或其抗原结合片段、拟抗体、配体、体内活性蛋白的配体结合结构域或功能活性结构域。在一实施方案中，所述靶向部分为Fc片段，优选人IgG1的Fc片段。在一实施方案中，将人IgG1的Fc片段融合至本发明的TGFBR2-ECD突变体的N末端以提供Fc-TGFBR2-ECD融合蛋白。在一具体\n10实施方案中，所述Fc-TGFBR2-ECD融合蛋白包含SEQIDNO:52的氨基酸序列。\n在一具体实施方案中，所述靶向部分为抗PD-L1抗体或其抗原结合片段。\n在另一方面，本发明提供一种融合多肽，其包含本发明的突变体和第一多肽，并且所述第一多肽的C末端与所述突变体的N末端共价连接。",
+      "section": "drawings",
+      "page": 6,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_6.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.9935,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p6-c2",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "另一方面，本发明提供一种融合多肽，其包含本发明的突变体和第一多肽，并且所述第一多肽的C末端与所述突变体的N末端共价连接。在一实施方案中，所述第一多肽包含抗体的至少一个重链可变区或抗体的至少一个轻链可变区。在一具体实施方案\n15中，所述抗体为抗PD-L1抗体。\n在又一方面，本发明提供一种融合蛋白，其包含本发明的融合多肤和第二多肽，其中所述第二多肽在与所述第一多肽组合时，形成靶向部分。在一实施方案中，所述第一多肽包含抗体的至少一个重链可变区，所述第二多肽包含抗体的至少一个轻链可变区。\n在又一实施方案中，所述第一多肽包含抗体的至少一个轻链可变区，所述第二多肽包含抗体的至少一个重链可变区。在一具体实施方案中，所述抗体为抗PD-L1抗体。在一具体实施方案中，本发明的融合蛋白形成二聚体。\n在另一方面，本发明还提供一种药物组合物，其包含本发明的靶向分子、融合多肽或者融合蛋白，以及药学上可接受的载剂。本发明还提供所述靶向分子、融合多肽、\n在又一方面，本发明还提供编码所述突变体、靶向分子、融合多肽或者融合蛋白的核酸分子，包含所述核酸分子的表达载体，以及包含所述核酸分子或表达载体的宿主细胞。",
+      "section": "drawings",
+      "page": 6,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_6.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.9935,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p6-c3",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "变体、靶向分子、融合多肽或者融合蛋白的核酸分子，包含所述核酸分子的表达载体，以及包含所述核酸分子或表达载体的宿主细胞。\n附图说明图1A:抗PD-L1/TGF-βTrap的结构示意图以及野生型抗PD-L1/TGF-βTrap发生降解的示意图。\n图1B:野生型抗PD-L1/TGF-βTrap及突变型抗PD-L1/TGF-βTrap的还原蛋白电泳，\n用银染法使蛋白条带显色：泳道1为抗PD-L1抗体,泳道2为野生型抗PD-L1/TGF-βTrap,\n泳道3为Mu5；HC，重链；LC，轻链；融合蛋白-HC，抗PD-L1的抗体重链和TGFBR2-ECD\n35的融合多肽；融合蛋白-LC，抗PD-L1/TGF-βTrap中的抗体轻链，与抗PD-L1抗体轻链",
+      "section": "drawings",
+      "page": 6,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_6.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.9935,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p7-c1",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "一致；降解产物，融合蛋白-HC由于TGFBR2-ECD的N端断裂而产生的缺失\nTGFBR2-ECD产物。\n图2：SEC-HPLC图谱示出野生型抗PD-L1/TGF-βTrap（WT）(2A)及突变型抗\nPD-L1/TGF-βTrap(Mu5)(2B)中各组分的比例；Mono，单体；LMW，低分子量降解物。\n图3:非还原型CE-SDS毛细管电泳图谱示出野生型抗PD-L1/TGF-βTrap(WT)(3A)\n及突变型抗PD-L1/TGF-βTrap(Mu5)(3B)中各组分的比例：Fragment,非完整结构蛋白;\nIntact，完整蛋白。\n图4：还原型CE-SDS 毛细管电泳图谱示出野生型抗PD-L1/TGF-β Trap(WT)(4A)\n及突变型抗 PD-L1/TGF-β Trap(Mu5)(4B)中各组分的比例：HC，抗PD-L1/TGF-β Trap\n中的抗体重链和TGFBR2-ECD的融合多肽；LC，抗PD-L1/TGF-βTrap中的抗体轻链；\nFragment，非完整结构蛋白片段；Intact，完整蛋白。\nhPD-L1(5A)和hTGF-β1(5B)的结合活性的ELISA检测结果。",
+      "section": "detailed_description",
+      "page": 7,
+      "modality": "table",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_7.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.9806,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "table",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p7-c2",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "整结构蛋白片段；Intact，完整蛋白。\nhPD-L1(5A)和hTGF-β1(5B)的结合活性的ELISA检测结果。\n图6：野生型抗 PD-L1/TGF-β Trap(WT)(6A)及突变型抗 PD-L1/TGF-β Trap (Mu5)\n15(6B)与hTGF-β1相互作用的分子动力学检测结果。\nPD-L1/TGF-β Trap及突变型PD-L1/TGF-β Trap对EMT途径基因的表达抑制，所检测的基因从左到右依次为：CDH2、MMP2、MMP3、MMP9、TWIST1、VIMENTIN；细胞样品分别为：（1)TGF-b12 ng：培养基中加入终浓度为2ng/ml的hTGF-β1，培养48h，\n作为阴性对照；(2)TGF-b1+WT:TGF-b12ng/ml,同时加入5μg/ml野生型PD-L1/TGF-β\nTrap，培养48h；(3)TGF-b1+Mu5：TGF-b12ng/ml，同时加入5μg/mlMu5，培养48h。\n图8：在MC38/hPD-L1小鼠结肠癌细胞皮下移植瘤模型中检测突变型抗\nPD-L1/TGF-βTrap(Mu5)的体内肿瘤抑制活性；曲线示出随时间各组小鼠中的相对肿瘤\n25体积。",
+      "section": "detailed_description",
+      "page": 7,
+      "modality": "table",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_7.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.9806,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "table",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p7-c3",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "测突变型抗\nPD-L1/TGF-βTrap(Mu5)的体内肿瘤抑制活性；曲线示出随时间各组小鼠中的相对肿瘤\n25体积。\n具体实施方式定义在本发明中，除非另有说明，否则本文中使用的科学和技术名词具有本领域技术人\n30员所通常理解的含义。并且，本文中所用的蛋白质和核酸化学、分子生物学、细胞和组织培养、微生物学、免疫学相关术语和实验室操作步骤均为相应领域内广泛使用的术语和常规步骤。同时，为了更好地理解本发明，下面提供相关术语的定义和解释。\n一，\n7、8个(种)或更多个(种)。\n如本文所用，“抗体\"指免疫球蛋白和免疫球蛋白片段，无论天然的或者部分或全部",
+      "section": "detailed_description",
+      "page": 7,
+      "modality": "table",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_7.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.9806,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "table",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p8-c1",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "抗体包括具有与免疫球蛋白抗原结合结构域（抗体结合位点)同源或基本上同源的结合结构域的任何蛋白。抗体涵盖抗原结合片段。如本文所用，因此术语抗体包括合成抗体、\n重组产生的抗体、多特异性抗体(例如双特异性抗体)、人抗体、非人抗体、人源化抗体、\n嵌合抗体、胞内抗体、单域抗体以及抗原结合片段，例如但不限于Fab片段、Fab\"片段、\nF(ab\")片段、Fv片段、二硫键连接的Fv(dsFv)、Fd片段、Fd'片段、单链Fv(scFv)、单链Fab（scFab)、双抗体、二硫键连接的Fab（dscFab)或者上述任何抗体的抗原结合片段。\n本文所提供的抗体包括任何免疫球蛋白类型(例如，IgG、IgM、IgD、IgE、IgA和IgY)、\n任何类别(例如IgG1、IgG2、IgG3、IgG4、IgA1和IgA2)或亚类(例如，IgG2a和IgG2b)\n10的成员。\n如本文所用，抗体的“抗原结合片段\"指全长抗体的任何部分，其少于全长，但是至少包含结合抗原的所述抗体的部分可变区（例如一个或多个CDR和/或一个或多个抗原结合位点)，并且因此保留全长抗体的至少部分特异性结合抗原的能力。",
+      "section": "description",
+      "page": 8,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_8.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.9884,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p8-c2",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "体的部分可变区（例如一个或多个CDR和/或一个或多个抗原结合位点)，并且因此保留全长抗体的至少部分特异性结合抗原的能力。抗原结合片段包括通过酶促处理全长抗体所产生的抗体衍生物，以及通过化学合成或基因工程技术\n(例如DNA重组技术)产生的衍生物。抗原结合片段的实例包括但不限于Fab、Fab\"、\nF(ab\")、单链Fv(scFv)、Fv、dsFv、双抗体、Fd和Fd'片段以及其他片段，包括修饰的片段(参见，例如 Methods in Molecular Biology，Vol 207:Recombinant Antibodies for\nCancer Therapy Methods and Protocols (2003); Chapter 1; p 3-25, Kipriyanov)。所述片段可以包括连接在一起的多条链，例如通过二硫键和/或通过肽接头。抗原结合片段包括任何抗体片段，其在被插入抗体框架(例如通过置换相应区域)时获得免疫特异性地结合抗原的抗体。\n“传统\"或“全长\"抗体通常包含四个多肽：两个重链和两个轻链。每个链可以包含可变区和恒定区。每个轻链从N末端到C末端包含轻链可变区(VL)和轻链恒定区(CL)。",
+      "section": "description",
+      "page": 8,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_8.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.9884,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p8-c3",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "：两个重链和两个轻链。每个链可以包含可变区和恒定区。每个轻链从N末端到C末端包含轻链可变区(VL)和轻链恒定区(CL)。每个重链从N末端到C末端包含重链可变区(VH)以及一个或多个重链恒定区(CH)，重链恒\n25定区从N末端到C 末端可以包括CH1、CH2和CH3，或CHl、CH2、CH3和CH4。每个\nV和每个V可以包含三个高度可变的“互补决定区(CDR)和四个相对保守的“框架区\n(FR)”。在本文中，轻链可变区的CDR可以称为LCDR1、LCDR2和LCDR3，重链可变区的CDR可以称为HCDR1、HCDR2和HCDR3。本领域技术人员可以使用本领域熟知的方法识别CDR，例如使用Kabat或Chothia编码法(参见例如Kabat,E.A.et al.(1991)\nSequences ofProteins ofImmunological Interest,FifthEdition,U.S.Department of Health\nand Human Services, NIH Publication No. 91-3242, and Chothia, C. et al. (1987) J. Mol. Biol.",
+      "section": "description",
+      "page": 8,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_8.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.9884,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p8-c4",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "on No. 91-3242, and Chothia, C. et al. (1987) J. Mol. Biol.\n196:901-917)。通常认为包含六个CDR(即三个重链CDR和三个轻链CDR)的Fv片段是一个抗原结合位点的最小单位，但在某些情况下，包含少于六个CDR(例如三、四或五个)的其他片段(例如单域抗体，又称为纳米抗体)同样具有结合抗原的能力。\n如本文所用，“Fv片段\"是指包含一对VH和VL的抗原结合片段。可以通过肽接头",
+      "section": "description",
+      "page": 8,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_8.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.9884,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p9-c1",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "将VH和VL连接来获得“单链Fv（scFv)”。通过向Fv或scFv中引I入二硫键可以分别获得\"二硫键稳定的Fv(dsFv)\"或“单链二硫键稳定的Fv(scdsFv或dsscFv)”。\n如本文所用，“Fab\"包含一个完整的抗体轻链(VL-CL)和抗体重链可变区和一个重链\n5(scFab)”。\"F(ab\")2\"基本上包含通过铰链区的二硫键连接的两个Fab片段。\"Fab\"为F(ab\")2\n的一半，其可以通过还原F(ab\")铰链区的二硫键获得。\n如本文所用，“Fc片段”是指全长抗体经木瓜蛋白酶消化的可结晶片段。一般而言，\nIgG的Fc片段可以包含部分铰链区、CH2和CH3。在本文中，Fc片段可以包含至少部分铰链区（例如铰链区的全部或部分）、CH2和CH3。本领域技术人员可以根据已知的算法和软件判断CDR、FR、VH、VL、CL、CH1、CH2、CH3 和铰链区在抗体中的位置，\n可以应用的算法和软件的描述可以参见例如WilliamR.Strohl，LilaM.Strohl，(2012),\nTherapeutic Antibody Engineering, Woodhead Publishing, pp. 37-56。",
+      "section": "description",
+      "page": 9,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_9.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.9858,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p9-c2",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "eutic Antibody Engineering, Woodhead Publishing, pp. 37-56。\n如本文所用，“双抗体(diabody)”是指这样的抗体，其包含两个scFv，其中每个scFv\n中的V和VL之间通过短肽接头(大约5-10个氨基酸残基)连接，使得VH和VL链间配\n15对(即第一scFv的VH和第二scFv的VL配对，第一scFv的VL和第二scFv的VH配对)\n形成抗原结合位点。\n如本文所用，“嵌合抗体\"指这样的抗体，其中的一部分（例如CDR、FR、可变区、\n恒定区或其组合)与衍生自特定物种的抗体中相应序列相同或同源，剩余的部分与衍生自另一物种的抗体中相应序列相同或同源。嵌合抗体可以通过抗体工程化产生。抗体工程化的方法是本领域技术人员公知的。特别地，可以通过DNA重组技术生成嵌合抗体（例如参加 Sambrook, J.,et al. (1989). Moleculcar cloning: a laboratory mamual, 2nd ed. Cold\nSpring Harbor Laboratory, Cold Spring Harbor, N.Y)。",
+      "section": "description",
+      "page": 9,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_9.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.9858,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p9-c3",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "d. Cold\nSpring Harbor Laboratory, Cold Spring Harbor, N.Y)。\n如本文所用，术语“人源化抗体”是指非人抗体经修饰以增加与人抗体的序列同源性的抗体。人源化抗体可以通过抗体工程化改造任何非人物种抗体或其中包含非人物种来\n25源序列的抗体(例如嵌合抗体)来获得。由非人抗体获得人源化抗体的技术是本领域技术人员熟知的。\n如本文所用，术语“人抗体”是指由人产生的抗体或使用本领域已知的任何技术制备的具有与由人产生的抗体相对应的氨基酸序列的抗体。人抗体的定义涵盖完整或全长抗体、其片段和/或包含至少一种人重链和/或轻链多肽的抗体。\n如本文所用，“单域抗体(sdAb)”又称为\"纳米抗体”，是指包含单个免疫球蛋白可变结构域（单可变结构域)作为功能性抗原结合片段的抗体。与全长抗体的可变区类似，单可变结构域通常包含形成抗原结合位点的CDR1、CDR2和CDR3以及起支持作用的框架区。\n“亲和力\"或“结合亲和力”用来衡量分子与其配体之间通过非共价作用力相互结合的\n35强度，例如本发明的靶向部分与其靶点之间的结合强度，例如抗体或抗原结合片段与抗",
+      "section": "description",
+      "page": 9,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_9.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.9858,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p10-c1",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "原之间或者本发明的TGFBR2-ECD突变体与TGF-β之间的结合强度。亲和力的大小通常报告为平衡解离常数Kp，常通过测量缔合常数(ka)和解离常数(kd)并计算kd除以ka\n的商来确定(KD=kd/ka)。Kp可以利用常规技术容易地测定，例如通过平衡透析；通过使用OctetRED96检测系统，利用制造商所列的一般方法；通过使用酶联免疫吸附测定\n5(ELISA)；通过利用放射性标记的靶抗原进行放射免疫测定；或者通过技术人员已知的其他方法。\n“特异性结合”是指两个分子之间以较高的亲和力相互结合，通常，特异性结合的两个分子之间的KD值可以为10°、10-7、10*到10M或更低。例如，抗体或抗原结合片段通过抗原结合位点与抗原的抗体结合位点之间可以以10°到10\"M的KD值特异性结\n10合，TGFBR2-ECD与TGF-β之间可以以10°到10M的KD值特异性结合。\n在多肽或蛋白中，合适的保守氨基酸取代是本领域技术人员已知的，并且一般可以进行而不改变所得分子的生物活性。通常，本领域技术人员认识到多肤的非必需区中的单个氨基酸取代基本上不改变生物活性（参见，例如Watsonetal.,MolecularBiologyofthe",
+      "section": "description",
+      "page": 10,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_10.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.9865,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p10-c2",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "区中的单个氨基酸取代基本上不改变生物活性（参见，例如Watsonetal.,MolecularBiologyofthe\nGene, 4th Edition, 1987, The Benjamin/Cummings Pub. co., p.224)。\n如本文所用，术语“多肽\"指包含至少两个通过肽键连接的氨基酸或其衍生物的聚合物。“蛋白”可以由一条或更多条多肤以共价或非共价方式形成。\n如本文所用，术语“突变”是指多肽或蛋白中包含一个或多个氨基酸的取代、缺失或增加。所述取代可以是保守或非保守取代。在本发明的实施方案中，可以用一个氨基酸取代另一氨基酸(例如用G取代Q)，也可以用一个氨基酸基序取代另一个氨基酸基序(例如用N-A-S基序取代Q-K-S基序)。在本文中，将取代一个位置上的氨基酸基序或一个位点上的氨基酸的事件描述为取代一次。在本文中，当指定突变位置时，第n位氨基酸变位置的指定以SEQIDNO：1为基准。\n如本文所用，“野生型”多肽或蛋白是指天然存在的，未经人为改造的多肽或蛋白。\n25多肽或蛋白的“突变型\"或“突变体\"相对于“野生型\"的多肽或蛋白带有突变。例如，野生型TGF-βRⅡI胞外区包含SEQIDNO:1的序列。",
+      "section": "description",
+      "page": 10,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_10.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.9865,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p10-c3",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "变型\"或“突变体\"相对于“野生型\"的多肽或蛋白带有突变。例如，野生型TGF-βRⅡI胞外区包含SEQIDNO:1的序列。TGF-βRII胞外区的突变体相对于SEQID\nNO:1的序列带有突变。\n如本文所用，术语“多核苷酸\"和“核酸分子\"指包含至少两个连接的核苷酸或核苷酸衍生物的寡聚体或聚合物，包括通常通过磷酸二酯键连接在一起的脱氧核糖核酸(DNA)\n30和核糖核酸(RNA)。\n本发明的多肽、蛋白或核酸分子可以是“分离的”。表述“分离的\"指多肽、蛋白或核酸分子可以例如是经过人工改造的，和/或与其天然存在的环境中的其他物质分离的。诸或培养基，或者在化学合成时基本上不含化学前体或其他化学成分。\n如本文所用，“表达”\"指通过多核苷酸的转录和翻译产生多肽的过程。多肽的表达水",
+      "section": "description",
+      "page": 10,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_10.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.9865,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p11-c1",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "平可以利用本领域已知的任何方法来评价，包括例如测定从宿主细胞产生的多肽的量的方法。这类方法可以包括但不限于通过ELISA定量细胞裂解物中的多肽，凝胶电泳之后考马斯蓝染色或银染，Lowry蛋白测定以及Bradford蛋白测定。\n如本文所用，“宿主细胞”是用于接受、保持、复制或扩增载体的细胞。宿主细胞还\n5可以用来表达核酸或载体所编码的多肽。宿主细胞可以是真核细胞或原核细胞。合适的宿主细胞包括但不限于CHO细胞、各种COS细胞、HeLa细胞、HEK细胞例如HEK293\n细胞。\n如本文所用，“载体”是用于将外源核酸导入宿主细胞的媒介，当载体转化入适当的宿主细胞时，外源核酸得以扩增或表达。载体包括那些通常通过限制酶切消化和连接可\n10以将编码多肽或其片段的核酸引入其中的载体。载体还包括那些包含编码多肽的核酸的载体。载体通常保持游离，但是可以设计为使基因或其部分整合入基因组的染色体。还考虑人工染色体的载体，例如酵母人工载体和哺乳动物人工染色体。如本文所用，载体的定义涵盖质粒、线性化质粒、病毒载体、粘粒、噬菌体载体、噬菌粒、人工染色体(例如，酵母人工染色体和哺乳动物人工染色体)等。如本文所用，载体可以在宿主细胞中\n15表达或复制。",
+      "section": "description",
+      "page": 11,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_11.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.9957,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p11-c2",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "、噬菌粒、人工染色体(例如，酵母人工染色体和哺乳动物人工染色体)等。如本文所用，载体可以在宿主细胞中\n15表达或复制。\n如本文所用，“表达载体\"包括能够表达多肽的载体，其包含编码目标多肽的多核苷酸序列。编码目标多肽的多核苷酸序列与能够影响其表达的调控序列可操作地连接。这类调控序列可以包括启动子和终止子序列，并且任选地可以包括一个或多个复制起点、\n一个或多个选择标记、增强子、多腺苷酸化信号等。表达载体一般来源于质粒或病毒\nDNA，或者可以包含这两者的元件。因此，表达载体可以指重组DNA或RNA构建体，\n例如质粒、噬菌体载体、重组病毒或其他载体，当引入适当的宿主细胞时，导致克隆\nDNA或RNA的表达。适当的表达载体是本领域技术人员公知的，并且包括在真核细胞和/或原核细胞中可复制的表达载体以及保持游离的表达载体或者整合入宿主细胞基因组的表达载体。\n如本文所用，术语“靶向部分\"指能特异性地结合靶点的分子。靶向部分可以将与其共价连接的分子(例如本发明的TGFBR2-ECD突变体)靶向到特定的靶点。靶向部分可以识别一个或多个靶点。",
+      "section": "description",
+      "page": 11,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_11.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.9957,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p11-c3",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "分可以将与其共价连接的分子(例如本发明的TGFBR2-ECD突变体)靶向到特定的靶点。靶向部分可以识别一个或多个靶点。\n如本文所用，术语“配体\"指能够调节特定的细胞生理活动的活性物质，其可以与特定体内活性蛋白结合，激活细胞内的生理生化反应。\n如本文所用，“体内活性蛋白”指配体本身以及可以调节细胞生理活动，例如接受细胞外或细胞内配体并介导信号转导的蛋白，其可以具有配体结合结构域和/或功能性结构域。体内活性蛋白可以为配体、受体、激酶、离子通道或其他参与信号转导的蛋白。如本文所用，术语“配体结合结构域\"指体内活性蛋白中能够特异性识别并结合配体的结构域。“功能性结构域\"指体内活性蛋白中能够介导信号转导，激活细胞内的生理生化反应\n35的结构域。",
+      "section": "description",
+      "page": 11,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_11.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.9957,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p12-c1",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "如本文所用，“治疗有效量”或“治疗有效剂量\"指施用于对象之后至少足以产生疗效的物质、化合物、材料或包含化合物的组合物的量。因此，其为防止、治愈、改善、阻滞或部分阻滞疾病或病症的症状所必需的量。同样，如本文所用，“预防有效量\"或“预防有效剂量\"指在施用于对象时会具有预期的预防效果的物质、化合物、材料或包含化\n5合物的组合物的量，例如，防止或延迟疾病或症状的发生或复发，减少疾病或症状发生或复发的可能性。完全预防有效剂量不必通过施用一个剂量发生，并且可以仅在施用一系列剂量之后发生。因此，预防有效量可以在一次或多次施用中施用。\n如本文中所使用的，术语“个体”是指哺乳动物，例如人。\n10TGFBR2-ECD突变体在一方面，本发明提供一种TGF-βRII胞外区(TGFBR2-ECD)的突变体，其能够结合\nTGF-β，并且在N端带有一个或多个(例如1、2、3、4、5、6、7、8、9、10、11、12、\n13、14或15个)氨基酸突变，从而与野生型TGF-BRⅡI胞外区相比，所述突变体包含在易断裂区域的氨基酸突变和/或亲水性的改进。\n如本文所用，术语\"TGF-βRII胞外区\"或“TGFBR2-ECD\"具有相同含义，是指TGF-β",
+      "section": "description",
+      "page": 12,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_12.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.983,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p12-c2",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "和/或亲水性的改进。\n如本文所用，术语\"TGF-βRII胞外区\"或“TGFBR2-ECD\"具有相同含义，是指TGF-β\nⅡI型受体(TGF-βRII)的胞外结构域，其具有结合TGF-β的活性。二聚化TGFBR2-ECD可聚体，从而抑制TGF-β信号通路以及消除TGF-β信号通路相关的免疫抑制。可以使用本领域已知的各种检测方法确定TGF-β信号通路的抑制，例如检测TGF-β信号通路控\n20制的下游基因的表达。\n野生型TGFBR2-ECD为136个氨基酸的肽段(SEQIDNO:1)，其可以与其他多肽组合形成包含TGF-βTrap的双功能分子，例如抗PD-L1/TGF-βTrap（参见例如\nWO2015/118175和WO2018/205985)。但是，包含野生型TGFBR2-ECD的双功能分子易发生断裂，不利于后续的成药性开发。本发明的TGFBR2-ECD突变体为相对于野生型发明的TGFBR2-ECD突变体的双功能分子在生产过程中不易产生降解，具有更好的成药性。\n发明人发现，野生型TGFBR2-ECD容易在N端第1-24位氨基酸中发生断裂。",
+      "section": "description",
+      "page": 12,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_12.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.983,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p12-c3",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "产过程中不易产生降解，具有更好的成药性。\n发明人发现，野生型TGFBR2-ECD容易在N端第1-24位氨基酸中发生断裂。在一实施方案中，所述突变体包含SEQIDNO:1的氨基酸序列，并且在其N端第1-24位氨基酸中带有一个或多个氨基酸突变，例如1、2、3、4、5、6、7、8、9、10、11、12、\n13、14或15个，优选9个或更多个。在另一实施方案中，所述氨基酸突变的数目为16\n个以下。\n在一些优选的实施方案中，所述突变体在三个区域中的至少一个，优选每一个中均包含氨基酸突变。优选地所述突变体在所述三个区域的每一个中包含至少一个S或T。\n-",
+      "section": "description",
+      "page": 12,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_12.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.983,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p13-c1",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "基酸)以及第三区域DNNG(第17-20位氨基酸)。\n在一些实施方案中，所述氨基酸突变包括用亲水性氨基酸、N-X-S/T基序或其组合在所述三个区域中的每一个中进行氨基酸取代，其中X为脯氨酸(P)以外的任何氨基酸。\n优选地，在所述三个区域中的每一个中至少取代一次。更优选地，在所述三个区域中的\n5每一个中至少取代两次。在一些实施方案中，亲水性氨基酸选自G、T、S、N、E、Y\n或其组合。在一些实施方案中，N-X-S/T基序为N-A-S。\n在一些实施方案中，所述氨基酸突变包括将第一区域QKS突变为GGS、TGS或\nNAS，将第二区域NNDMI突变为GGSGI、TGSGI或NASGI，以及将第三区域DNNG\n突变为GGSG、TGSG或GNAS。在一具体实施方案中，本发明的突变体具有选自SEQ\n10IDNO:2-6的氨基酸序列。\n在另一些优选的实施方案中，所述突变体在所述三个区域中的每一个中均包含氨基酸突变，并且在所述三个区域的每一个中包含至少一个S或T，并且还包含在所述三个区域上下游区域中的氨基酸突变。在这些实施方案中，所述氨基酸突变包括用G、S、E、\nT或其组合在所述三个区域的每一个中至少取代一个氨基酸，以及用T、Y或其组合在",
+      "section": "description",
+      "page": 13,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_13.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.9965,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p13-c2",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "方案中，所述氨基酸突变包括用G、S、E、\nT或其组合在所述三个区域的每一个中至少取代一个氨基酸，以及用T、Y或其组合在\n15每个区域的上下游区域中至少取代一个氨基酸。在一些优选的实施方案中，所述氨基酸突变包括将第一位氨基酸I突变为T，将第5-8位氨基酸(VQKS)突变为TQES或TQTS，\n将第9-15位氨基酸（VNNDMIV)突变为TSESMIT或TNNSMIT，以及将第17-24位氨基酸(DNNGAVKF)突变为GESGATKY或GTSGATKY。在一具体实施方案中，所述突变体具有SEQIDNO:7或SEQIDNO:8的氨基酸序列。\n靶向分子在又一方面，本发明提供了一种靶向分子，其包含本发明的TGFBR2-ECD突变体和靶向部分，所述靶向部分与所述突变体的N末端共价连接。在一实施方案中，所述靶向部分靶向选自以下的靶点：生长因子及其受体、细胞因子及其受体、细胞表面抗原、\n25免疫检查点分子、激素和其他体内生物活性成分。本发明的靶向分子又称为双功能分子，\n其可以起到同时阻断TGF-β信号通路和特异性结合特定靶点的双重作用。\n靶向部分和TGFBR2-ECD突变体可以以任何方式共价连接形成靶向分子。例如，",
+      "section": "description",
+      "page": 13,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_13.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.9965,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p13-c3",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "号通路和特异性结合特定靶点的双重作用。\n靶向部分和TGFBR2-ECD突变体可以以任何方式共价连接形成靶向分子。例如，\n可以利用DNA重组技术将靶向部分中的一个或多个多肽与突变体以重组多肽或蛋白的方式共价连接，也可以利用化学偶联或酶催化偶联的方法将靶向部分共价连接。\n在一实施方案中，所述靶向部分包含一个或多个多肽，并且其中至少一个多肽的C\n末端与所述突变体的N末端共价连接形成融合多肽。\n在一些实施方案中，所述靶向分子还包含所述靶向部分和所述突变体之间的接头。\n优选的接头为肽接头。优选地，所述接头为(G4S)nG，其中n为2-6的整数，优选为3-5\n的整数，更优选地为4。",
+      "section": "description",
+      "page": 13,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_13.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.9965,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p14-c1",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "靶向部分靶向部分可以与其靶点特异性结合。在优选的实施方案中，靶向部分可以靶向肿瘤特异性标志物、肿瘤干细胞、肿瘤微环境、免疫检查点或肿瘤形成调控机制。靶向部分的靶点可以包括例如生长因子或其受体、细胞因子或其受体、细胞表面抗原、免疫检查\n5点分子、激素或者其他体内生物活性成分等。免疫检测点分子可以包括例如PD1、CTLA4、\nLAG-3、BTLA、TIM-2、LAIR1、PD-L1、B7-DC、B7-H3、B7-H4、HVEM和TIM-4。\n在一优选实施方案中，靶向部分靶向肿瘤微环境，例如可以靶向本文所述的细胞因子或其受体或者生长因子或其受体。靶向部分的靶点的实例可以包括但不限于：CD13、CD19、\nCD22、CD25、CD27、CD30/TNFRSF8、CD33、CD37、CD44v6、CD56、CD70、CD71、\nCD74、CD79b、CD117/KIT、CD123、CD138、CD142、CD174、CD227/MUC1、CD352、\nCLDN18.2、DLL3、CN33、GPNMB、ENPP3、Nectin-4、HER2/ErbB2、EGFR、FGFR、",
+      "section": "description",
+      "page": 14,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_14.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.9966,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p14-c2",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "DN18.2、DLL3、CN33、GPNMB、ENPP3、Nectin-4、HER2/ErbB2、EGFR、FGFR、\nVEGFR、HGFR、PDGFR、VEGF、HGF、FGF、FGF-2、PDGF、EGF、Galectin-3、\nSLC44A4/AGS-5、CEACAM5、PSMA、TIM1、LY6E、LIV1、SLITRK6、SLAMF7/CS1、\nBCMA、AXL、NaPi2B、GCC、STEAP1、MUC16、Mesothelin、ETBR、EphA2、5T4、\nFOLR1、LAMP1、Cadherin 6、CA6、IntegrinαV、TDGF1、Ephrin A4、PTK7、NOTCH3、\nC4.4A、FLT3、PD1、CTLA4、LAG-3、BTLA、TIM-2、LAIR1、PD-L1、B7-DC、B7-H3、\nB7-H4、HVEM和TIM-4。\n可以用于本发明的靶向部分包括但不限于例如，抗体或其抗原结合片段、拟抗体、\n配体、体内活性蛋白的配体结合结构域或功能活性结构域等。在一些实施方案中，靶向部分为配体。在一实施方案中，所述配体为细胞表面抗原、细胞因子、生长因子或激素。",
+      "section": "description",
+      "page": 14,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_14.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.9966,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p14-c3",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "功能活性结构域等。在一些实施方案中，靶向部分为配体。在一实施方案中，所述配体为细胞表面抗原、细胞因子、生长因子或激素。\n细胞表面抗原可以包括肿瘤特异性抗原和肿瘤相关抗原。细胞因子可以选自：G-CSF、\nGM-CSF、eotaxin/CCL11、MCP-1/CCL2、MIP-1α/CCL4、RANTES/CCL5、IL-1、IL-2、\nIL-4、IL-5、IL-6、IL-7、IL-8、IL-10、IL-12、IL-13、IL-15、IL-17、IL-18、IL-23、INFα、\nINFβ、INF和TNFα和TNFβ。生长因子可以选自：VEGF、HGF、FGF、FGF-2、PDGF、\nIGF、TGF、NGF、EPO和EGF。激素可以为肽类激素或留体激素，优选为肽类激素。\n在一些实施方案中，靶向部分为体内活性蛋白的配体结合结构域。体内活性蛋白可以为受体(例如T细胞受体或其共受体、细胞因子受体、生长因子受体、激素受体等)、激酶、\n离子通道或其他参与信号转导的蛋白。优选地，所述配体结合结构域或功能性结构域为\nT细胞受体、细胞因子受体、生长因子受体、激素受体的配体结合结构域或功能性结构\n30域。",
+      "section": "description",
+      "page": 14,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_14.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.9966,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p14-c4",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "述配体结合结构域或功能性结构域为\nT细胞受体、细胞因子受体、生长因子受体、激素受体的配体结合结构域或功能性结构\n30域。配体、配体结合结构域或功能活性结构域可以是野生型或突变型。\n在一实施方案中，所述靶向部分为抗体或其抗原结合片段、拟抗体、配体、体内活性蛋白的配体结合结构域或功能活性结构域。\n在一些实施方案中，靶向部分为Fc片段。优选地，靶向部分为人IgG1的Fc片段。\n可以修饰Fc片段以获得期望的体内活性，例如延长靶向分子的血清半衰期，或者增强\n35或削弱靶向分子的效应功能(例如抗体依赖的细胞介导的毒性作用(ADCC)和补体依赖的",
+      "section": "description",
+      "page": 14,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_14.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.9966,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p15-c1",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "细胞毒性作用(CDC))。在一些实施方案中，人IgG1的Fc片段包含N297A突变，即人\nIgG1重链第297位的天冬酰胺(N)被突变为丙氨酸(A)。包含N297A突变的Fc片段失去与FcyR的结合能力，从而消除Fc片段介导的ADCC。在一实施方案中，人IgG1的Fc\n片段包含SEQIDNO:53的氨基酸序列。在一实施方案中，将人IgG1的Fc片段任选地通过接头融合至本发明的TGFBR2-ECD突变体的N末端以提供Fc-TGFBR2-ECD融合蛋白。在一具体实施方案中，所述Fc-TGFBR2-ECD融合蛋白包含SEQIDNO:52的氨基酸序列。\n优选地，靶向部分为抗体或其抗原结合片段，例如与上述靶点特异性结合的抗体或其抗原结合片段。抗体或其抗原结合片段可以选自合成抗体、重组产生的抗体、多特异\n10性抗体、双特异性抗体、人抗体、非人抗体、人源化抗体、嵌合抗体、胞内抗体、单域抗体、Fab片段、Fab'片段、F(ab\")片段、Fv片段、dsFv片段、Fd片段、Fd'片段、scFv、\nscFab、双抗体。在一优选实施方案中，靶向部分为靶向肿瘤微环境的抗体或其抗原结合片段。",
+      "section": "description",
+      "page": 15,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_15.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.992,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p15-c2",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "d片段、Fd'片段、scFv、\nscFab、双抗体。在一优选实施方案中，靶向部分为靶向肿瘤微环境的抗体或其抗原结合片段。在一具体实施方案中，所述靶向部分为抗PD-L1抗体或其抗原结合片段。所述抗PD-L1抗体包括但不限于MSB0010718C、MEDI4736、BMS-936559、MPDL3280A\n15以及WO2019/233462中所描述的抗PD-L1抗体。\n在一些实施方案中，靶向部分包含抗PD-L1抗体或其抗原结合片段。优选地，所述抗PD-L1抗体或其抗原结合片段如上所述。\n在一实施方案中，靶向部分包含抗体的VH和VL，并且VH和VL的C末端各自与两个突变体的N末端共价连接。在一实施方案中，所述抗体为如本文所述的抗PD-L1\n20抗体。\n在一实施方案中，靶向部分包含第一抗体的V与VL和第二抗体的VH与VL，并且两个V：的C末端各自与两个突变体的N末端共价连接。第一抗体和第二抗体可以相同或不同。在一实施方案中，所述第一抗体和第二抗体为如本文所述的抗PD-L1抗体。\n在一实施方案中，靶向部分包含抗体的VH-CH1和轻链，并且CH1和CL的C末端\n25各自与两个突变体的N末端共价连接。",
+      "section": "description",
+      "page": 15,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_15.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.992,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": false
+      }
+    },
+    {
+      "chunk_id": "CN116390940A-p15-c3",
+      "patent_id": "CN116390940A",
+      "title": "TGFBR2-ECD突变体及包含其的融合蛋白与应用",
+      "content": "在一实施方案中，靶向部分包含抗体的VH-CH1和轻链，并且CH1和CL的C末端\n25各自与两个突变体的N末端共价连接。在一实施方案中，所述抗体为如本文所述的抗\nPD-L1抗体。\n在一实施方案中，靶向部分包含第一抗体的VH-CHl与轻链和第二抗体的VH-CHl\n与轻链，并且两个V-Cu1的C末端各自与两个突变体的N末端共价连接。第一抗体和第二抗体可以相同或不同。在一实施方案中，所述第一抗体和第二抗体为如本文所述的\n30抗PD-L1抗体。\n在一实施方案中，靶向部分包含第一抗体的重链与轻链和第二抗体的重链与轻链，\n并且两个重链的C末端各自与两个突变体的N末端共价连接。第一抗体和第二抗体可以相同或不同。在一实施方案中，所述第一抗体和第二抗体为如本文所述的抗PD-L1\n抗体。",
+      "section": "description",
+      "page": 15,
+      "modality": "text",
+      "image": "data\\multimodal\\images\\CN116390940A\\page_15.png",
+      "figures": [],
+      "bbox": [
+        0.0,
+        0.0,
+        595.0,
+        842.0
+      ],
+      "ocr_confidence": 0.992,
+      "language": "zh",
+      "metadata": {
+        "domain": "biomed",
+        "applicant": "PCT/CN2021/119565",
+        "ipc": "C07K14/705; A61K38/17",
+        "publication_date": "2023-07-04",
+        "source_pdf": "data\\raw_patents\\CN116390940A.pdf",
+        "page_modality": "text",
+        "native_text_available": false
+      }
+    }
+  ]
+}

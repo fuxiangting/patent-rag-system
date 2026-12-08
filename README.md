@@ -19,6 +19,7 @@
 ## 📖 目录
 
 - [项目简介](#-项目简介)
+- [v2 实战增强](#-v2-实战增强真实-ocr-多模态--可解释混合检索)
 - [核心特性](#-核心特性)
 - [技术架构](#-技术架构)
 - [快速开始](#-快速开始5分钟上手)
@@ -64,6 +65,61 @@
 - 🔬 **研发人员**（新能源/新材料/生物医药）- 快速了解领域专利布局
 - 👔 **知识产权管理者** - 专利分析和风险评估
 - 💻 **AI应用开发者** - 学习生产级RAG系统实现
+
+---
+
+## 🚀 v2 实战增强：真实 OCR 多模态 + 可解释混合检索
+
+> 完整设计、算法细节、评测与面试讲法见 **[docs/v2_optimization.md](docs/v2_optimization.md)**。
+
+在原项目“混合检索 + 领域适配 + 引用溯源”的基础上，v2 增加了一条**真实可运行**的多模态链路，并保留了全部原有差异化能力：
+
+- **真实 OCR 语料**：中文扫描件 `CN116390940A`（TGFBR2-ECD 融合蛋白，15 页）用 RapidOCR 识别；英文 `US6285999B1`（PageRank，12 页）使用文本层 + 附图 OCR。页面图像、页码、章节、表格/附图模态、OCR 置信度都进入检索证据。
+- **真实索引算法**：FastEmbed 多语言向量 + 本地 FAISS `IVF_FLAT`（`nlist/nprobe`），对应生产 Milvus `IVF_FLAT`；BM25 + dense + 图谱三路召回，RRF `K=60` 融合，BGE CrossEncoder 重排。
+- **双语知识图谱**：28 节点 / 22 边，最长别名匹配 + 上下文/IPC 消歧 + 1-hop 加权扩展；扩展词只放大召回，不替换原 query。
+- **可溯源答案**：抽取式生成，逐句绑定 `[C1]` 引用，附专利号、页码、章节、模态和页面原图；四维 groundedness（数值 0.35 / 引用 0.30 / 事实 0.20 / 逻辑 0.15）。
+- **可验证消融**：12 条标注查询 × 5 种模式，指标为 Hit@10 / MRR / NDCG@10 / 引用命中 / Groundedness / 延迟。
+
+### v2 快速体验
+
+```bash
+conda create -n patent-rag python=3.12 -y
+conda activate patent-rag
+pip install -r requirements.txt
+
+python run_web.py          # http://127.0.0.1:8010
+python scripts/evaluate_patent_rag.py --top-k 10
+pytest
+```
+
+首次运行会下载 FastEmbed 模型到 `data/models/fastembed`（已 gitignore）。如果模型不可用，UI 顶部的 runtime badge 会显示 `hash` 回退，不会伪装成真实向量模型。
+
+### v2 消融结果（20 篇 demo 语料，top-10）
+
+| 模式 | Hit@10 | MRR | NDCG@10 | 引用命中 | Groundedness | 平均耗时 |
+|---|---:|---:|---:|---:|---:|---:|
+| BM25 | 0.917 | 0.917 | 0.872 | 0.917 | 1.000 | 11.2 ms |
+| Dense (FAISS IVF_FLAT) | 1.000 | 1.000 | 0.949 | 1.000 | 0.993 | 11.7 ms |
+| BM25 + Dense + RRF | 1.000 | 1.000 | 0.956 | 1.000 | 0.987 | 13.0 ms |
+| Hybrid + KG expansion | 1.000 | 1.000 | 0.956 | 1.000 | 0.983 | 15.3 ms |
+| Graph + BGE CrossEncoder | 1.000 | 1.000 | 0.956 | 1.000 | 0.985 | 2206.0 ms |
+
+- BM25 的唯一失败是中文 query 检索英文 PageRank 专利，Dense 多语言向量把 Hit@10 从 0.917 提到 1.000。
+- RRF 把 NDCG@10 从 0.949 提到 0.956。
+- 图谱在这 20 篇小语料上没有继续提升 NDCG（期望专利已排第 1），它的价值在召回补充和专利 boost；文档保留真实结果，不伪造提升。
+- CrossEncoder 在本机 CPU 上约 2.2 s/query，UI 如实展示 `rerank_ms`；生产应使用 GPU / bge-reranker-v2-m3。
+
+> 边界：这是 12 条查询 / 20 篇专利的演示回归集，不是统计意义上的 benchmark；生产映射（1.5M 专利、Milvus `nlist=4096`、BGE-large、Redis L2）见 [docs/v2_optimization.md](docs/v2_optimization.md)。
+
+### UI 截图
+
+| 智能检索 | 多模态证据 |
+|---|---|
+| ![检索](docs/screenshots/search.png) | ![多模态](docs/screenshots/multimodal.png) |
+
+| 评测与消融 | 知识图谱 |
+|---|---|
+| ![评测](docs/screenshots/eval.png) | ![图谱](docs/screenshots/graph.png) |
 
 ---
 

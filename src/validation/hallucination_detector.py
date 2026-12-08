@@ -95,20 +95,21 @@ class HallucinationReport:
             self.overall_quality_score = 1.0
             return
         
-        # 基于幻觉类型和置信度计算扣分
+        # 基于幻觉类型和置信度计算扣分。逻辑冲突会破坏整段答案的可信度，
+        # 因此权重高于普通事实/数值瑕疵；引用错误同样属于必须回退的硬错误。
         weights = {
-            HallucinationType.FACTUAL_ERROR: 0.2,
-            HallucinationType.NUMERIC_ERROR: 0.15,
-            HallucinationType.CITATION_ERROR: 0.25,
-            HallucinationType.LOGICAL_CONFLICT: 0.15,
-            HallucinationType.UNSUPPORTED_CLAIM: 0.1,
-            HallucinationType.TEMPORAL_ERROR: 0.1
+            HallucinationType.FACTUAL_ERROR: 0.3,
+            HallucinationType.NUMERIC_ERROR: 0.25,
+            HallucinationType.CITATION_ERROR: 0.45,
+            HallucinationType.LOGICAL_CONFLICT: 0.6,
+            HallucinationType.UNSUPPORTED_CLAIM: 0.2,
+            HallucinationType.TEMPORAL_ERROR: 0.15
         }
-        
+
         confidence_multipliers = {
             ConfidenceLevel.HIGH: 1.0,
-            ConfidenceLevel.MEDIUM: 0.6,
-            ConfidenceLevel.LOW: 0.3
+            ConfidenceLevel.MEDIUM: 0.95,
+            ConfidenceLevel.LOW: 0.85
         }
         
         total_deduction = 0.0
